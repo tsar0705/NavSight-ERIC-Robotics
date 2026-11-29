@@ -16,6 +16,6 @@ if __name__ == "__main__":
     if a.format == "onnx":
         kwargs.update(opset=17, simplify=False)
     if a.int8:
-        kwargs.update(int8=True, data=dataset_path(), split="train", fraction=1.0)
+        kwargs.update(quantize=8, data=dataset_path(), split="train", fraction=1.0)
     output = YOLO(a.model).export(**kwargs)
     print(json.dumps(dict(output=str(output), options=kwargs), indent=2))

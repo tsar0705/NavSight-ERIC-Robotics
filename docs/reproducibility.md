@@ -55,6 +55,8 @@ distance estimates; otherwise depths remain explicitly approximate. Headless sav
 
 ## Benchmarks
 
+The canonical final comparison is `python scripts/benchmark_suite.py`. It preloads all three backends, rotates their order across trials, uses passive OpenMP waits and disables inactive ORT thread spinning. Earlier standalone passes showed timing drift and are preserved in results/benchmarks/standalone_previous; individual commands below support diagnosis, but do not reproduce the exact final suite scheduling.
+
 ```bash
 python scripts/benchmark.py --device cpu --name pytorch_cpu
 python scripts/benchmark.py --device 0 --name pytorch_gpu

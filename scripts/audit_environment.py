@@ -38,6 +38,25 @@ def main():
             info["packages"][name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
             info["packages"][name] = None
+    if platform.system() == "Windows":
+        info["cpu_inventory"] = command(
+            [
+                "powershell",
+                "-NoProfile",
+                "-Command",
+                "Get-CimInstance Win32_Processor | Select-Object Name,Manufacturer,NumberOfCores,NumberOfLogicalProcessors | ConvertTo-Json -Compress",
+            ]
+        )
+    try:
+        import requests
+
+        response = requests.head("https://huggingface.co/api/datasets/anuragxel/roadwork-dataset", timeout=15)
+        info["internet_probe"] = {"url": response.url, "http_status": response.status_code}
+    except Exception as e:
+        info["internet_probe"] = {"error": str(e)}
+    blocker = Path("results/gpu_blocker.txt")
+    if blocker.exists():
+        info["cuda_build_attempt"] = blocker.read_text()
     for name, args in {
         "git": ["git", "--version"],
         "github_cli": ["gh", "--version"],

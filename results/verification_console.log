@@ -1,0 +1,160 @@
+{
+  "checks": [
+    {
+      "requirement": "README.md",
+      "status": "PASS",
+      "evidence": "README.md",
+      "reason": ""
+    },
+    {
+      "requirement": "docs/technical_report.md",
+      "status": "PASS",
+      "evidence": "docs/technical_report.md",
+      "reason": ""
+    },
+    {
+      "requirement": "docs/geometry.md",
+      "status": "PASS",
+      "evidence": "docs/geometry.md",
+      "reason": ""
+    },
+    {
+      "requirement": "data/sources.yaml",
+      "status": "PASS",
+      "evidence": "data/sources.yaml",
+      "reason": ""
+    },
+    {
+      "requirement": "docs/reproducibility.md",
+      "status": "PASS",
+      "evidence": "docs/reproducibility.md",
+      "reason": ""
+    },
+    {
+      "requirement": "docs/requirements_traceability.md",
+      "status": "PASS",
+      "evidence": "docs/requirements_traceability.md",
+      "reason": ""
+    },
+    {
+      "requirement": "LICENSE",
+      "status": "PASS",
+      "evidence": "LICENSE",
+      "reason": ""
+    },
+    {
+      "requirement": "main.py",
+      "status": "PASS",
+      "evidence": "main.py",
+      "reason": ""
+    },
+    {
+      "requirement": "BDD100K training contribution",
+      "status": "PASS",
+      "evidence": "results\\dataset\\manifest.json",
+      "reason": "276 training images"
+    },
+    {
+      "requirement": "Three-class training data",
+      "status": "PASS",
+      "evidence": "results\\dataset\\manifest.json",
+      "reason": ""
+    },
+    {
+      "requirement": "Actual fine-tuning evidence",
+      "status": "PASS",
+      "evidence": [
+        "results\\training\\finetune\\experiment.json"
+      ],
+      "reason": ""
+    },
+    {
+      "requirement": "Held-out evaluation",
+      "status": "PASS",
+      "evidence": "results/evaluation/pytorch_test/metrics.json",
+      "reason": "Presence check; inspect actual metrics/logs before submission"
+    },
+    {
+      "requirement": "CPU benchmark",
+      "status": "PASS",
+      "evidence": "results/benchmarks/pytorch_cpu.json",
+      "reason": "Presence check; inspect actual metrics/logs before submission"
+    },
+    {
+      "requirement": "GPU benchmark",
+      "status": "NOT TESTED",
+      "evidence": "results/benchmarks/pytorch_gpu.json",
+      "reason": "Presence check; inspect actual metrics/logs before submission"
+    },
+    {
+      "requirement": "Optimization comparison",
+      "status": "PASS",
+      "evidence": "results/benchmarks/comparison.json",
+      "reason": "Presence check; inspect actual metrics/logs before submission"
+    },
+    {
+      "requirement": "Synthetic geometry validation",
+      "status": "PASS",
+      "evidence": "results/distance/synthetic_metrics.json",
+      "reason": "Presence check; inspect actual metrics/logs before submission"
+    },
+    {
+      "requirement": "Automated tests",
+      "status": "PASS",
+      "evidence": "results\\tests.xml",
+      "reason": "29 tests, 0 failures/errors, 0 skipped"
+    },
+    {
+      "requirement": "Model checksum: best.onnx",
+      "status": "PASS",
+      "evidence": "models\\best.onnx",
+      "reason": ""
+    },
+    {
+      "requirement": "Model checksum: best.pt",
+      "status": "PASS",
+      "evidence": "models\\best.pt",
+      "reason": ""
+    },
+    {
+      "requirement": "Model checksum: navsight_int8.onnx",
+      "status": "PASS",
+      "evidence": "models\\navsight_int8.onnx",
+      "reason": ""
+    },
+    {
+      "requirement": "Video inference artifact",
+      "status": "PASS",
+      "evidence": [
+        "results\\demo\\boston\\prediction.mp4"
+      ],
+      "reason": ""
+    },
+    {
+      "requirement": "Physical calibration/distance accuracy",
+      "status": "NOT TESTED",
+      "evidence": null,
+      "reason": "Requires measured camera/object data"
+    },
+    {
+      "requirement": "Annotation completeness",
+      "status": "NOT TESTED",
+      "evidence": null,
+      "reason": "Human cross-vocabulary target audit required"
+    },
+    {
+      "requirement": "GitHub publication",
+      "status": "NOT TESTED",
+      "evidence": null,
+      "reason": "Remote not published/verified by this local verifier"
+    },
+    {
+      "requirement": "Public contact approval",
+      "status": "PASS",
+      "evidence": "docs/candidate_confirmation.md",
+      "reason": "Candidate explicitly confirmed in chat"
+    }
+  ],
+  "automatic_failures": 0,
+  "note": "Artifact verifier is not independent validation of experimental quality or public submission readiness"
+}

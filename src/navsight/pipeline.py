@@ -13,6 +13,7 @@ class Pipeline:
         self.detector, self.camera, self.dimensions = detector, camera, dimensions
 
     def process(self, image, frame_id=0, timestamp_seconds=0.0):
+        start = time.perf_counter()
         camera = self.camera.scaled(image.shape[1], image.shape[0])
         if camera.distortion:
             import numpy as np
@@ -23,8 +24,19 @@ class Pipeline:
         for d in detections:
             d.update(estimate(d["bbox_xyxy"], camera, self.dimensions.get(d["class_name"], {})))
             d["track_id"] = None
-        return annotate(image, detections), dict(
-            frame_id=frame_id, timestamp_seconds=timestamp_seconds, detections=detections
+        visual = annotate(image, detections)
+        elapsed = time.perf_counter() - start
+        caption = (
+            f"NavSight | {Path(getattr(self.detector, 'model_path', 'detector')).name} | "
+            f"{len(detections)} objects | process {1 / max(elapsed, 1e-9):.1f} FPS"
+        )
+        cv2.rectangle(visual, (0, 0), (visual.shape[1], 32), (22, 25, 30), -1)
+        cv2.putText(visual, caption, (10, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (245, 245, 245), 1, cv2.LINE_AA)
+        return visual, dict(
+            frame_id=frame_id,
+            timestamp_seconds=timestamp_seconds,
+            processing_seconds=elapsed,
+            detections=detections,
         )
 
     def run(self, source, output, show=False):
@@ -35,7 +47,9 @@ class Pipeline:
             visual, record = self.process(image)
             if not cv2.imwrite(str(out / "prediction.jpg"), visual):
                 raise OSError("Could not write prediction image")
-            (out / "detections.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
+            (out / "detections.json").write_text(
+                json.dumps(record, indent=2, allow_nan=False), encoding="utf-8"
+            )
             return
         cap = cv2.VideoCapture(int(source) if str(source).isdigit() else str(source))
         live = str(source).isdigit()
@@ -66,7 +80,7 @@ class Pipeline:
                         if not writer.isOpened():
                             raise OSError("Could not open video writer")
                     writer.write(visual)
-                    stream.write(json.dumps(record) + "\n")
+                    stream.write(json.dumps(record, allow_nan=False) + "\n")
                     frame_id += 1
                     if show:
                         cv2.imshow("NavSight", visual)

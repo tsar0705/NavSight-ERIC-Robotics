@@ -29,13 +29,17 @@ def main():
     from navsight.distance_estimator import Camera
     from navsight.pipeline import Pipeline
 
-    camera = Camera(**yaml.safe_load(Path(args.camera).read_text()))
-    dimensions = yaml.safe_load(Path(args.dimensions).read_text())
     try:
+        if args.imgsz <= 0 or not 0 < args.conf < 1 or not 0 < args.iou <= 1:
+            raise ValueError("Use positive image size and confidence/IoU thresholds in (0,1]")
+        camera = Camera(**yaml.safe_load(Path(args.camera).read_text()))
+        dimensions = yaml.safe_load(Path(args.dimensions).read_text())
+        if not isinstance(dimensions, dict):
+            raise ValueError("Object dimension configuration must be a class-to-profile mapping")
         Pipeline(
             Detector(args.model, args.device, args.imgsz, args.conf, args.iou, args.half), camera, dimensions
         ).run(args.source, args.output, args.show)
-    except (ValueError, OSError) as e:
+    except (ValueError, OSError, TypeError, KeyError, yaml.YAMLError) as e:
         parser.exit(2, f"NavSight: {e}\n")
 
 

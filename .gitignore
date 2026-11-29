@@ -10,7 +10,7 @@ data/processed/
 *.cache
 models/*.pt
 models/*.onnx
-results/training/
+results/training/**/weights/
 runs/
 yolo11n.pt
 results/**/val_batch*.jpg

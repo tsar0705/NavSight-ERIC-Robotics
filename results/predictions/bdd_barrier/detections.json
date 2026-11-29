@@ -1,0 +1,32 @@
+{
+  "frame_id": 0,
+  "timestamp_seconds": 0.0,
+  "processing_seconds": 1.5206578000215814,
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "barrier",
+      "confidence": 0.870261013507843,
+      "bbox_xyxy": [
+        683.3441162109375,
+        329.41650390625,
+        1278.0860595703125,
+        720.0
+      ],
+      "depth_m": 1.843395860810211,
+      "range_m": 2.0392444069053046,
+      "distance_status": "unreliable",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        0.9954337648375139,
+        2.838829625647725
+      ],
+      "warnings": [
+        "possibly_truncated",
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    }
+  ]
+}

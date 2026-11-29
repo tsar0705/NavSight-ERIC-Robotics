@@ -1,0 +1,19 @@
+{
+  "command_args": {
+    "data": "configs/dataset.yaml",
+    "model": "yolo11n.pt",
+    "epochs": 20,
+    "imgsz": 320,
+    "batch": 8,
+    "device": "cpu",
+    "name": "finetune",
+    "freeze": 10
+  },
+  "duration_seconds": 498.2195983999409,
+  "run": "C:\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\results\\training\\finetune",
+  "checkpoint": "C:\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\results\\training\\finetune\\weights\\best.pt",
+  "sha256": "32708b1aa7a92d2f5dd14ff94ff74b5da9477db45be729c5aa425a1344058030",
+  "selection": "best validation fitness (Ultralytics)",
+  "seed": 42,
+  "dataset_manifest_sha256": "0cb93208aed568efb32543c379fb072bdad4e1a1a6b5acca9f297f90b6e98ed5"
+}

@@ -49,6 +49,44 @@ def measure(fn, images, warmup, iterations, repetitions, device):
     return trials
 
 
+def prepare_context(a, images):
+    import torch
+
+    detector = Detector(a.model, a.device, a.imgsz, half=a.half)
+    camera = Camera(**yaml.safe_load(Path("configs/camera.yaml").read_text()))
+    pipeline = Pipeline(detector, camera, yaml.safe_load(Path("configs/object_dimensions.yaml").read_text()))
+    detector.predict(images[0])  # Initialize backend before preparing its fixed tensor input.
+    backend = detector.model.predictor.model
+    torch.set_num_threads(a.threads)  # Model initialization may reset the framework default.
+    if Path(a.model).suffix == ".onnx":
+        import onnxruntime as ort
+
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = a.threads
+        options.inter_op_num_threads = 1
+        options.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        options.add_session_config_entry("session.inter_op.allow_spinning", "0")
+        backend.backend.session = ort.InferenceSession(
+            a.model, sess_options=options, providers=["CPUExecutionProvider"]
+        )
+        backend.backend.session_options = options
+    from ultralytics.data.augment import LetterBox
+
+    tensors = {}
+    for image in images:
+        resized = LetterBox(new_shape=(a.imgsz, a.imgsz), auto=False)(image=image)
+        array = np.ascontiguousarray(resized[:, :, ::-1].transpose(2, 0, 1)[None], dtype=np.float32) / 255
+        tensors[id(image)] = torch.from_numpy(array).to(
+            device=backend.device, dtype=torch.float16 if backend.fp16 else torch.float32
+        )
+
+    def forward(image):
+        with torch.inference_mode():
+            return backend(tensors[id(image)])
+
+    return detector, pipeline, forward
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--model", default="models/best.pt")
@@ -68,36 +106,7 @@ def main():
     images = [cv2.imread(str(f)) for f in sorted(Path("data/processed/images/test").glob("*.jpg"))[:12]]
     if not images or any(i is None for i in images):
         raise ValueError("Benchmark requires readable held-out input images")
-    detector = Detector(a.model, a.device, a.imgsz, half=a.half)
-    camera = Camera(**yaml.safe_load(Path("configs/camera.yaml").read_text()))
-    pipeline = Pipeline(detector, camera, yaml.safe_load(Path("configs/object_dimensions.yaml").read_text()))
-    detector.predict(images[0])  # Initialize backend before preparing its fixed tensor input.
-    backend = detector.model.predictor.model
-    torch.set_num_threads(a.threads)  # Model initialization may reset the framework default.
-    if Path(a.model).suffix == ".onnx":
-        import onnxruntime as ort
-
-        options = ort.SessionOptions()
-        options.intra_op_num_threads = a.threads
-        options.inter_op_num_threads = 1
-        backend.backend.session = ort.InferenceSession(
-            a.model, sess_options=options, providers=["CPUExecutionProvider"]
-        )
-        backend.backend.session_options = options
-    from ultralytics.data.augment import LetterBox
-
-    tensors = {}
-    for image in images:
-        resized = LetterBox(new_shape=(a.imgsz, a.imgsz), auto=False)(image=image)
-        array = np.ascontiguousarray(resized[:, :, ::-1].transpose(2, 0, 1)[None], dtype=np.float32) / 255
-        tensors[id(image)] = torch.from_numpy(array).to(
-            device=backend.device, dtype=torch.float16 if backend.fp16 else torch.float32
-        )
-
-    def forward(image):
-        with torch.inference_mode():
-            return backend(tensors[id(image)])
-
+    detector, pipeline, forward = prepare_context(a, images)
     report = dict(
         options=vars(a),
         input_files=[p.name for p in sorted(Path("data/processed/images/test").glob("*.jpg"))[:12]],
@@ -112,7 +121,12 @@ def main():
     out = Path("results/benchmarks")
     out.mkdir(parents=True, exist_ok=True)
     (out / (a.name + ".json")).write_text(json.dumps(report, indent=2))
-    print(json.dumps({k: v for k, v in report.items() if k not in ("predict", "end_to_end")}, indent=2))
+    print(
+        json.dumps(
+            {k: v for k, v in report.items() if k not in ("predict", "end_to_end", "backend_forward")},
+            indent=2,
+        )
+    )
     print("Predict mean FPS:", np.mean([t["fps"] for t in report["predict"]]))
 
 

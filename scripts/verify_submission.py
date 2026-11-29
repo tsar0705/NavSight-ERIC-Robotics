@@ -3,6 +3,7 @@
 import hashlib
 import json
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
@@ -50,7 +51,6 @@ def main():
         ("GPU benchmark", "results/benchmarks/pytorch_gpu.json"),
         ("Optimization comparison", "results/benchmarks/comparison.json"),
         ("Synthetic geometry validation", "results/distance/synthetic_metrics.json"),
-        ("Automated tests", "results/test_report.txt"),
     ]:
         add(
             name,
@@ -58,6 +58,20 @@ def main():
             path,
             "Presence check; inspect actual metrics/logs before submission",
         )
+    junit = Path("results/tests.xml")
+    if junit.exists():
+        suites = ET.parse(junit).getroot().findall(".//testsuite")
+        tests = sum(int(s.get("tests", 0)) for s in suites)
+        failures = sum(int(s.get("failures", 0)) + int(s.get("errors", 0)) for s in suites)
+        skipped = sum(int(s.get("skipped", 0)) for s in suites)
+        add(
+            "Automated tests",
+            "PASS" if tests > 0 and failures == 0 else "FAIL",
+            str(junit),
+            f"{tests} tests, {failures} failures/errors, {skipped} skipped",
+        )
+    else:
+        add("Automated tests", "NOT TESTED", str(junit))
     model_manifest = Path("models/model_manifest.json")
     if model_manifest.exists():
         mm = json.loads(model_manifest.read_text())

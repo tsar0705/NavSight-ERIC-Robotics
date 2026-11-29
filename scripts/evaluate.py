@@ -7,7 +7,7 @@ from pathlib import Path
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--model", default="models/best.pt")
-    p.add_argument("--device", default="0")
+    p.add_argument("--device", default="cpu")
     p.add_argument("--imgsz", type=int, default=320)
     p.add_argument("--name", default="pytorch_test")
     p.add_argument("--half", action="store_true")
@@ -24,9 +24,11 @@ def main():
         batch=1,
         workers=0,
         plots=True,
-        half=a.half,
+        quantize=16 if a.half else None,
         project=str(Path("results/evaluation").resolve()),
         name=a.name,
+        exist_ok=True,
+        rect=False,
     )
     precision, recall = float(m.box.mp), float(m.box.mr)
     report = dict(
@@ -38,7 +40,7 @@ def main():
         map50=float(m.box.map50),
         map50_95=float(m.box.map),
         speed_ms=m.speed,
-        note="P/R at Ultralytics validation-selected operating point; F1 is harmonic mean of macro P/R",
+        note="P/R at Ultralytics evaluation's smoothed mean-F1 operating point on this split; F1 is harmonic mean of macro P/R. Fixed operating threshold is analyzed separately.",
     )
     out = Path("results/evaluation") / a.name
     out.mkdir(parents=True, exist_ok=True)

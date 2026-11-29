@@ -1,0 +1,16 @@
+{
+  "model": "models/best.onnx",
+  "split": "test",
+  "precision": 0.7770938659056528,
+  "recall": 0.3755101232342934,
+  "f1": 0.5063432299389946,
+  "map50": 0.441668673867154,
+  "map50_95": 0.2986792268798776,
+  "speed_ms": {
+    "preprocess": 79.31124221326577,
+    "inference": 330.50258222501725,
+    "loss": 0.001997777467800511,
+    "postprocess": 8.732104433390003
+  },
+  "note": "P/R at Ultralytics evaluation's smoothed mean-F1 operating point on this split; F1 is harmonic mean of macro P/R. Fixed operating threshold is analyzed separately."
+}

@@ -12,9 +12,10 @@ class Detector:
         if not Path(model).exists():
             raise FileNotFoundError(f"Model not found: {model}. Train or obtain the documented checkpoint.")
         self.model = YOLO(str(model), task="detect")
-        self.options = dict(
-            device=device, imgsz=imgsz, conf=conf, iou=iou, half=half, verbose=False, rect=False
-        )
+        self.model_path = str(model)
+        self.options = dict(device=device, imgsz=imgsz, conf=conf, iou=iou, verbose=False, rect=False)
+        if half:
+            self.options["quantize"] = 16
 
     def predict(self, image):
         r = self.model.predict(image, **self.options)[0]

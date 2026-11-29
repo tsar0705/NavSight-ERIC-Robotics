@@ -15,7 +15,7 @@ def main():
     p.add_argument("--epochs", type=int, default=20)
     p.add_argument("--imgsz", type=int, default=320)
     p.add_argument("--batch", type=int, default=8)
-    p.add_argument("--device", default="0")
+    p.add_argument("--device", default="cpu")
     p.add_argument("--name", default="finetune")
     p.add_argument("--freeze", type=int, default=10, help="Freeze first N layers; 0 unfreezes backbone")
     a = p.parse_args()

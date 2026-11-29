@@ -1,0 +1,110 @@
+{
+  "configurations": [
+    {
+      "name": "pytorch_cpu",
+      "precision": "FP32",
+      "size_mb": 5.45737,
+      "predict_fps": 12.740056423805788,
+      "mean_ms": 78.4925880023123,
+      "median_ms": 73.49354994948953,
+      "p95_ms": 104.33835498988634,
+      "end_to_end_fps": 13.184233133118305,
+      "backend_forward_fps": 13.99319722572095,
+      "map50_95": 0.2986792268798776,
+      "map50": 0.441668673867154,
+      "measured_samples": 300,
+      "threads": 4,
+      "input_size": 320
+    },
+    {
+      "name": "onnx_cpu",
+      "precision": "FP32",
+      "size_mb": 10.500001,
+      "predict_fps": 27.975130667124546,
+      "mean_ms": 35.746035001551114,
+      "median_ms": 34.70145002938807,
+      "p95_ms": 42.91775504243561,
+      "end_to_end_fps": 27.05413649121597,
+      "backend_forward_fps": 30.79894653915085,
+      "map50_95": 0.2986792268798776,
+      "map50": 0.441668673867154,
+      "measured_samples": 300,
+      "threads": 4,
+      "input_size": 320
+    },
+    {
+      "name": "int8_cpu",
+      "precision": "mixed INT8 QDQ",
+      "size_mb": 3.043352,
+      "predict_fps": 25.945619902883514,
+      "mean_ms": 38.542150996703036,
+      "median_ms": 34.945250023156404,
+      "p95_ms": 63.71012997697108,
+      "end_to_end_fps": 23.383055842340184,
+      "backend_forward_fps": 31.247237875389747,
+      "map50_95": 0.2984965399640004,
+      "map50": 0.4396700758610936,
+      "measured_samples": 300,
+      "threads": 4,
+      "input_size": 320
+    }
+  ],
+  "comparisons_to_pytorch_cpu": [
+    {
+      "name": "onnx_cpu",
+      "predict_speedup": 2.195840405765459,
+      "latency_reduction_percent": 54.459349715290216,
+      "size_reduction_percent": -92.4003869995987,
+      "map50_95_change_percentage_points": 0.0
+    },
+    {
+      "name": "int8_cpu",
+      "predict_speedup": 2.03653885350163,
+      "latency_reduction_percent": 50.89708216071609,
+      "size_reduction_percent": 44.2340907799911,
+      "map50_95_change_percentage_points": -0.018268691587719488
+    }
+  ],
+  "gpu": "UNMEASURED: Windows application control blocked CUDA PyTorch import",
+  "methodology": "Matched 320 square input, batch=1, confidence .25, IoU .7, four CPU intra-op threads; decoded inputs loaded before timing; 20 warmup per trial, 100 samples x3 rotating-order trials per scope",
+  "limitations": "Desktop under variable OS/background load; final model order rotates across trials in a common process, with passive thread waits. PT checkpoint stored half-precision weights but runtime FP32; compare file sizes as artifacts, not runtime RAM.",
+  "earlier_standalone_runs": [
+    {
+      "name": "int8_cpu",
+      "predict_fps": 98.17193710246063,
+      "trial_fps": [
+        96.56828195288665,
+        98.05950056211044,
+        99.94628887424595
+      ],
+      "evidence": "results/benchmarks/standalone_previous/int8_cpu.json"
+    },
+    {
+      "name": "onnx_cpu",
+      "predict_fps": 13.703403614738724,
+      "trial_fps": [
+        9.616230289149797,
+        9.966457588303104,
+        68.51048477324765
+      ],
+      "evidence": "results/benchmarks/standalone_previous/onnx_cpu.json"
+    },
+    {
+      "name": "pytorch_cpu",
+      "predict_fps": 16.99978510589428,
+      "trial_fps": [
+        16.76700320786671,
+        17.068423503719153,
+        17.169106254503504
+      ],
+      "evidence": "results/benchmarks/standalone_previous/pytorch_cpu.json"
+    }
+  ],
+  "primary_method": "Common process; rotating model order per trial; passive OpenMP wait; ORT thread spinning disabled; 20 warmup per trial/scope; 3x100 measured calls",
+  "recommended_cpu_backend": "onnx_cpu",
+  "quantization_vs_onnx_fp32": {
+    "predict_speedup": 0.9274530371854154,
+    "artifact_size_reduction_percent": 71.01569799850496,
+    "map50_95_change_percentage_points": -0.018268691587719488
+  }
+}

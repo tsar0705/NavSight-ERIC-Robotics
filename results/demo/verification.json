@@ -1,0 +1,15 @@
+{
+  "decoded_frames": 451,
+  "source_frames": 451,
+  "jsonl_frames": 451,
+  "fps": 30.0,
+  "duration_seconds": 15.033333333333333,
+  "output_shape": [
+    406,
+    722,
+    3
+  ],
+  "sequential_frame_ids": true,
+  "finite_json": true,
+  "status": "PASS"
+}
