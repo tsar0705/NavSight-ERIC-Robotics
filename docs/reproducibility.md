@@ -84,3 +84,26 @@ submission ZIP), then explicitly authorize public visibility. GitHub CLI was not
 The local Git history uses actual commits, without backdating. Do not email the recruiter automatically.
 
 Local CPU training used --system-site-packages to reuse the preinstalled working CPU PyTorch. CUDA wheel installation succeeded but import was blocked by Windows application control; see results/gpu_blocker.txt. New isolated CPU wheel installation is not assumed to bypass that policy. The environment audit describes the actually usable CPU environment.
+
+## Executed clean local checkout result
+
+`python scripts/fresh_checkout_check.py` cloned committed source locally, created a new CPU environment,
+installed the locked dependency closure and package, passed pip check, executed PyTorch and ONNX sample
+inference with output verification, and ran all 29 tests successfully. Evidence is in
+results/fresh_checkout_verification.json and fresh_checkout_log.txt. The environment reused trusted
+preinstalled CPU PyTorch via system-site-packages, so full fresh-machine isolation and remote GitHub
+cloning remain unverified. The tested source commit is recorded; later report/plot/verifier changes do
+not change the tested inference/geometry pipeline.
+
+If GitHub CLI is unavailable, create a repository named NavSight-ERIC-Robotics under tsar0705 at
+https://github.com/new (initially private), then run these ordinary Git commands from the project root:
+
+```bash
+git remote add origin https://github.com/tsar0705/NavSight-ERIC-Robotics.git
+git push -u origin main
+```
+
+If an origin already exists, inspect it before changing it. Attach the supplied model/source ZIP to a
+release so reviewers can actually obtain the weights, verify those download links, and obtain the
+requested final confirmation before making repository visibility public. No remote URL or release is
+claimed as created by this local workflow.

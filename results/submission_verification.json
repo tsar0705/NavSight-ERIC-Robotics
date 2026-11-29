@@ -105,6 +105,12 @@
       "reason": "29 tests, 0 failures/errors, 0 skipped"
     },
     {
+      "requirement": "Model manifest classes",
+      "status": "PASS",
+      "evidence": "models\\model_manifest.json",
+      "reason": ""
+    },
+    {
       "requirement": "Model checksum: best.onnx",
       "status": "PASS",
       "evidence": "models\\best.onnx",
@@ -128,7 +134,13 @@
       "evidence": [
         "results\\demo\\boston\\prediction.mp4"
       ],
-      "reason": ""
+      "reason": "Decoded-frame / finite-JSONL / current artifact hash check"
+    },
+    {
+      "requirement": "Clean local checkout",
+      "status": "PARTIAL",
+      "evidence": "results\\fresh_checkout_verification.json",
+      "reason": "New CPU venv reused trusted system packages; not full fresh-machine dependency isolation"
     },
     {
       "requirement": "Physical calibration/distance accuracy",

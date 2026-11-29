@@ -9,6 +9,9 @@
 - No verified negative-only scenes. False-positive behavior on unrestricted road/factory scenes is
   insufficiently characterized. COCO-pretrained features may already be familiar with COCO validation
   distribution; these are local adaptation results, not a novel COCO benchmark.
+- Visual inspection of the actual Boston video shows a yellow pedestrian warning sign mislabeled
+  as a stop sign around six seconds. This false positive is retained. The unannotated video is a
+  qualitative demonstration, not a scored video benchmark; repeated per-frame detections are not unique objects.
 - CPU resource limits motivated 320-pixel inputs and a frozen pretrained backbone stage. Small/distant
   cones can disappear after downsampling. Inspect failure cases and per-class results.
 - Public images do not have project-specific calibrated intrinsics or measured object dimensions.

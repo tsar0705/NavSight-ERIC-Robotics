@@ -98,7 +98,7 @@ def main():
         quantization_text = (
             f"INT8 versus ONNX FP32: {q['predict_speedup']:.3f}x predict throughput, "
             f"{q['artifact_size_reduction_percent']:.2f}% smaller artifact, "
-            f"{q['map50_95_change_percentage_points']:+.3f} mAP50–95 percentage points. "
+            f"{q['map50_95_change_percentage_points']:+.3f} mAP50â€“95 percentage points. "
             "ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite."
         )
     out = Path("results/benchmarks")
@@ -110,7 +110,7 @@ def main():
             w.writeheader()
             w.writerows(configs)
     (out / "benchmark_results.json").write_text(json.dumps(report, indent=2))
-    table = "| Configuration | Precision | MB | Test mAP50–95 | Predict FPS | E2E FPS | P95 ms |\n|---|---|---:|---:|---:|---:|---:|\n"
+    table = "| Configuration | Precision | MB | Test mAP50â€“95 | Predict FPS | E2E FPS | P95 ms |\n|---|---|---:|---:|---:|---:|---:|\n"
     for r in configs:
         ap = f"{r['map50_95']:.4f}" if r["map50_95"] is not None else "unmeasured"
         table += f"| {r['name']} | {r['precision']} | {r['size_mb']:.2f} | {ap} | {r['predict_fps']:.2f} | {r['end_to_end_fps']:.2f} | {r['p95_ms']:.2f} |\n"
@@ -134,7 +134,7 @@ def main():
     for row in earlier:
         benchmark_md += (
             f"- {row['name']} standalone: {row['predict_fps']:.2f} aggregate predict FPS; "
-            f"trial range {min(row['trial_fps']):.2f}–{max(row['trial_fps']):.2f} FPS. Raw evidence: {row['evidence']}.\n"
+            f"trial range {min(row['trial_fps']):.2f}â€“{max(row['trial_fps']):.2f} FPS. Raw evidence: {row['evidence']}.\n"
         )
     benchmark_md += (
         "\nThe earlier passes used separate processes/default wait behavior and showed large timing drift. "
@@ -173,8 +173,8 @@ def main():
     classes = ""
     if per_class.exists():
         for r in csv.DictReader(per_class.open()):
-            classes += f"- {r['class_name']}: precision {float(r['precision']):.4f}, recall {float(r['recall']):.4f}, AP50 {float(r['map50']):.4f}, AP50–95 {float(r['map50_95']):.4f}.\n"
-    readiness = "NOT READY — MANDATORY REQUIREMENTS REMAIN INCOMPLETE"
+            classes += f"- {r['class_name']}: precision {float(r['precision']):.4f}, recall {float(r['recall']):.4f}, AP50 {float(r['map50']):.4f}, AP50â€“95 {float(r['map50_95']):.4f}.\n"
+    readiness = "NOT READY â€” MANDATORY REQUIREMENTS REMAIN INCOMPLETE"
     body = f"""# NavSight technical report
 
 Candidate: **Anantharaman T S**. This is an AI-assisted engineering prototype; candidate review and understanding are required.
@@ -214,7 +214,7 @@ The loaded unfused three-class checkpoint has 2,605,369 parameters (model manife
 The construction log reports 2,590,425 before transfer. This pinned Ultralytics loader retains the source
 classification-branch hidden width to transfer its features, which explains the changed loaded count.
 The nano architecture was selected to reduce compute/storage and support ONNX export. No accuracy
-superiority over larger models is claimed. Upstream Ultralytics/derived-weight licensing is AGPL-3.0;
+superiority over larger models is claimed. The untouched COCO model lacks cone/barrier classes, so a direct three-class pretrained accuracy baseline is unavailable; no unsupported metrics are fabricated. The deployment baseline is the actual fine-tuned checkpoint. Upstream Ultralytics/derived-weight licensing is AGPL-3.0;
 dataset rights are separate, including BDD research/not-for-profit restrictions.
 
 After a one-epoch CPU smoke run, the substantive run completed **{epochs} epochs**, with 320-pixel input,
@@ -246,7 +246,7 @@ Small-object counts use original box height <32 px and are not called COCO AP-sm
 Similar triangles yield Z=fy*H/h for height and Z=fx*W/w for width. Intrinsics are pixels, object
 dimensions metres, and output Z metres. Ultralytics restores boxes to original image coordinates;
 NavSight scales fx/fy/cx/cy to the original source dimensions. Explicit unit tests verify resize invariance.
-Camera-frame centre-point coordinates X=(u-cx)Z/fx and Y=(v-cy)Z/fy give range sqrt(X²+Y²+Z²).
+Camera-frame centre-point coordinates X=(u-cx)Z/fx and Y=(v-cy)Z/fy give range sqrt(XÂ²+YÂ²+ZÂ²).
 Depth and range are distinct. Optional combined estimates flag inconsistent dimensions/pose.
 
 Default intrinsics and class sizes are assumed demonstration values, not measurements for the many
@@ -357,7 +357,7 @@ Held-out detection: {metric_text}. {epochs} completed fine-tuning epochs on CPU.
 
 {comparison_text}
 
-GPU FPS: **unmeasured** — Windows application control blocked the CUDA PyTorch build. The driver alone
+GPU FPS: **unmeasured** â€” Windows application control blocked the CUDA PyTorch build. The driver alone
 does not establish CUDA availability. [Raw evidence](results/gpu_blocker.txt). Physical distance accuracy
 is unvalidated. [Full report](docs/technical_report.md), [benchmark method/results](results/benchmarks/benchmark_report.md).
 

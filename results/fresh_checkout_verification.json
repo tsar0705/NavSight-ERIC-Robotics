@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "phases": [
+    {
+      "phase": "local_git_clone",
+      "returncode": 0
+    },
+    {
+      "phase": "new_cpu_venv",
+      "returncode": 0
+    },
+    {
+      "phase": "install_locked_dependencies",
+      "returncode": 0
+    },
+    {
+      "phase": "install_package",
+      "returncode": 0
+    },
+    {
+      "phase": "dependency_check",
+      "returncode": 0
+    },
+    {
+      "phase": "review_pytorch",
+      "returncode": 0
+    },
+    {
+      "phase": "review_onnx",
+      "returncode": 0
+    },
+    {
+      "phase": "tests",
+      "returncode": 0
+    }
+  ],
+  "duration_seconds": 72.56186530005652,
+  "checkout": "Local Git clone of committed source; model artifacts copied with local distribution",
+  "dependency_isolation": "PARTIAL: new venv with system-site-packages, reusing trusted preinstalled CPU PyTorch",
+  "remote_github_clone": "NOT TESTED",
+  "source_commit": "974184c783dbf16daf713e20ad78848477c623f8"
+}

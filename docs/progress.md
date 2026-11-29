@@ -18,7 +18,7 @@
 - [x] Run final automated tests: 29 passed, zero failures/skips. Ruff formatting/lint and pip check pass.
 - [x] Confirm candidate contacts and approval for public contact inclusion.
 - [x] Write README, technical report, geometry/provenance/optimization/evaluation docs and 50-question interview guide.
-- [ ] Complete clean local Git-checkout/new CPU environment test; full fresh-machine isolation is not claimed.
+- [x] Complete clean local Git-checkout/new CPU environment test: locked install, both backend inferences and 29 tests pass; full fresh-machine isolation is not claimed.
 - [ ] Complete final artifact verification, source ZIP CRC/model-hash checks and final completion report.
 
 ## Commands and debugging evidence

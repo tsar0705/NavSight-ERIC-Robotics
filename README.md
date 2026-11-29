@@ -18,12 +18,12 @@ attribution and restrictions: [notices](THIRD_PARTY_NOTICES.md). [Video output](
 
 Held-out detection: precision=0.7771; recall=0.3755; f1=0.5063; map50=0.4417; map50_95=0.2987. 20 completed fine-tuning epochs on CPU.
 
-- cone: precision 0.7496, recall 0.1762, AP50 0.2172, AP50–95 0.0817.
-- barrier: precision 0.8254, recall 0.4504, AP50 0.5180, AP50–95 0.3349.
-- stop_sign: precision 0.7562, recall 0.5000, AP50 0.5898, AP50–95 0.4795.
+- cone: precision 0.7496, recall 0.1762, AP50 0.2172, AP50â€“95 0.0817.
+- barrier: precision 0.8254, recall 0.4504, AP50 0.5180, AP50â€“95 0.3349.
+- stop_sign: precision 0.7562, recall 0.5000, AP50 0.5898, AP50â€“95 0.4795.
 
 
-| Configuration | Precision | MB | Test mAP50–95 | Predict FPS | E2E FPS | P95 ms |
+| Configuration | Precision | MB | Test mAP50â€“95 | Predict FPS | E2E FPS | P95 ms |
 |---|---|---:|---:|---:|---:|---:|
 | pytorch_cpu | FP32 | 5.46 | 0.2987 | 12.74 | 13.18 | 104.34 |
 | onnx_cpu | FP32 | 10.50 | 0.2987 | 27.98 | 27.05 | 42.92 |
@@ -33,9 +33,9 @@ Held-out detection: precision=0.7771; recall=0.3755; f1=0.5063; map50=0.4417; ma
 - onnx_cpu: 2.196x predict speedup; 54.46% latency reduction; -92.40% artifact-size reduction; +0.00 mAP percentage points.
 - int8_cpu: 2.037x predict speedup; 50.90% latency reduction; 44.23% artifact-size reduction; -0.02 mAP percentage points.
 
-INT8 versus ONNX FP32: 0.927x predict throughput, 71.02% smaller artifact, -0.018 mAP50–95 percentage points. ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite.
+INT8 versus ONNX FP32: 0.927x predict throughput, 71.02% smaller artifact, -0.018 mAP50â€“95 percentage points. ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite.
 
-GPU FPS: **unmeasured** — Windows application control blocked the CUDA PyTorch build. The driver alone
+GPU FPS: **unmeasured** â€” Windows application control blocked the CUDA PyTorch build. The driver alone
 does not establish CUDA availability. [Raw evidence](results/gpu_blocker.txt). Physical distance accuracy
 is unvalidated. [Full report](docs/technical_report.md), [benchmark method/results](results/benchmarks/benchmark_report.md).
 
@@ -161,7 +161,7 @@ CI is provided for lightweight tests; remote GitHub Actions execution is not cla
 
 ## Review before submission
 
-NOT READY — MANDATORY REQUIREMENTS REMAIN INCOMPLETE: GitHub upload/release verification and candidate annotation/assessment review remain.
+NOT READY â€” MANDATORY REQUIREMENTS REMAIN INCOMPLETE: GitHub upload/release verification and candidate annotation/assessment review remain.
 Physical calibration and GPU/target-device measurements are documented limitations. Do not use this pipeline
 to control a robot without independent validation. [Limitations](docs/limitations.md), [requirements traceability](docs/requirements_traceability.md),
 [reproduction/publishing commands](docs/reproducibility.md), [interview guide](docs/interview_preparation.md), [email draft](docs/submission_email.txt).

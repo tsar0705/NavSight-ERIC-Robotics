@@ -75,6 +75,14 @@ def main():
     model_manifest = Path("models/model_manifest.json")
     if model_manifest.exists():
         mm = json.loads(model_manifest.read_text())
+        add(
+            "Model manifest classes",
+            "PASS"
+            if mm.get("names") == {"0": "cone", "1": "barrier", "2": "stop_sign"}
+            and len(mm.get("artifacts", [])) >= 2
+            else "FAIL",
+            str(model_manifest),
+        )
         for item in mm.get("artifacts", []):
             p = Path(item["path"])
             ok = p.exists() and hashlib.sha256(p.read_bytes()).hexdigest() == item["sha256"]
@@ -82,7 +90,28 @@ def main():
     else:
         add("Model manifest", "FAIL", str(model_manifest))
     videos = list(Path("results/demo").glob("**/*.mp4"))
-    add("Video inference artifact", "PASS" if videos else "NOT TESTED", [str(p) for p in videos])
+    video_report = Path("results/demo/verification.json")
+    video_ok = False
+    if videos and video_report.exists():
+        v = json.loads(video_report.read_text())
+        video_ok = v.get("status") == "PASS" and hashlib.sha256(videos[0].read_bytes()).hexdigest() == v.get(
+            "output_sha256"
+        )
+    add(
+        "Video inference artifact",
+        "PASS" if video_ok else "NOT TESTED",
+        [str(p) for p in videos],
+        "Decoded-frame / finite-JSONL / current artifact hash check",
+    )
+    fresh = Path("results/fresh_checkout_verification.json")
+    add(
+        "Clean local checkout",
+        "PARTIAL"
+        if fresh.exists() and json.loads(fresh.read_text()).get("status") == "PASS"
+        else "NOT TESTED",
+        str(fresh),
+        "New CPU venv reused trusted system packages; not full fresh-machine dependency isolation",
+    )
     for name, reason in [
         ("Physical calibration/distance accuracy", "Requires measured camera/object data"),
         ("Annotation completeness", "Human cross-vocabulary target audit required"),

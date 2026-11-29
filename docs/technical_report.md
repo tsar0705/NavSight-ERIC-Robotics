@@ -39,7 +39,7 @@ The loaded unfused three-class checkpoint has 2,605,369 parameters (model manife
 The construction log reports 2,590,425 before transfer. This pinned Ultralytics loader retains the source
 classification-branch hidden width to transfer its features, which explains the changed loaded count.
 The nano architecture was selected to reduce compute/storage and support ONNX export. No accuracy
-superiority over larger models is claimed. Upstream Ultralytics/derived-weight licensing is AGPL-3.0;
+superiority over larger models is claimed. The untouched COCO model lacks cone/barrier classes, so a direct three-class pretrained accuracy baseline is unavailable; no unsupported metrics are fabricated. The deployment baseline is the actual fine-tuned checkpoint. Upstream Ultralytics/derived-weight licensing is AGPL-3.0;
 dataset rights are separate, including BDD research/not-for-profit restrictions.
 
 After a one-epoch CPU smoke run, the substantive run completed **20 epochs**, with 320-pixel input,
@@ -57,9 +57,9 @@ Actual training is CPU; GPU results are unmeasured. A Colab notebook is prepared
 
 precision=0.7771; recall=0.3755; f1=0.5063; map50=0.4417; map50_95=0.2987
 
-- cone: precision 0.7496, recall 0.1762, AP50 0.2172, AP50–95 0.0817.
-- barrier: precision 0.8254, recall 0.4504, AP50 0.5180, AP50–95 0.3349.
-- stop_sign: precision 0.7562, recall 0.5000, AP50 0.5898, AP50–95 0.4795.
+- cone: precision 0.7496, recall 0.1762, AP50 0.2172, AP50â€“95 0.0817.
+- barrier: precision 0.8254, recall 0.4504, AP50 0.5180, AP50â€“95 0.3349.
+- stop_sign: precision 0.7562, recall 0.5000, AP50 0.5898, AP50â€“95 0.4795.
 
 
 Ultralytics P/R use the evaluated split's smoothed mean-F1 operating point; the displayed F1 is the harmonic mean of
@@ -74,7 +74,7 @@ Small-object counts use original box height <32 px and are not called COCO AP-sm
 Similar triangles yield Z=fy*H/h for height and Z=fx*W/w for width. Intrinsics are pixels, object
 dimensions metres, and output Z metres. Ultralytics restores boxes to original image coordinates;
 NavSight scales fx/fy/cx/cy to the original source dimensions. Explicit unit tests verify resize invariance.
-Camera-frame centre-point coordinates X=(u-cx)Z/fx and Y=(v-cy)Z/fy give range sqrt(X²+Y²+Z²).
+Camera-frame centre-point coordinates X=(u-cx)Z/fx and Y=(v-cy)Z/fy give range sqrt(XÂ²+YÂ²+ZÂ²).
 Depth and range are distinct. Optional combined estimates flag inconsistent dimensions/pose.
 
 Default intrinsics and class sizes are assumed demonstration values, not measurements for the many
@@ -92,7 +92,7 @@ No real-world distance MAE/RMSE is reported without measured ground truth.
 
 ## Optimization and fair timing
 
-| Configuration | Precision | MB | Test mAP50–95 | Predict FPS | E2E FPS | P95 ms |
+| Configuration | Precision | MB | Test mAP50â€“95 | Predict FPS | E2E FPS | P95 ms |
 |---|---|---:|---:|---:|---:|---:|
 | pytorch_cpu | FP32 | 5.46 | 0.2987 | 12.74 | 13.18 | 104.34 |
 | onnx_cpu | FP32 | 10.50 | 0.2987 | 27.98 | 27.05 | 42.92 |
@@ -102,7 +102,7 @@ No real-world distance MAE/RMSE is reported without measured ground truth.
 - onnx_cpu: 2.196x predict speedup; 54.46% latency reduction; -92.40% artifact-size reduction; +0.00 mAP percentage points.
 - int8_cpu: 2.037x predict speedup; 50.90% latency reduction; 44.23% artifact-size reduction; -0.02 mAP percentage points.
 
-INT8 versus ONNX FP32: 0.927x predict throughput, 71.02% smaller artifact, -0.018 mAP50–95 percentage points. ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite.
+INT8 versus ONNX FP32: 0.927x predict throughput, 71.02% smaller artifact, -0.018 mAP50â€“95 percentage points. ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite.
 
 The final CPU suite rotates model order across trials in a common process and disables inactive thread spinning. It uses matched in-memory inputs, batch one, 320 square resolution,
 confidence .25, IoU .7, four intra-op CPU threads, 20 warm-up calls and three trials of 100 samples.
@@ -152,7 +152,7 @@ Contact details were confirmed in chat: Anantharaman T S; tsar0705; anantharaama
 8778921236. Public contact inclusion was approved. GitHub publication still needs the requested final
 confirmation, remote upload and release-artifact verification; no recruiter email was sent.
 
-Final submission verdict: **NOT READY — MANDATORY REQUIREMENTS REMAIN INCOMPLETE**, because the required GitHub upload is not yet completed
+Final submission verdict: **NOT READY â€” MANDATORY REQUIREMENTS REMAIN INCOMPLETE**, because the required GitHub upload is not yet completed
 and the candidate annotation/assessment review remains outstanding. Local technical results above are
 independent of that publication status. See docs/requirements_traceability.md.
 

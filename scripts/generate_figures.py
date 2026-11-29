@@ -74,8 +74,19 @@ def main():
         for row in rows:
             if row.get("map50_95") is not None:
                 ax.scatter(row["predict_fps"], row["map50_95"])
-                ax.annotate(row["name"], (row["predict_fps"], row["map50_95"]))
+                offset = -28 if row["name"] == "int8_cpu" else 14
+                ax.annotate(
+                    row["name"],
+                    (row["predict_fps"], row["map50_95"]),
+                    xytext=(0, offset),
+                    textcoords="offset points",
+                    ha="center",
+                    fontsize=9,
+                )
         ax.set(xlabel="Predict FPS", ylabel="Held-out mAP50–95", title="Measured accuracy / speed")
+        ax.set_ylim(0, 1)
+        ax.set_xlim(0, max(r["predict_fps"] for r in rows) * 1.25)
+        ax.grid(alpha=0.2)
         fig.tight_layout()
         fig.savefig(out / "accuracy_speed.png", dpi=160)
         plt.close(fig)
