@@ -7,7 +7,7 @@
 - [x] Export ONNX, check tensor parity, quantize with training data and evaluate regression.
 - [x] Profile integer CPU operations and measure warmed CPU performance under matched settings.
 - [x] Execute automated unit/synthetic/real-model tests.
-- [x] Provide attributed real predictions/video, experiment evidence, model hashes and source archive tooling.
+- [x] Provide attributed real predictions/video, experiment evidence, model hashes and source archive (CRC and packaged model hashes verified).
 - [ ] Review missing cross-vocabulary labels, small-object recall and assessment rules about AI assistance.
 - [ ] Complete physical camera/object calibration and controlled distance validation if claiming metric accuracy.
 - [ ] Execute GPU/target-edge measurements in an allowed runtime if required; local CUDA import is blocked.

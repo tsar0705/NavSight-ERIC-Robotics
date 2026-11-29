@@ -1,0 +1,14 @@
+{
+  "tracked_files": 227,
+  "tracked_bytes": 23511900,
+  "forbidden_tracked_paths": [],
+  "secret_pattern_findings_paths_only": [],
+  "broken_markdown_file_links": [],
+  "status": "PASS",
+  "manual_checks": {
+    "license_scope": "Research use and selected sample attributions documented; candidate publication review remains",
+    "contact_details": "Confirmed and public inclusion approved in chat",
+    "github_publication": "NOT COMPLETED"
+  },
+  "notes": "Pattern scan cannot guarantee absence of every possible secret; raw datasets and venvs are excluded."
+}

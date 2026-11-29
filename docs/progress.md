@@ -19,7 +19,7 @@
 - [x] Confirm candidate contacts and approval for public contact inclusion.
 - [x] Write README, technical report, geometry/provenance/optimization/evaluation docs and 50-question interview guide.
 - [x] Complete clean local Git-checkout/new CPU environment test: locked install, both backend inferences and 29 tests pass; full fresh-machine isolation is not claimed.
-- [ ] Complete final artifact verification, source ZIP CRC/model-hash checks and final completion report.
+- [x] Complete final artifact verification (zero automatic failures), source ZIP CRC/model-hash checks and final A–K completion report.
 
 ## Commands and debugging evidence
 
