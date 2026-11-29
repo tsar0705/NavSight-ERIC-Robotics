@@ -1,0 +1,13 @@
+names: {0: cone, 1: barrier, 2: stop_sign}
+sources:
+  bdd100k_roadwork:
+    3: {original: Cone, target: 0, rationale: Roadwork cone instance}
+    6: {original: Barricade, target: 1, rationale: Temporary physical roadwork barricade}
+    7: {original: Barrier, target: 1, rationale: Roadwork physical barrier}
+  coco2017_val:
+    13: {original: stop sign, target: 2, rationale: Explicit stop-sign category, sign face excluding pole}
+excluded:
+  - BDD100K generic traffic sign is NOT a stop sign label.
+  - ROADWork fence, drum, tubular marker, and vertical panel are excluded.
+  - Images with no target source annotation are not treated as verified negative images.
+annotation_scope_risk: Each source annotates its own vocabulary; missing cross-source target labels require a human completeness audit.

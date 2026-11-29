@@ -1,8 +1,10 @@
 import argparse
+import json
 from dataclasses import asdict
 from pathlib import Path
-import json
+
 import yaml
+
 from navsight.calibration import calibrate
 
 
@@ -15,7 +17,9 @@ def main():
     p.add_argument("--output", type=Path, default=Path("configs/calibrated_camera.yaml"))
     a = p.parse_args()
     camera, report = calibrate(sorted(a.images.glob("*.jpg")), a.columns, a.rows, a.square_m)
-    a.output.write_text(yaml.safe_dump(asdict(camera)))
+    config = asdict(camera)
+    config["distortion"] = report["distortion"]
+    a.output.write_text(yaml.safe_dump(config))
     a.output.with_suffix(".json").write_text(json.dumps(report, indent=2))
 
 

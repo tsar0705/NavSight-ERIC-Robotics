@@ -1,8 +1,10 @@
 """Image, video and webcam CLI. Run from the repository root."""
+
 import argparse
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent/"src"))
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 
 def main():
@@ -15,21 +17,24 @@ def main():
     p.add_argument("--dimensions", default="configs/object_dimensions.yaml")
     p.add_argument("--output", default="results/predictions")
     p.add_argument("--device", default="cpu")
-    p.add_argument("--imgsz", type=int, default=416)
+    p.add_argument("--imgsz", type=int, default=320)
     p.add_argument("--conf", type=float, default=0.25)
     p.add_argument("--iou", type=float, default=0.7)
     p.add_argument("--half", action="store_true")
     p.add_argument("--show", action="store_true")
     args = parser.parse_args()
     import yaml
+
     from navsight.detector import Detector
     from navsight.distance_estimator import Camera
     from navsight.pipeline import Pipeline
+
     camera = Camera(**yaml.safe_load(Path(args.camera).read_text()))
     dimensions = yaml.safe_load(Path(args.dimensions).read_text())
     try:
-        Pipeline(Detector(args.model, args.device, args.imgsz, args.conf, args.iou, args.half),
-                 camera, dimensions).run(args.source, args.output, args.show)
+        Pipeline(
+            Detector(args.model, args.device, args.imgsz, args.conf, args.iou, args.half), camera, dimensions
+        ).run(args.source, args.output, args.show)
     except (ValueError, OSError) as e:
         parser.exit(2, f"NavSight: {e}\n")
 

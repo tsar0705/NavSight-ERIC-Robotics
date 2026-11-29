@@ -1,0 +1,27 @@
+To: info@ericrobotics.com
+Cc: Parmeet.khatat@ericrobotics.com; shubham.petkar@ericrobotics.com; abhishek.singh@ericrobotics.com; muskan.sohaney@ericrobotics.com
+Subject: Re: Machine Learning Technical Assignment – ERIC Robotics
+
+Dear ERIC Robotics Talent Team,
+
+Thank you for the opportunity to complete the Machine Learning technical assignment.
+
+Full Name: Anantharaman T S
+GitHub Username: tsar0705
+Assignment Repository: [INSERT VERIFIED REPOSITORY URL AFTER PUBLICATION]
+
+My NavSight submission implements object detection and geometric distance estimation for robotics
+perception, including dataset preparation, transfer-learning and evaluation tooling, CPU deployment
+experiments, and reproducibility instructions. Please refer to the technical report for the actual
+completed experiments, their results, and documented limitations. Public-image distance estimates
+use assumed geometry; physical calibration/accuracy remain unvalidated. Local CUDA execution was
+blocked by Windows application control, so no GPU FPS is claimed.
+
+I look forward to your feedback and the next steps in the recruitment process.
+
+Best regards,
+Anantharaman T S
+anantharaaman.ts@gmail.com
+8778921236
+
+DRAFT ONLY — not sent. Replace the repository URL and recheck the final experiment status before sending.

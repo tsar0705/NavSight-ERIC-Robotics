@@ -1,0 +1,30 @@
+access_date: '2026-11-29'
+sources:
+  - name: BDD100K work zones, ROADWork discovered annotated subset
+    publisher: BDD100K (UC Berkeley); ROADWork (Anurag Ghosh et al., CMU)
+    source: https://github.com/anuragxel/roadwork-dataset
+    download: https://huggingface.co/datasets/anuragxel/roadwork-dataset/resolve/main/discovered_subsets_with_annotations.zip
+    underlying_data_license: BDD100K educational/research/not-for-profit license; commercial rights restricted
+    annotation_license: Open Data Commons Attribution License v1.0 (ROADWork)
+    original_classes: [Cone, Barrier, Barricade, Fence, Drum, Worker, Work Vehicle, Other]
+    mapped_classes: [cone, barrier]
+    images_used: 368
+    annotations_used: 1137
+    processing: COCO xywh to normalized YOLO; source IDs 3/6/7; per-video image grouped split seed 42
+    redistribution: Raw images omitted from Git and submission archive. Preserve BDD license for derived visuals.
+  - name: COCO 2017 validation, explicit stop-sign subset
+    publisher: COCO Consortium; original photographers listed in annotations
+    source: https://cocodataset.org/
+    mirror: https://huggingface.co/datasets/merve/coco
+    original_annotation_sha256: e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f
+    license: Annotations CC BY 4.0; individual images retain original Flickr license
+    original_classes: [stop sign]
+    mapped_classes: [stop_sign]
+    images_used: 69
+    annotations_used: 75
+    processing: Category 13 only; split the original validation subset for local transfer-learning experiment
+    redistribution: Raw images omitted; per-image original URL and license recorded in results/dataset/coco_provenance.json
+limitations:
+  - This is a small dataset with no verified negative-only scenes.
+  - Source/class confounding and incomplete cross-vocabulary labels can bias results.
+  - COCO images are not a novel unseen benchmark for a COCO-pretrained detector; report local adaptation only.
