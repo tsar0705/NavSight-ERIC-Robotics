@@ -1,0 +1,65 @@
+import json
+from pathlib import Path
+import cv2
+from navsight.distance_estimator import estimate
+from navsight.visualization import annotate
+
+
+class Pipeline:
+    def __init__(self, detector, camera, dimensions):
+        self.detector, self.camera, self.dimensions = detector, camera, dimensions
+
+    def process(self, image, frame_id=0, timestamp_seconds=0.0):
+        camera = self.camera.scaled(image.shape[1], image.shape[0])
+        detections = self.detector.predict(image)
+        for d in detections:
+            d.update(estimate(d["bbox_xyxy"], camera, self.dimensions.get(d["class_name"], {})))
+            d["track_id"] = None
+        return annotate(image, detections), dict(frame_id=frame_id,
+            timestamp_seconds=timestamp_seconds, detections=detections)
+
+    def run(self, source, output, show=False):
+        out = Path(output)
+        out.mkdir(parents=True, exist_ok=True)
+        image = None if str(source).isdigit() else cv2.imread(str(source))
+        if image is not None:
+            visual, record = self.process(image)
+            if not cv2.imwrite(str(out/"prediction.jpg"), visual):
+                raise OSError("Could not write prediction image")
+            (out/"detections.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
+            return
+        cap = cv2.VideoCapture(int(source) if str(source).isdigit() else str(source))
+        writer = None
+        try:
+            if not cap.isOpened():
+                raise ValueError(f"Cannot open image/video/camera: {source}")
+            fps = cap.get(cv2.CAP_PROP_FPS)
+            fps = fps if 0 < fps < 240 else 30
+            with (out/"detections.jsonl").open("w", encoding="utf-8") as stream:
+                frame_id = 0
+                while True:
+                    ok, image = cap.read()
+                    if not ok:
+                        break
+                    timestamp = cap.get(cv2.CAP_PROP_POS_MSEC)/1000
+                    visual, record = self.process(image, frame_id, timestamp)
+                    if writer is None:
+                        writer = cv2.VideoWriter(str(out/"prediction.mp4"), cv2.VideoWriter_fourcc(*"mp4v"),
+                                                 fps, (image.shape[1], image.shape[0]))
+                        if not writer.isOpened():
+                            raise OSError("Could not open video writer")
+                    writer.write(visual)
+                    stream.write(json.dumps(record)+"\n")
+                    frame_id += 1
+                    if show:
+                        cv2.imshow("NavSight", visual)
+                        if cv2.waitKey(1) & 0xFF == ord("q"):
+                            break
+                if frame_id == 0:
+                    raise ValueError("Source contains no decodable frames")
+        finally:
+            cap.release()
+            if writer:
+                writer.release()
+            if show:
+                cv2.destroyAllWindows()
