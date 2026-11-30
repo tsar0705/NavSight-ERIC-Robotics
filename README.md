@@ -1,184 +1,69 @@
 # NavSight
 
-**Edge-Optimized Object Detection and Geometric Distance Estimation for Robotic Navigation**
+**Object detection and geometric distance estimation for robotic navigation**
 
-ERIC Robotics technical assignment by **Anantharaman T S**. A modular YOLO11n pipeline for cones,
-temporary barriers and stop signs, with pinhole depth, image/video/webcam inference, structured output,
-camera calibration, real transfer-learning/evaluation evidence and CPU deployment comparisons.
+ERIC Robotics technical assignment by **Anantharaman T S**. YOLO11n detects cones, temporary barriers and stop signs. The pipeline provides approximate pinhole depth, image/video/webcam inference, structured JSON, tracking and EMA, sparse cone optical flow, illustrative bird's-eye projection, camera-calibration utilities and a synthetic stereo geometry demonstration.
 
-**Status:** local prototype with documented limitations. GitHub publication is pending; this is not a
-safety-certified navigation/control system. Public-image metre estimates use assumed intrinsics/sizes.
+**Status: local research prototype with documented limitations.** Real distance calibration/validation is pending because physical equipment is unavailable. Public-image metre estimates use assumed intrinsics and object dimensions. This is not a safety-certified autonomous-control system. GitHub publication awaits candidate authorization.
 
-![Actual BDD prediction](results/predictions/bdd_cone/prediction.jpg)
+![Actual Phase 2 demo frames](results/phase2/demo/boston_extras/uniform_timestamps.jpg)
 
-Actual fine-tuned inference; approximate depth, not measured physical distance. BDD100K/ROADWork
-attribution and restrictions: [notices](THIRD_PARTY_NOTICES.md). [Video output](results/demo/boston/prediction.mp4).
+Actual inference at fixed timestamps, including mistakes. The Boston clip is qualitative: overlap with ROADWork training scenes is unverified. [Full video](results/phase2/demo/boston_extras/prediction.mp4). BDD/ROADWork attribution and restrictions apply: [notices](THIRD_PARTY_NOTICES.md).
 
-## Measured results
+## Measured improvement
 
-Held-out detection: precision=0.7771; recall=0.3755; f1=0.5063; map50=0.4417; map50_95=0.2987. 20 completed fine-tuning epochs on CPU.
+The protected **102-image subset** reports baseline-320 AP50–95 **0.2389**, selected-640 AP50–95 **0.3940**, selected precision **0.7633**, recall **0.5049**. It contains22 ROADWork images from videos absent from train/validation and80 COCO image holdouts whose scene independence is unverified. This metadata-only subset was frozen before any test evaluation. Full180 image-holdout results are reported separately because longer ROADWork recordings overlap train/validation. P/R use the evaluation split's mean-F1 point; deployed thresholds use validation only. Selected run: `d_expanded`. Resolution, training and expansion all contribute; inference-only640 is a separate ablation.
 
-- cone: precision 0.7496, recall 0.1762, AP50 0.2172, AP50â€“95 0.0817.
-- barrier: precision 0.8254, recall 0.4504, AP50 0.5180, AP50â€“95 0.3349.
-- stop_sign: precision 0.7562, recall 0.5000, AP50 0.5898, AP50â€“95 0.4795.
+The original 45-image benchmark and all baseline weights/results remain preserved. Historical failure observations influenced development, so its results are labeled historical. V2 contains **1,655 train / 245 validation / 180 new test / 45 historical test** images, including 30 reviewed train-only negative crops. Five missing stop faces were corrected in training/validation. Image/annotation hashes, scene grouping and split limitations are recorded in the manifest.
 
+Actual CUDA training and inference work in an isolated Ubuntu 24.04 WSL2 environment with Python 3.12, Torch 2.10+cu128 and RTX 3050 6 GB. Native Windows CUDA loading remains blocked by application control; no security policy was changed. [Measured model/benchmark report](docs/model_improvement_report.md) includes matched CPU/GPU FP32/FP16 timings, ONNX parity, INT8 accuracy and executed integer-kernel evidence. [Completion and traceability](docs/phase2_completion_report.md) identifies pending requirements.
 
-| Configuration | Precision | MB | Test mAP50â€“95 | Predict FPS | E2E FPS | P95 ms |
-|---|---|---:|---:|---:|---:|---:|
-| pytorch_cpu | FP32 | 5.46 | 0.2987 | 12.74 | 13.18 | 104.34 |
-| onnx_cpu | FP32 | 10.50 | 0.2987 | 27.98 | 27.05 | 42.92 |
-| int8_cpu | mixed INT8 QDQ | 3.04 | 0.2985 | 25.95 | 23.38 | 63.71 |
+![New test comparison](results/phase2/figures/new_test_comparison.png)
 
+## Install
 
-- onnx_cpu: 2.196x predict speedup; 54.46% latency reduction; -92.40% artifact-size reduction; +0.00 mAP percentage points.
-- int8_cpu: 2.037x predict speedup; 50.90% latency reduction; 44.23% artifact-size reduction; -0.02 mAP percentage points.
+Run from the extracted project root. WSL/Linux Python 3.12 was independently verified. For GPU, first install the official pinned CUDA wheels; use the CPU index instead for a CPU-only installation.
 
-INT8 versus ONNX FP32: 0.927x predict throughput, 71.02% smaller artifact, -0.018 mAP50â€“95 percentage points. ONNX FP32 is the measured CPU recommendation; INT8 is a storage option and was slower in the final suite.
-
-GPU FPS: **unmeasured** â€” Windows application control blocked the CUDA PyTorch build. The driver alone
-does not establish CUDA availability. [Raw evidence](results/gpu_blocker.txt). Physical distance accuracy
-is unvalidated. [Full report](docs/technical_report.md), [benchmark method/results](results/benchmarks/benchmark_report.md).
-
-## Quick start
-
-Python 3.14 was tested on Windows. Use a virtual environment; install CPU PyTorch first, then pinned
-dependencies and the package. Other Python 3.11+ systems are not claimed as locally tested.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cpu
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt -r requirements-dev.txt
 python -m pip install -e . --no-deps
-python main.py infer --source data/samples/bdd_cone.jpg --model models/best.pt --output results/example
+python -m pip check
+python -m pytest -q
 ```
 
-Weights are supplied in the local submission ZIP under models/best.pt and best.onnx, with
-[SHA256/provenance](models/model_manifest.json). They are excluded from ordinary Git. If reviewing a
-source-only checkout, obtain the supplied archive or reproduce training; no external download URL is
-claimed. The local CPU environment reused preinstalled CPU PyTorch; application-control restrictions
-can affect a fresh wheel installation. See the [reproduction and clean-checkout notes](docs/reproducibility.md).
+CPU alternative for the torch installation: `--index-url https://download.pytorch.org/whl/cpu`. On Windows, use `.venv\Scripts\Activate.ps1`; native CUDA availability is not implied. The supplied [Colab notebook](notebooks/NavSight_GPU_Training_and_Benchmarking.ipynb) is a portable fallback, statically checked but not claimed as Colab-executed. WSL reproduction details and the exact installed package lock are under `results/phase2/gpu/`.
+
+If WSL reports missing `ensurepip`, the verified non-administrator bootstrap is `curl -L https://bootstrap.pypa.io/virtualenv.pyz -o /tmp/navsight-virtualenv.pyz` followed by `python3 /tmp/navsight-virtualenv.pyz .venv`. Then activate and run the install commands above. This uses official PyPA tooling without inheriting system packages or changing Windows security policy.
+
+## Run
 
 ```bash
-python main.py infer --source input.mp4 --model models/best.onnx --device cpu --output results/video
-python main.py infer --source 0 --model models/best.pt --device cpu --show --output results/webcam
+python main.py infer --source data/samples/bdd_cone.jpg --model models/phase2/best.onnx --imgsz 640 --output results/my_image
+python main.py infer --source your_video.mp4 --model models/phase2/best.pt --device 0 --imgsz 640 --tracking --optical-flow --birdseye --class-thresholds results/phase2/operating_points/selected_val/thresholds.yaml --output results/my_video
+python main.py infer --source 0 --model models/phase2/best.onnx --imgsz 640 --tracking --show --output results/my_camera
 ```
 
-Image output: prediction.jpg + detections.json. Video/webcam: prediction.mp4 + timestamped JSONL.
-Use --camera and --dimensions to supply measured camera/object profiles. --imgsz, --conf and --iou
-control inference. Model format selects PyTorch/ONNX automatically. Headless saving is default.
+Omit `--device 0` for CPU. Selected weights are `models/phase2/best.pt`, `best.onnx` and `navsight_int8.onnx`; [artifact hashes](models/phase2/model_manifest.json). Original default CLI model/size remain compatible with Phase 1; explicitly pass the Phase 2 paths and 640 pixels as above. Outputs include annotated media and JSON/JSONL, confidence, boxes, distance reliability, raw/smoothed estimates and optional motion/BEV records. Optical flow is apparent pixels/frame including camera motion. BEV is illustrative and nonmetric. IoU tracking can fragment identities, and EMA adds lag.
 
-## Dataset and transfer learning
+## Reproduce and inspect
 
-Standard BDD100K labels cannot be relabeled wholesale as the requested classes. This project genuinely
-uses 368 BDD100K images with ROADWork's extra cone/barrier/barricade annotations, plus 69 COCO explicit
-stop-sign images. [Provenance](data/sources.yaml), [mapping](data/class_mapping.yaml), [strategy](docs/dataset_strategy.md).
+- [Model improvement report](docs/model_improvement_report.md): ablations, common validation selection, new/historical test metrics, class/size recall, threshold curves, training and matched benchmarks.
+- [Initial audit](docs/phase2_initial_audit.md): baseline protocol corrections and safe GPU diagnosis.
+- [Versioned manifest](results/phase2/dataset/manifest_v2.json), [integrity audit](results/phase2/dataset/integrity_audit.json), [annotation decisions](data/annotation_reviews.json).
+- `python scripts/restore_phase2_dataset.py --download`: restores exact images/labels from pinned metadata and public sources. Requires network and acceptance of source licenses; full data are excluded from the archive. Never use test images for calibration/training.
+- `scripts/run_phase2_stage1.sh`, `run_phase2_stage2.sh`, `run_phase2_final_measurements.sh`: exact experiment sequence. These refuse to overwrite recorded runs; reproduce in a separate checkout/output tree. Stage 1 requires restoring the original `data/processed` via the Phase 1 preparation scripts; the portable notebook restores v2 directly.
+- `python scripts/demo_stereo_geometry.py`: explicitly synthetic known-geometry stereo exercise, with CSV and plots.
+- [Physical capture procedure](docs/physical_validation_phase2.md), [printable chessboard](results/phase2/physical_validation/chessboard_20mm.svg): prepared, no real measurements claimed.
+- `PYTHONPATH=src python scripts/phase2_smoke.py`: source-location, dependency, test, three-backend and video smoke verification in an extracted bundle.
 
-- train: 327 images; cone 318, barrier 522, stop sign 57 boxes.
-- val: 65 images; cone 71, barrier 112, stop sign 10 boxes.
-- test: 45 images; cone 51, barrier 63, stop sign 8 boxes.
+Known limits include incomplete annotation audit, unknown COCO geographic independence, small/occluded misses and sign false positives, assumed physical dimensions/intrinsics, qualitative homography and lack of production safety validation. Preserve failed examples and consult all reliability flags.
 
-The 75/15/10 grouped, source-stratified split uses seed 42 and SHA256 deduplication. No near-duplicate
-candidates were found by the configured dHash scan. Label completeness, source/class confounding and
-only eight stop-sign test boxes limit generalization. COCO's original validation subset is resplit for
-this local experiment; these are not official COCO benchmark scores.
+## Contact and licensing
 
-```bash
-python scripts/download_datasets.py
-python scripts/prepare_dataset.py
-python scripts/validate_dataset.py
-python scripts/check_near_duplicates.py
-python scripts/train.py --epochs 1 --imgsz 320 --batch 4 --name smoke --device cpu
-python scripts/train.py --epochs 20 --imgsz 320 --batch 8 --freeze 10 --name finetune --device cpu
-python scripts/evaluate.py --device cpu
-python scripts/export_model.py
-python scripts/compare_backends.py
-python scripts/quantize_model.py
-python scripts/evaluate.py --model models/navsight_int8.onnx --device cpu --name int8_test
-```
+Anantharaman T S · GitHub [tsar0705](https://github.com/tsar0705) · [anantharaaman.ts@gmail.com](mailto:anantharaaman.ts@gmail.com) · 8778921236. Candidate approved these public contact details. Repository publication and recruiter email sending remain pending candidate actions.
 
-YOLO11n initializes official COCO weights; a smoke run precedes substantive adaptation. The first ten
-layers are frozen to fit CPU constraints. AdamW, mild geometric/HSV augmentation and validation-based
-checkpoint selection are used. [Training curves](results/figures/training_curves.png),
-[confusion matrix](results/evaluation/pytorch_test/confusion_matrix.png), [failure analysis](results/evaluation/error_analysis.md).
-Raw datasets and unneeded checkpoints are not redistributed. [Colab workflow](notebooks/training_colab.ipynb) is prepared, not executed.
-
-## Geometry and calibration
-
-Optical-axis depth **Z = fy H / h** (or fx W / w). Focal length is pixels, physical dimensions metres,
-and box dimensions source pixels. Intrinsics scale with full-frame resizing; detector letterbox padding
-is restored before geometry. Camera-frame range is separately computed from the selected box centre.
-Unknown size, occlusion, truncation and pose can bias estimates. Detector confidence is not distance confidence.
-
-```bash
-python scripts/calibrate_camera.py calibration_images --columns 9 --rows 6 --square-m 0.025
-python scripts/evaluate_distance.py
-python scripts/evaluate_distance.py --csv measured_distances.csv
-```
-
-The first distance command validates synthetic arithmetic only. Use independently measured ground truth
-for the CSV command. Default intrinsics/dimensions are examples, not physical calibration. [Derivation,
-capture procedure, uncertainty and stereo theory](docs/geometry.md).
-
-## Architecture and layout
-
-```mermaid
-flowchart LR
- A[Image / video / webcam] --> B[Undistort / letterbox]
- B --> C[Fine-tuned YOLO11n: PyTorch or ONNX]
- C --> D[NMS / original-coordinate boxes]
- D --> E[Geometric depth / range / status]
- E --> F[Overlay and JSON / JSONL]
-```
-
-src/navsight contains detection, geometry, calibration, rendering and pipeline modules. scripts contains
-repeatable data/training/evaluation/export/quantization/benchmark/audit tools. configs holds documented
-camera, object and experiment settings. tests, results, docs and notebooks contain verification/evidence.
-The stack is Python, PyTorch, Ultralytics, OpenCV, NumPy, ONNX Runtime, PyYAML, Matplotlib, pytest and Ruff.
-Pinned tested dependencies and a measured Windows dependency closure are included. [Detailed architecture](docs/architecture.md).
-
-## Optimization and verification
-
-```bash
-python scripts/benchmark_suite.py
-python scripts/benchmark.py --device cpu --name pytorch_cpu
-python scripts/benchmark.py --model models/best.onnx --device cpu --name onnx_cpu
-python scripts/benchmark.py --model models/navsight_int8.onnx --device cpu --name int8_cpu
-python scripts/analyze_errors.py
-python -m pytest -v
-python -m ruff check src scripts tests main.py
-python scripts/verify_submission.py
-```
-
-Benchmarks separate backend-forward, predict and full geometry/annotation timings, with matched four-thread
-CPU settings, warmed execution and recorded latency distributions. Accuracy is re-evaluated after export
-and quantization. INT8 calibration uses training data only. [Optimization report](docs/optimization.md),
-[test log](results/test_report.txt), [submission verifier](results/submission_verification.json).
-
-Optional extras: stereo/epipolar theory documented; ground-plane ray intersection unit tested. Homography
-demo, optical flow, temporal smoothing/tracking, ROS 2, Docker and actual edge-device deployment are deferred.
-CI is provided for lightweight tests; remote GitHub Actions execution is not claimed.
-
-## Review before submission
-
-NOT READY â€” MANDATORY REQUIREMENTS REMAIN INCOMPLETE: GitHub upload/release verification and candidate annotation/assessment review remain.
-Physical calibration and GPU/target-device measurements are documented limitations. Do not use this pipeline
-to control a robot without independent validation. [Limitations](docs/limitations.md), [requirements traceability](docs/requirements_traceability.md),
-[reproduction/publishing commands](docs/reproducibility.md), [interview guide](docs/interview_preparation.md), [email draft](docs/submission_email.txt).
-
-## License, references and contact
-
-Source and derived YOLO model obligations: [AGPL-3.0](LICENSE), subject to separate [third-party/data notices](THIRD_PARTY_NOTICES.md).
-BDD100K data are restricted to the stated research/not-for-profit terms unless separately licensed;
-COCO photographs retain individual licenses. Selected example credits: [data/samples](data/samples/README.md).
-References: [BDD100K](https://github.com/bdd100k/bdd100k), [ROADWork](https://github.com/anuragxel/roadwork-dataset),
-[COCO](https://cocodataset.org/), [Ultralytics](https://docs.ultralytics.com/), [OpenCV calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html),
-[ONNX Runtime quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html).
-
-Name: **Anantharaman T S**  
-GitHub: [tsar0705](https://github.com/tsar0705)  
-Email: anantharaaman.ts@gmail.com  
-Phone: 8778921236
-
-The candidate confirmed these contact details and approved their public inclusion. The work used AI
-assistance; the candidate must verify assessment rules, understand the implementation and defend the results.
+Code: [AGPL-3.0-or-later](LICENSE), with upstream Ultralytics/model obligations. Dataset and derived-media rights are separate; see [third-party notices](THIRD_PARTY_NOTICES.md). Raw datasets, environments, secrets and source training mosaics are excluded from `NavSight_ERIC_Robotics_Final_Submission.zip`; the original submission ZIP remains unchanged.

@@ -1,0 +1,8 @@
+{
+  "accepted_stop_annotations": 5,
+  "stop_train": 3,
+  "stop_val": 2,
+  "rejected_stop_proposals": 8,
+  "reviewed_negative_crops": 30,
+  "scope": "Selected existing train/validation source images only. Historical and new final tests not mined."
+}

@@ -56,6 +56,26 @@ def main():
             sha(Path("data/v2/labels/historical_test") / (Path(row["filename"]).stem + ".txt"))
             == row["annotation_sha256"]
         )
+    recording_sets = {
+        split: {
+            ":".join(r["group"].split(":")[:2])
+            for r in manifest["records"]
+            if r["source"] == "roadwork_main" and r["split"] == split
+        }
+        for split in ("train", "val", "test")
+    }
+    recording_overlap = {
+        a + "_" + b: len(recording_sets[a] & recording_sets[b])
+        for a, b in (("train", "val"), ("train", "test"), ("val", "test"))
+    }
+    strict = json.loads(Path("results/phase2/dataset/strict_recording_holdout.json").read_text())
+    strict_rows = [r for r in manifest["records"] if r["filename"] in set(strict["filenames"])]
+    assert len(strict_rows) == len(strict["filenames"]) == 102
+    assert all(r["split"] == "test" for r in strict_rows)
+    for row in strict_rows:
+        if row["source"] == "roadwork_main":
+            video = ":".join(row["group"].split(":")[:2])
+            assert video not in recording_sets["train"] | recording_sets["val"]
     report = dict(
         status="PASS",
         checked_pairs=checked,
@@ -64,6 +84,9 @@ def main():
         cross_split_exact_duplicates=0,
         cross_split_source_groups=0,
         roadwork_minimum_cross_split_gps_metres=distances,
+        full_video_overlap_in_original_image_splits=recording_overlap,
+        strict102_full_video_overlap_with_train_or_validation=0,
+        strict102_source_counts=strict["counts"],
         rejected=manifest["rejected"],
         limitations="dHash exclusion is heuristic; COCO scene/geography unknown; full annotation completeness is not verified",
     )

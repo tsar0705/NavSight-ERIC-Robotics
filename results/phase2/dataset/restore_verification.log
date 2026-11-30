@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\restore_phase2_dataset.py", line 70, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\restore_phase2_dataset.py", line 46, in main
+    raise ValueError(f"Unrecognized manifest source: {source}")
+ValueError: Unrecognized manifest source: coco2017_train

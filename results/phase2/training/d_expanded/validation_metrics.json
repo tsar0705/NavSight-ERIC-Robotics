@@ -1,0 +1,32 @@
+{
+  "precision": 0.77016306205357,
+  "recall": 0.5493293471404931,
+  "f1": 0.6412665493513842,
+  "map50": 0.6009122319943705,
+  "map50_95": 0.4081256247460311,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7890084274196403,
+      "recall": 0.4722617059013294,
+      "map50": 0.5218912778893701,
+      "map50_95": 0.2752844733620973
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6956890810224143,
+      "recall": 0.4484536082474227,
+      "map50": 0.48358155612687304,
+      "map50_95": 0.28385171483174687
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.8257916777186554,
+      "recall": 0.7272727272727273,
+      "map50": 0.7972638619668685,
+      "map50_95": 0.6652406860442491
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "selection_score": 0.4905250268171051
+}

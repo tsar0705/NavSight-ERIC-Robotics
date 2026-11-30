@@ -69,13 +69,17 @@ Never substitute public-image apparent geometry for measured ground truth.
 `python scripts/evaluate_distance.py` generates deterministic synthetic forward-projection cases.
 Their MAE/RMSE measure arithmetic correctness only. Physical accuracy remains unestablished.
 
-## Optional stereo derivation (theory only)
+## Stereo derivation and synthetic exercise
 
 For rectified cameras with equal focal length f pixels and baseline B metres, xL = fX/Z,
 xR = f(X-B)/Z; disparity d = xL-xR = fB/Z, hence Z = fB/d. Small disparity magnifies depth error:
 |dZ/dd| = fB/d². Rectification makes corresponding epipolar lines horizontal. For calibrated cameras,
 the essential matrix E = [t]x R relates normalized rays; F = K_R^-T E K_L^-1 relates pixel coordinates
 through xR^T F xL = 0. This does not apply to unrelated monocular frames or establish stereo data in
-BDD100K. No real stereo experiment was executed.
+BDD100K. `scripts/demo_stereo_geometry.py` executes synthetic rectified projection with known
+focal length/baseline/depth, writes left/right images, disparity/depth CSV and plots, and checks
+numeric depth recovery. Tests reject zero/nonfinite/nonphysical disparity. No real stereo experiment
+was executed. Physical calibration remains pending by candidate request; the Phase 2 printable
+board and capture procedure are in `docs/physical_validation_phase2.md`.
 
 Reference: https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html

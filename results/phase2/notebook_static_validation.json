@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "code_cells": 6,
+  "hosted_colab_execution": false,
+  "check": "JSON and Python syntax; executable packaged script calls"
+}

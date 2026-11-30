@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "checked_pairs": 2125,
+  "frozen_test_pairs": 45,
+  "counts": {
+    "train": {
+      "images": 1655,
+      "annotations": {
+        "0": 2422,
+        "1": 1928,
+        "2": 615
+      },
+      "sources": {
+        "bdd100k_roadwork": 276,
+        "coco2017_val": 51,
+        "roadwork_main": 799,
+        "coco2017_train": 499,
+        "bdd_reviewed_negative_crop": 30
+      },
+      "empty_verified_negative_crops": 30
+    },
+    "val": {
+      "images": 245,
+      "annotations": {
+        "1": 194,
+        "0": 391,
+        "2": 99
+      },
+      "sources": {
+        "bdd100k_roadwork": 55,
+        "coco2017_val": 10,
+        "roadwork_main": 100,
+        "coco2017_train": 80
+      },
+      "empty_verified_negative_crops": 0
+    },
+    "test": {
+      "images": 180,
+      "annotations": {
+        "1": 200,
+        "0": 362,
+        "2": 91
+      },
+      "sources": {
+        "roadwork_main": 100,
+        "coco2017_train": 80
+      },
+      "empty_verified_negative_crops": 0
+    },
+    "historical_test": {
+      "images": 45,
+      "annotations": {
+        "0": 51,
+        "1": 63,
+        "2": 8
+      },
+      "sources": {
+        "bdd100k_roadwork": 37,
+        "coco2017_val": 8
+      },
+      "empty_verified_negative_crops": 0
+    }
+  },
+  "cross_split_exact_duplicates": 0,
+  "cross_split_source_groups": 0,
+  "roadwork_minimum_cross_split_gps_metres": {
+    "train_val": 151.89765107302568,
+    "train_test": 156.362616936095,
+    "val_test": 171.12644544913604
+  },
+  "full_video_overlap_in_original_image_splits": {
+    "train_val": 52,
+    "train_test": 55,
+    "val_test": 28
+  },
+  "strict102_full_video_overlap_with_train_or_validation": 0,
+  "strict102_source_counts": {
+    "roadwork_main": 22,
+    "coco2017_train": 80
+  },
+  "rejected": [
+    {
+      "image": "data\\raw\\roadwork_main_images\\boston_7fc8c152a8714a31ad7fbf41db2adead_000003_17310.jpg",
+      "reason": "cross_split_dhash_le5",
+      "with_image": "roadwork_main_chicago_151838e947064b3ca7f27071a7207d92_000004_23640.jpg"
+    },
+    {
+      "image": "data\\raw\\coco_train_images\\000000502279.jpg",
+      "reason": "cross_split_dhash_le5",
+      "with_image": "roadwork_main_detroit_726bfa3b766e4780911abc0773cd7c98_000001_17670.jpg"
+    }
+  ],
+  "limitations": "dHash exclusion is heuristic; COCO scene/geography unknown; full annotation completeness is not verified"
+}

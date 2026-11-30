@@ -1,5 +1,6 @@
 """Generate the executable Colab fallback using the packaged project scripts."""
 
+import hashlib
 import json
 from pathlib import Path
 
@@ -21,7 +22,7 @@ def main():
 
 Portable fallback for a Colab GPU runtime. The verified local implementation uses WSL2; this notebook is supplied for reproduction and is not claimed to have been executed on Colab. Select **Runtime → Change runtime type → GPU**, then run in order. Upload `NavSight_ERIC_Robotics_Final_Submission.zip`. Dataset downloads require network access and acceptance of the documented BDD/ROADWork and per-image COCO licenses. Allow several GB of disk. No Drive credentials or secrets are required.
 
-The ZIP contains selected weights, source, pinned metadata and bounded reviewed crops, not the full datasets. Downloads are checksum checked. Existing experiment results are retained as `reference_results`; new runs write separate results. Historical test observations influenced prior development; the new test is never used for selection.
+The ZIP contains selected weights, source, pinned metadata and bounded reviewed crops, not the full datasets. Downloads are checksum checked. Existing experiment results remain intact; new runs use distinct names. Historical test observations influenced prior development; the new test is never used for selection.
 """)
     code("""from google.colab import files
 from pathlib import Path
@@ -80,6 +81,8 @@ run('scripts/demo_stereo_geometry.py')
                 z.write(path, path.as_posix())
 files.download('/content/NavSight_Colab_Reproduction.zip')
 """)
+    for index, cell in enumerate(cells):
+        cell["id"] = hashlib.sha256((str(index) + "".join(cell["source"])).encode()).hexdigest()[:12]
     target = Path("notebooks/NavSight_GPU_Training_and_Benchmarking.ipynb")
     target.write_text(
         json.dumps(

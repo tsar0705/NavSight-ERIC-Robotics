@@ -1,0 +1,31 @@
+{
+  "policy": "Raw source labels preserved byte-exactly. Ultralytics removes identical float32 normalized annotation rows at load; fixed-point scoring applies the same canonical deduplication.",
+  "effective_unique_boxes": {
+    "train": {
+      "0": 2406,
+      "1": 1852,
+      "2": 615
+    },
+    "val": {
+      "0": 388,
+      "1": 194,
+      "2": 99
+    },
+    "historical_test": {
+      "0": 51,
+      "1": 63,
+      "2": 8
+    },
+    "test": {
+      "1": 179,
+      "0": 359,
+      "2": 91
+    }
+  },
+  "duplicate_rows": {
+    "train": 92,
+    "val": 3,
+    "historical_test": 0,
+    "test": 24
+  }
+}

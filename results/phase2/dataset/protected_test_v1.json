@@ -1,0 +1,227 @@
+[
+  {
+    "filename": "bdd100k_roadwork_49b0887e-05a75377.jpg",
+    "image_sha256": "971941a8ff9603c64d2968704cd634b95862ab44969d05ee6995ea1fbe5276bf",
+    "annotation_sha256": "aef1416f6dfdcd975acf48a40a143e0ea6f7df15e10ecb6ba6f84afe299ecd89"
+  },
+  {
+    "filename": "bdd100k_roadwork_3a55cb74-86ab82a9.jpg",
+    "image_sha256": "850b09ffcbef7413edde0e4d8a662d829a5de8645f2ccfb4602831e05931900e",
+    "annotation_sha256": "7ac1e2f73fdd1fb8f4416a5a562906f003d33481da887d5b09fb285a5e98bf61"
+  },
+  {
+    "filename": "bdd100k_roadwork_ea520ea5-873ed530.jpg",
+    "image_sha256": "adb97164028bc1d66b6b299977f315cb658fa8b0e6fff258261b77acc4add584",
+    "annotation_sha256": "7b2875c292347f94050bebf76f9a3b7830d40d50f357f053d8aff75fec323213"
+  },
+  {
+    "filename": "bdd100k_roadwork_743f40fe-5c6df16c.jpg",
+    "image_sha256": "df69ae33ffe01a98911936d2e17711865235ce54ba1226b58f3b4c9cae363025",
+    "annotation_sha256": "980170a11071408f492b6a5888848b40725592d49903f5ea5b441cf5283c2e50"
+  },
+  {
+    "filename": "bdd100k_roadwork_f631192d-8aba6c87.jpg",
+    "image_sha256": "6c552d1ef4850e07fb002cd2f23aafd209939a46f68ddf1a6c98cd53b7ff4744",
+    "annotation_sha256": "d61e9ba5ca32713d5f44d506ac5d2febe26cf483231df9e55efd837bd8f73e11"
+  },
+  {
+    "filename": "bdd100k_roadwork_3cc12227-b7307f5a.jpg",
+    "image_sha256": "a349994d0560b477aa27cada92be790e9dd7396e374a95a82303a876869469d6",
+    "annotation_sha256": "bd0e4ff764e37eef8581bb379120ff83a49b9bec4237f2a2e38a386504e823be"
+  },
+  {
+    "filename": "bdd100k_roadwork_0149d509-819eec9c.jpg",
+    "image_sha256": "5d0c64a61b19b0dd22229abd83285fe0fce3df0e25f4277515843c31e6b032dd",
+    "annotation_sha256": "deb3ac22b5d04bc8b34360c77a8a57e9420a4d0bda844f1ca89b65820275cd96"
+  },
+  {
+    "filename": "bdd100k_roadwork_5f51767b-1556a708.jpg",
+    "image_sha256": "2fe79b578910a73c2614639f8642d6f7ec16b2acf8ed8554d15550ba0ca377dd",
+    "annotation_sha256": "ead51869698773a25489795ffd69172d3c163733a903c0f7210124be9c507b11"
+  },
+  {
+    "filename": "bdd100k_roadwork_cec1f11d-a07bcc32.jpg",
+    "image_sha256": "ea7973b0c60a4b9f1752d16c5dc76f26b5bd61d3f5d20f36a1022acd928c7e73",
+    "annotation_sha256": "f9ccf48f22557f34eba1d71f728ef6d04bbac8d30971324e44d0137f1c2e7b2e"
+  },
+  {
+    "filename": "bdd100k_roadwork_9cbae107-e33595c0.jpg",
+    "image_sha256": "16496bff8f6c50da9c95a7b85b125cd7bc14afdcb4f4c53c7059b0d11ad5ed8a",
+    "annotation_sha256": "8383c61cdbf2e1d2011ae0434d430c308017d800dd346bd702efba48612b7ba3"
+  },
+  {
+    "filename": "bdd100k_roadwork_4a021d56-1c1262a5.jpg",
+    "image_sha256": "06daccfc0ab83d5e8f94eb7d6e6c50953de9571871392a04a956d0568bfabe58",
+    "annotation_sha256": "b86e23ae47d514c4b9653dd2a89d763e9991797901b98ff959a5f9a86c968c1e"
+  },
+  {
+    "filename": "bdd100k_roadwork_92d0a1e0-24a04023.jpg",
+    "image_sha256": "81ef8b7df5f6b6b9f5ebc85dc0c62f90cb48816c5a21efcded4a5c88bb878676",
+    "annotation_sha256": "c077078d2d0f6aa8e094402237c77a0a729877aa104e5e7dfcffb8dcbb839f65"
+  },
+  {
+    "filename": "bdd100k_roadwork_f79147dd-a0a38c94.jpg",
+    "image_sha256": "67e6c7305076824e494e4e8f7951045d91cb8fef03381ba4284f09cc472ebccb",
+    "annotation_sha256": "855133fccbbf5819cd399daaf7ec7e4459af6fadddab1b76b4ed34d93de0d84c"
+  },
+  {
+    "filename": "bdd100k_roadwork_e52c6360-5e40c616.jpg",
+    "image_sha256": "4e7fa59163d7af37e1dcf746e9f13074469eccfccbff4aac000f55bcbc5f58d7",
+    "annotation_sha256": "522bebb9745a327baf4a95d0455b48c73e8ca44ce8bdcd9df8bdbe27c063797c"
+  },
+  {
+    "filename": "bdd100k_roadwork_43925ec5-e71977b1.jpg",
+    "image_sha256": "fa4dcfa6bb635e76543f4f5b331decfd4a319a001dc23fe1cdfce845084f51ab",
+    "annotation_sha256": "26554d416aa86671a42b8381169cd9efab71e9fa5c4bb5e8e42f222fefac7361"
+  },
+  {
+    "filename": "bdd100k_roadwork_c5e8cd7e-2fc99e96.jpg",
+    "image_sha256": "ea1aa4a6e0614b3a9fde866bffcbd87c6b602bf409df18f63815118da0e24478",
+    "annotation_sha256": "0ca111926dc5041e8a314805b5b1662e45fd9c8a013eecb531e12371f08e0594"
+  },
+  {
+    "filename": "bdd100k_roadwork_0af6039a-f3c91319.jpg",
+    "image_sha256": "3cf884c4e00777d355bbf465b9ab58325b9d6ec5b1f63421ff0902ab9d45772c",
+    "annotation_sha256": "6bcf5fbf2f107df7bd0efb8a2502ebda4ca0687dd1c79da22e32013a4c7dce1f"
+  },
+  {
+    "filename": "bdd100k_roadwork_d22caaed-f32c7d54.jpg",
+    "image_sha256": "abf307faa01f317f2bd2234e0ddefffd47bab78520bd57b3dbd2893b7769d6b6",
+    "annotation_sha256": "33a9f5d75685249ef66e9029163967d14319e5a99f8f6f21eaf0971371b36d1f"
+  },
+  {
+    "filename": "bdd100k_roadwork_b21742c2-0e7a2b57.jpg",
+    "image_sha256": "14e81f9c98f19cca66a08d5f44c86c23f4163e6b9e6a3a93ec70776714968093",
+    "annotation_sha256": "c34c2a9932df17b9f5cd86beb042c75dd8ce0e74dcf8655c36f10e24e2b9909c"
+  },
+  {
+    "filename": "bdd100k_roadwork_4cf92f07-c1d81ff0.jpg",
+    "image_sha256": "b51d9a5a65ee7282b4436f8f2cd213e2e5215f0b54079683c15a927b848e18e6",
+    "annotation_sha256": "573da08316e52fb462327de6470a903275db320945642e6805a56b056b0549d4"
+  },
+  {
+    "filename": "bdd100k_roadwork_49bcb215-60e870e0.jpg",
+    "image_sha256": "1a9f804943d7bfc38fe9dba36b4f64edce8f9cbe5e0afb1b55ca31c7a6f3685a",
+    "annotation_sha256": "b9cf566e9f3c44114306ca826d537ab62414de742123fad82c8b43b36a008f7d"
+  },
+  {
+    "filename": "bdd100k_roadwork_23786155-69a9c193.jpg",
+    "image_sha256": "25630983c8ec406eff44c76e0a6dd97460bfbe8f9fc789582303ca2cde8eb65b",
+    "annotation_sha256": "9eec332480522ef674a03fe826564acd17f106fb24e84546b2b9ba102f7ed3d7"
+  },
+  {
+    "filename": "bdd100k_roadwork_0cdd0b65-de2876bb.jpg",
+    "image_sha256": "d9f92db6c6c2836c604fc47f1d752505d07043c92c4a9022e7f1307a39f9969b",
+    "annotation_sha256": "df6eb5ad7d919392ccf374822b0f2f35bfb8bc5d23dd6f9af772b91955fba52a"
+  },
+  {
+    "filename": "bdd100k_roadwork_0d39e06d-3a1e0fa3.jpg",
+    "image_sha256": "50edba40116e9e0817ab6ddce1e9e16856438340b0bc9935e9d54897012ebb4d",
+    "annotation_sha256": "61bdf7ec3ad422b7d0a267e19c4557860817ec23accbc1251a3f99808b2d7787"
+  },
+  {
+    "filename": "bdd100k_roadwork_9429cbbd-e01cc19b.jpg",
+    "image_sha256": "83d30a8e68c94bca04c9d3ff94d64aee75367255604d6f2d98c869602fea5299",
+    "annotation_sha256": "44ecc5e2366f33c70daf73851d872a28fcc6251864354dcad9e4ecc751d6f4ae"
+  },
+  {
+    "filename": "bdd100k_roadwork_cf426ff7-edfefc89.jpg",
+    "image_sha256": "ab97f514fba04628044aa242f6ed28126707364e7627229e4b8a195edf617bcb",
+    "annotation_sha256": "0909694f0f82a810ea87c1768f678080fd569cd2e130c269bc19d43075f50c55"
+  },
+  {
+    "filename": "bdd100k_roadwork_2224c461-1f67a8a3.jpg",
+    "image_sha256": "1e9fa1dbf134cc0adaebdf37da6dea08eef72d4ce2ba8e1175c90a8e1628275d",
+    "annotation_sha256": "62d28d4f731c6e8a18f2aa07eaef64ed58535064759271cd343ef2163b0aeefe"
+  },
+  {
+    "filename": "bdd100k_roadwork_bed3a784-c17f9bcb.jpg",
+    "image_sha256": "9bc9192936230051edb45a1ee0aff54e4480d1067e2ddf721ec14327d38bb1ef",
+    "annotation_sha256": "6c36a46efd8de5bb497ebda361c7bae85cfcb5818a492297a934c2f45993695f"
+  },
+  {
+    "filename": "bdd100k_roadwork_f0208c1c-f9fcc01a.jpg",
+    "image_sha256": "fa22bc6654d72996c5078dc44d9fa6921e83b387c59d5ef3f0ac27c81090d9e8",
+    "annotation_sha256": "a12b57e8b18221176ffb56aacaa3b20bf3a56debb863d56990541b6d8225085a"
+  },
+  {
+    "filename": "bdd100k_roadwork_26abe304-8ab82470.jpg",
+    "image_sha256": "da22168f227e3ce724d3e487fdfbe9d7405a23158751178ee709f76180044542",
+    "annotation_sha256": "b5284375edd0e939cc14200e1e507d21a00eac7df2437cc6f05fd7fdacbce105"
+  },
+  {
+    "filename": "bdd100k_roadwork_33be4e3b-872a9d6e.jpg",
+    "image_sha256": "ad1466467debe5170175cc5e4b4d971841cbed41c286f053e41d1a4f0faf0ad5",
+    "annotation_sha256": "4002d201387efe75667b4e5139f27ed7b5ba143ec4b0747202dc319135bc9a3f"
+  },
+  {
+    "filename": "bdd100k_roadwork_4a7be441-40405e21.jpg",
+    "image_sha256": "052eeec8136291a7bbf8fbf6199e5df018857ff4de7bd45fff73fa106f4f8a39",
+    "annotation_sha256": "3195f266750dc84009b0d9713d9fe65cf8a656d7ddfc164c520b7e1542e4a98e"
+  },
+  {
+    "filename": "bdd100k_roadwork_535e7d38-eedbe03e.jpg",
+    "image_sha256": "b3e63cfc1b0b602d2abff228c4ae09707a1d504779960e7426c44dc06585ce7b",
+    "annotation_sha256": "fffd3b06a3fffac364d5a1401279c7ce7bcec4f370b3a373762163293e827f5e"
+  },
+  {
+    "filename": "bdd100k_roadwork_5ea96a8f-731d7da0.jpg",
+    "image_sha256": "6fe779708126e77bb89f03d62edae36b1957e2dfefdd9bce5fcc277d23bce7c8",
+    "annotation_sha256": "6a73f6c4af5ba01eb212111d6235887a9cea412b48c7c0f7a5e68467050245ad"
+  },
+  {
+    "filename": "bdd100k_roadwork_0a3742fd-76681353.jpg",
+    "image_sha256": "ab8621d2ed779bc431dd2d1666c4c68dbd8911cdfda79842be3344610cd0cc89",
+    "annotation_sha256": "f27d6ce741db265b0d466df2f970599fcc1fbf3a8545defc43b3ab7f666d9506"
+  },
+  {
+    "filename": "bdd100k_roadwork_29e4cf0e-c649fede.jpg",
+    "image_sha256": "cc9ea0b76cc0f60105879bbf8749dee0fc05dd2bcd833fbe48a8cf34561c3908",
+    "annotation_sha256": "006e677cd3e83ec9f67048a804ba372bb765c7cc66f4979496164f6fc734041e"
+  },
+  {
+    "filename": "bdd100k_roadwork_e021a390-91168352.jpg",
+    "image_sha256": "9e4506ed43836b45b25da18c2e6677ca5dfa60b8042a324fb282d12eb338f7b4",
+    "annotation_sha256": "91142a9a4d40515c97bd13f85e7e0cc96a10c043464f894eabf0a3537cbbbc78"
+  },
+  {
+    "filename": "coco2017_val_000000091619.jpg",
+    "image_sha256": "f8a2b4e4e006715d5d5cd17256e82c787d3bdc732d708bcf74645a7ed43ee7dd",
+    "annotation_sha256": "c523417bb7fd02dfd92d3ab2b9ef292682333a4fdb44f6b36fcaf62e6d149cb5"
+  },
+  {
+    "filename": "coco2017_val_000000375493.jpg",
+    "image_sha256": "00d649a45082e0a1fada27c1c603f0ca4a70a63f34c5f1bc349ef9777bff6a70",
+    "annotation_sha256": "db3188080ab15960d52420cc95ab6324ef3f13a35e171a786e179bc63167aa1a"
+  },
+  {
+    "filename": "coco2017_val_000000184324.jpg",
+    "image_sha256": "5bfec85c40197744fc7fa8262a0a0e14ad1a6fc0e11cee4b7b0c5df97a146107",
+    "annotation_sha256": "193316782fb4d65a781eff98330205b73c2e49cabc83fa414fa1cdd5d1f7539a"
+  },
+  {
+    "filename": "coco2017_val_000000239843.jpg",
+    "image_sha256": "1b84c6eb650f77532334b4cde867fe0bdeeaa6d4cb580f60b6e3601e09f94e93",
+    "annotation_sha256": "31c1b60d524c10c4c49f92a456670f2a8eafb1a1b7b0e65038b12813314d7fb4"
+  },
+  {
+    "filename": "coco2017_val_000000252332.jpg",
+    "image_sha256": "f2545620c6878bd0faf03dff4f32409a174c1f52bae525170f014abbaae4294b",
+    "annotation_sha256": "74767f88fbce83571eebe141c6760838ff3955c4810579d055ecba1e0f269062"
+  },
+  {
+    "filename": "coco2017_val_000000297343.jpg",
+    "image_sha256": "4a175dded2929c5a585b37c83a3d7f926f37df2d2a15bb54de019946ab477b04",
+    "annotation_sha256": "201ec1978ba669f21ed5758d9887bda4db96807087c7302cbc1281f50df7b151"
+  },
+  {
+    "filename": "coco2017_val_000000079408.jpg",
+    "image_sha256": "a14024d3cd0bc265333e329fd2e71adc3177e727c34293293aebf560135e67ce",
+    "annotation_sha256": "817ef89de99f602f120ebb893d0408aa656812a935b0d0812907a66d771e8308"
+  },
+  {
+    "filename": "coco2017_val_000000127092.jpg",
+    "image_sha256": "9cbae776d4643672174a2b799df2f404e254f078ce0204e39e287de0e60751c0",
+    "annotation_sha256": "99bdc29f0a85891cc41f485fc2db54d1b4d5c6845ca73ee70566e370231f619f"
+  }
+]

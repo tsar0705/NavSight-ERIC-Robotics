@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "archive": "NavSight_ERIC_Robotics_Final_Submission.zip",
+  "bytes": 149687380,
+  "sha256": "95d21fa371b04d71cbddce37ce33252b7e99b31f39f64817424a580e33b671a0",
+  "files": 796,
+  "crc_check": "PASS",
+  "selected_model_hashes": "PASS",
+  "original_zip_unchanged": true,
+  "exclusions": [
+    "Full datasets",
+    "virtual environments",
+    "training/validation source mosaics",
+    "unneeded training weights",
+    "machine runtime YAMLs",
+    "secrets",
+    "smoke temporary outputs"
+  ],
+  "final_extracted_archive_smoke": "PASS",
+  "final_extracted_tests": "53 passed in 15.98s",
+  "final_extracted_source": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase2_zip_final/src/navsight/__init__.py",
+  "final_extracted_python": "/home/dell/.venvs/navsight-phase2-clean/bin/python",
+  "final_extracted_backend_detection_counts": {
+    "best_pt": 2,
+    "best_onnx": 2,
+    "navsight_int8_onnx": 2
+  },
+  "pip_check": "No broken requirements found.",
+  "video_smoke_frames": 3,
+  "clean_environment_audit": "results/phase2/clean_environment/system_info.json",
+  "final_smoke_evidence": "results/phase2/final_archive_smoke/verification.json",
+  "benchmark_caveat": "Scopes were measured in separate time windows on a variable-clock laptop; some E2E aggregates are faster due to drift, not reduced work. The nominal 3.5% FP16 predict gain is small relative to trial variation. Compare within the same scope."
+}

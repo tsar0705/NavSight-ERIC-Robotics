@@ -1,0 +1,158 @@
+{
+  "source_predictions": "baseline_newtest_320",
+  "subset_policy": "Frozen before any test evaluation: exclude every ROADWork test source video ID appearing in training or validation, across all sequence IDs and time bins. COCO retains image-ID holdout with geographic independence unverified.",
+  "input_images": 102,
+  "thresholds": {
+    "0": 0.2,
+    "1": 0.3,
+    "2": 0.6
+  },
+  "selected": {
+    "per_class": {
+      "0": {
+        "tp": 8,
+        "fp": 13,
+        "fn": 57,
+        "precision": 0.38095238095238093,
+        "recall": 0.12307692307692308,
+        "f1": 0.18604651162790697
+      },
+      "1": {
+        "tp": 1,
+        "fp": 5,
+        "fn": 50,
+        "precision": 0.16666666666666666,
+        "recall": 0.0196078431372549,
+        "f1": 0.03508771929824561
+      },
+      "2": {
+        "tp": 55,
+        "fp": 0,
+        "fn": 36,
+        "precision": 1.0,
+        "recall": 0.6043956043956044,
+        "f1": 0.7534246575342466
+      }
+    },
+    "size_recall": {
+      "source": {
+        "<16": {
+          "targets": 8,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "16-31": {
+          "targets": 41,
+          "matched": 1,
+          "recall": 0.024390243902439025
+        },
+        "32-63": {
+          "targets": 53,
+          "matched": 11,
+          "recall": 0.20754716981132076
+        },
+        "64+": {
+          "targets": 105,
+          "matched": 52,
+          "recall": 0.49523809523809526
+        }
+      },
+      "model": {
+        "<16": {
+          "targets": 112,
+          "matched": 7,
+          "recall": 0.0625
+        },
+        "16-31": {
+          "targets": 29,
+          "matched": 11,
+          "recall": 0.3793103448275862
+        },
+        "32-63": {
+          "targets": 27,
+          "matched": 15,
+          "recall": 0.5555555555555556
+        },
+        "64+": {
+          "targets": 39,
+          "matched": 31,
+          "recall": 0.7948717948717948
+        }
+      }
+    }
+  },
+  "fixed_025": {
+    "per_class": {
+      "0": {
+        "tp": 8,
+        "fp": 7,
+        "fn": 57,
+        "precision": 0.5333333333333333,
+        "recall": 0.12307692307692308,
+        "f1": 0.2
+      },
+      "1": {
+        "tp": 1,
+        "fp": 10,
+        "fn": 50,
+        "precision": 0.09090909090909091,
+        "recall": 0.0196078431372549,
+        "f1": 0.03225806451612903
+      },
+      "2": {
+        "tp": 68,
+        "fp": 10,
+        "fn": 23,
+        "precision": 0.8717948717948718,
+        "recall": 0.7472527472527473,
+        "f1": 0.8047337278106509
+      }
+    },
+    "size_recall": {
+      "source": {
+        "<16": {
+          "targets": 8,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "16-31": {
+          "targets": 41,
+          "matched": 3,
+          "recall": 0.07317073170731707
+        },
+        "32-63": {
+          "targets": 53,
+          "matched": 13,
+          "recall": 0.24528301886792453
+        },
+        "64+": {
+          "targets": 105,
+          "matched": 61,
+          "recall": 0.580952380952381
+        }
+      },
+      "model": {
+        "<16": {
+          "targets": 112,
+          "matched": 7,
+          "recall": 0.0625
+        },
+        "16-31": {
+          "targets": 29,
+          "matched": 15,
+          "recall": 0.5172413793103449
+        },
+        "32-63": {
+          "targets": 27,
+          "matched": 21,
+          "recall": 0.7777777777777778
+        },
+        "64+": {
+          "targets": 39,
+          "matched": 34,
+          "recall": 0.8717948717948718
+        }
+      }
+    }
+  }
+}

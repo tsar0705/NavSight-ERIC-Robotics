@@ -6,12 +6,12 @@
 - [x] Verify existing WSL2 distro and Linux-side NVIDIA device visibility.
 - [x] Verify isolated CUDA computation, training and inference.
 - [x] Version/expand/correct data while protecting the historical test set.
-- [ ] Train controlled higher-resolution/unfrozen candidates; select on validation.
-- [ ] Implement and execute homography, optical flow, stereo and tracking/EMA.
-- [ ] Select validation operating point and analyze object-size groups.
-- [ ] Export/quantize/evaluate and benchmark selected model on matching hardware.
-- [ ] Execute expanded tests, isolated reproduction and extracted-ZIP smoke tests.
-- [ ] Update reports/traceability/demo and final source/model archive.
+- [x] Train controlled higher-resolution/unfrozen candidates; select on validation.
+- [x] Implement and execute homography, optical flow, stereo and tracking/EMA.
+- [x] Select validation operating point and analyze object-size groups.
+- [x] Export/quantize/evaluate and benchmark selected model on matching hardware.
+- [x] Execute expanded tests, isolated reproduction and extracted-ZIP smoke tests.
+- [x] Update reports/traceability/demo and final source/model archive.
 
 All newer artifacts belong under `results/phase2/`, `models/phase2/` and versioned
 data/config paths. No unverified detector proposal becomes ground truth. GPU and
@@ -29,3 +29,8 @@ crops share their original training groups. Full new annotation completeness is
 not established. Two conservative cross-split dHash candidates excluded.
 48 Windows tests pass. Physical calibration remains pending by candidate request;
 printable board, procedure and empty measurement CSV are prepared.
+
+
+
+
+Physical camera/depth validation remains pending by candidate request (zero real measurements). Strict102 is the primary protected image comparison; longer-video overlap in full180/common validation is disclosed. See the current completion report for exact metrics, verification state and publication actions.

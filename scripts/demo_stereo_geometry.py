@@ -23,6 +23,13 @@ def main():
     right = np.column_stack([f * (points[:, 0] - baseline) / points[:, 2] + cx, left[:, 1]])
     disparity = left[:, 0] - right[:, 0]
     recovered = stereo_depth(f, baseline, disparity)
+    intrinsics = np.array([[f, 0, cx], [0, f, cy], [0, 0, 1.0]])
+    essential = np.array([[0.0, 0, 0], [0, 0, baseline], [0, -baseline, 0]])
+    inverse = np.linalg.inv(intrinsics)
+    fundamental = inverse.T @ essential @ inverse
+    left_h = np.column_stack([left, np.ones(len(left))])
+    right_h = np.column_stack([right, np.ones(len(right))])
+    residuals = np.einsum("ni,ij,nj->n", right_h, fundamental, left_h)
     rows = [
         dict(
             point=i,
@@ -42,6 +49,15 @@ def main():
         experiment="SYNTHETIC known rectified projection only",
         focal_px=f,
         baseline_m=baseline,
+        intrinsics_matrix=intrinsics.tolist(),
+        specified_points_xyz_m=points.tolist(),
+        camera_rotation=np.eye(3).tolist(),
+        camera_translation_m=[-baseline, 0, 0],
+        essential_matrix=essential.tolist(),
+        fundamental_matrix=fundamental.tolist(),
+        epipolar_constraint="x_right.T @ F @ x_left = 0; known synthetic correspondences",
+        max_absolute_epipolar_residual=float(np.abs(residuals).max()),
+        max_rectified_vertical_disparity_px=float(np.abs(left[:, 1] - right[:, 1]).max()),
         max_roundtrip_error_m=float(np.max(np.abs(recovered - points[:, 2]))),
         points=rows,
         real_stereo_data="not supplied",

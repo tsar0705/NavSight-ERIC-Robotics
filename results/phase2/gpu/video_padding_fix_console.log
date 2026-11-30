@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "decoded_video_frames": 451,
+  "jsonl_frames": 451,
+  "frames_with_homography": 451,
+  "frames_with_flow": 336,
+  "total_valid_lk_vectors": 11262,
+  "tracked_ids": 220,
+  "smoothing_trace": {
+    "track_id": 87,
+    "class_name": "cone",
+    "valid_frames": 107,
+    "contiguous_pairs": 105,
+    "median_abs_raw_change_m": 0.19049791592692067,
+    "median_abs_ema_change_m": 0.11605369636784602
+  },
+  "mean_processing_fps": 16.944148977653263,
+  "caveats": [
+    "Illustrative homography is not metric",
+    "LK includes camera motion; pixels/frame only",
+    "IoU IDs can fragment or switch",
+    "EMA reduces jitter but adds lag, not calibrated accuracy",
+    "Boston scene overlap with expanded ROADWork training is unverified; qualitative only",
+    "Uniform-time frames retain false positives and missed detections"
+  ]
+}

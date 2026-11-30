@@ -1,0 +1,50 @@
+{
+  "precision": 0.6241302551472843,
+  "recall": 0.33564545427979625,
+  "f1": 0.4365321625897873,
+  "map50": 0.3856646873979635,
+  "map50_95": 0.17352680484340735,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7719315979758408,
+      "recall": 0.37254901960784315,
+      "map50": 0.45651866055499146,
+      "map50_95": 0.18432966025745942
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.7757205830293463,
+      "recall": 0.3843873432315456,
+      "map50": 0.5153994075338021,
+      "map50_95": 0.24384529139169545
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.3247385844366656,
+      "recall": 0.25,
+      "map50": 0.1850759941050969,
+      "map50_95": 0.09240546288106727
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/baseline_v1/best.pt",
+    "name": "baseline_historical",
+    "data": "configs/phase2/dataset_v2_historical.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 1.0424951111114447,
+    "inference": 10.016463488894564,
+    "loss": 0.0037187555689241793,
+    "postprocess": 1.5910445777687223
+  },
+  "test_list_sha256": null
+}

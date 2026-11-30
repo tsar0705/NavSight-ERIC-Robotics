@@ -1,0 +1,42 @@
+{
+  "experiment": "SYNTHETIC known rectified projection only",
+  "focal_px": 400.0,
+  "baseline_m": 0.12,
+  "max_roundtrip_error_m": 0.0,
+  "points": [
+    {
+      "point": 0,
+      "x_left_px": 240.0,
+      "x_right_px": 216.0,
+      "disparity_px": 24.0,
+      "specified_depth_m": 2.0,
+      "recovered_depth_m": 2.0
+    },
+    {
+      "point": 1,
+      "x_left_px": 310.0,
+      "x_right_px": 298.0,
+      "disparity_px": 12.0,
+      "specified_depth_m": 4.0,
+      "recovered_depth_m": 4.0
+    },
+    {
+      "point": 2,
+      "x_left_px": 330.0,
+      "x_right_px": 324.0,
+      "disparity_px": 6.0,
+      "specified_depth_m": 8.0,
+      "recovered_depth_m": 8.0
+    },
+    {
+      "point": 3,
+      "x_left_px": 333.3333333333333,
+      "x_right_px": 329.3333333333333,
+      "disparity_px": 4.0,
+      "specified_depth_m": 12.0,
+      "recovered_depth_m": 12.0
+    }
+  ],
+  "real_stereo_data": "not supplied",
+  "monocular_pipeline": "separate; no BDD frame pairing used"
+}

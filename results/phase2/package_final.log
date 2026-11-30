@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "archive": "NavSight_ERIC_Robotics_Final_Submission.zip",
+  "bytes": 149687380,
+  "sha256": "95d21fa371b04d71cbddce37ce33252b7e99b31f39f64817424a580e33b671a0",
+  "files": 796,
+  "crc_check": "PASS",
+  "selected_model_hashes": "PASS",
+  "original_zip_unchanged": true,
+  "exclusions": [
+    "Full datasets",
+    "virtual environments",
+    "training/validation source mosaics",
+    "unneeded training weights",
+    "machine runtime YAMLs",
+    "secrets",
+    "smoke temporary outputs"
+  ]
+}

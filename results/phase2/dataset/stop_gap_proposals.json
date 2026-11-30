@@ -1,0 +1,210 @@
+[
+  {
+    "proposal_id": 0,
+    "source_filename": "fa3a71c8-532ec209.jpg",
+    "source_path": "data/raw/bdd_images/fa3a71c8-532ec209.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      523.811279296875,
+      339.92095947265625,
+      565.166015625,
+      376.40838623046875
+    ],
+    "confidence": 0.18126292526721954,
+    "crop_path": "data/raw/stop_review_proposals/proposal_000.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 1,
+    "source_filename": "c6716c49-04844b01.jpg",
+    "source_path": "data/raw/bdd_images/c6716c49-04844b01.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      910.3011474609375,
+      182.15960693359375,
+      971.9212646484375,
+      244.1798095703125
+    ],
+    "confidence": 0.7267115116119385,
+    "crop_path": "data/raw/stop_review_proposals/proposal_001.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 2,
+    "source_filename": "c6716c49-04844b01.jpg",
+    "source_path": "data/raw/bdd_images/c6716c49-04844b01.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      143.42971801757812,
+      152.017578125,
+      204.39987182617188,
+      204.453369140625
+    ],
+    "confidence": 0.3474825918674469,
+    "crop_path": "data/raw/stop_review_proposals/proposal_002.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 3,
+    "source_filename": "c6716c49-04844b01.jpg",
+    "source_path": "data/raw/bdd_images/c6716c49-04844b01.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      837.060791015625,
+      166.83212280273438,
+      859.7269287109375,
+      218.06369018554688
+    ],
+    "confidence": 0.198196142911911,
+    "crop_path": "data/raw/stop_review_proposals/proposal_003.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 4,
+    "source_filename": "f6348be8-bc547ebc.jpg",
+    "source_path": "data/raw/bdd_images/f6348be8-bc547ebc.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      781.4774780273438,
+      219.90225219726562,
+      833.8532104492188,
+      273.8541259765625
+    ],
+    "confidence": 0.8108852505683899,
+    "crop_path": "data/raw/stop_review_proposals/proposal_004.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 5,
+    "source_filename": "4c7e6563-c3dda8fd.jpg",
+    "source_path": "data/raw/bdd_images/4c7e6563-c3dda8fd.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      291.8809814453125,
+      321.3873291015625,
+      329.081787109375,
+      374.722412109375
+    ],
+    "confidence": 0.15227128565311432,
+    "crop_path": "data/raw/stop_review_proposals/proposal_005.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 6,
+    "source_filename": "bc4712a2-b5a5966b.jpg",
+    "source_path": "data/raw/bdd_images/bc4712a2-b5a5966b.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      237.99156188964844,
+      197.7205810546875,
+      307.7054443359375,
+      253.944091796875
+    ],
+    "confidence": 0.2471686154603958,
+    "crop_path": "data/raw/stop_review_proposals/proposal_006.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 7,
+    "source_filename": "87b34bee-61108624.jpg",
+    "source_path": "data/raw/bdd_images/87b34bee-61108624.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      213.00326538085938,
+      314.30584716796875,
+      300.1582946777344,
+      396.36712646484375
+    ],
+    "confidence": 0.614338219165802,
+    "crop_path": "data/raw/stop_review_proposals/proposal_007.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 8,
+    "source_filename": "7230963a-f0c5a683.jpg",
+    "source_path": "data/raw/bdd_images/7230963a-f0c5a683.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      174.52328491210938,
+      145.6474609375,
+      255.42092895507812,
+      224.380615234375
+    ],
+    "confidence": 0.5410638451576233,
+    "crop_path": "data/raw/stop_review_proposals/proposal_008.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 9,
+    "source_filename": "0c8a2c79-ca4628a6.jpg",
+    "source_path": "data/raw/bdd_images/0c8a2c79-ca4628a6.jpg",
+    "source_split": "train",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      38.084327697753906,
+      298.806396484375,
+      90.19564056396484,
+      438.4312744140625
+    ],
+    "confidence": 0.2978615164756775,
+    "crop_path": "data/raw/stop_review_proposals/proposal_009.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 10,
+    "source_filename": "6ea38c51-2ae9fb79.jpg",
+    "source_path": "data/raw/bdd_images/6ea38c51-2ae9fb79.jpg",
+    "source_split": "val",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      1000.1612548828125,
+      145.723388671875,
+      1022.9619140625,
+      170.8511962890625
+    ],
+    "confidence": 0.19361746311187744,
+    "crop_path": "data/raw/stop_review_proposals/proposal_010.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 11,
+    "source_filename": "4abf640c-31cb1b88.jpg",
+    "source_path": "data/raw/bdd_images/4abf640c-31cb1b88.jpg",
+    "source_split": "val",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      860.5950927734375,
+      266.2257080078125,
+      897.8834228515625,
+      300.833251953125
+    ],
+    "confidence": 0.2004450261592865,
+    "crop_path": "data/raw/stop_review_proposals/proposal_011.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  },
+  {
+    "proposal_id": 12,
+    "source_filename": "677a413f-e5326747.jpg",
+    "source_path": "data/raw/bdd_images/677a413f-e5326747.jpg",
+    "source_split": "val",
+    "proposed_class_id": 2,
+    "bbox_xyxy": [
+      954.5159301757812,
+      191.40289306640625,
+      1000.9617309570312,
+      297.69622802734375
+    ],
+    "confidence": 0.2129286825656891,
+    "crop_path": "data/raw/stop_review_proposals/proposal_012.jpg",
+    "decision": "UNREVIEWED_PROPOSAL_NOT_GROUND_TRUTH"
+  }
+]

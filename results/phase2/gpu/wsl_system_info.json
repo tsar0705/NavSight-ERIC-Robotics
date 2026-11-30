@@ -1,0 +1,33 @@
+{
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "executable": "/home/dell/.venvs/navsight-phase2-gpu/bin/python",
+  "executable_sha256": "1643dacd9feaedc58f3cc581e4d22577dfe25c09b10282936186ccf0f2e61118",
+  "environment_prefix": "/home/dell/.venvs/navsight-phase2-gpu",
+  "base_prefix": "/usr",
+  "isolated_environment": true,
+  "system_site_packages": false,
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "ultralytics": "8.4.220",
+    "numpy": "2.4.1",
+    "opencv-python": "4.13.0.92",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "pytest": "8.4.2"
+  },
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "vram_bytes": 6441926656,
+  "compute_capability": [
+    8,
+    6
+  ],
+  "cuda_tensor_result": 2097152.0,
+  "cuda_tensor_test": "PASS",
+  "smoke_elapsed_seconds": 0.7332053410000015,
+  "nvidia_smi": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 610.60, 6144 MiB",
+  "security": "Existing Ubuntu WSL2 and official CUDA wheels; no Windows security-policy changes or administrator installation"
+}

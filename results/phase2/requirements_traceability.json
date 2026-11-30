@@ -1,0 +1,132 @@
+[
+  {
+    "requirement": "Optional pruning / OpenVINO",
+    "status": "OPTIONAL NOT IMPLEMENTED",
+    "evidence": "No pruned-model or OpenVINO execution claim; measured PT/ONNX/INT8/GPUFP16 routes supplied"
+  },
+  {
+    "requirement": "Baseline preservation",
+    "status": "PASS",
+    "evidence": "results/baseline_v1/snapshot_manifest.json; baseline-v1-verified tag; unchanged original ZIP"
+  },
+  {
+    "requirement": "Initial artifact audit",
+    "status": "PASS",
+    "evidence": "docs/phase2_initial_audit.md"
+  },
+  {
+    "requirement": "Safe GPU resolution",
+    "status": "PASS",
+    "evidence": "results/phase2/gpu/wsl_system_info.json; actual CUDA/training/inference; native Windows remains blocked"
+  },
+  {
+    "requirement": "Portable Colab fallback",
+    "status": "PARTIAL",
+    "evidence": "notebooks/NavSight_GPU_Training_and_Benchmarking.ipynb; code cells statically checked, not Colab-executed"
+  },
+  {
+    "requirement": "Versioned data expansion",
+    "status": "PASS",
+    "evidence": "2125 total images; 1655 train, 245 validation, 180 new test, 45 historical; manifest_v2.json"
+  },
+  {
+    "requirement": "Annotation/negative quality",
+    "status": "PARTIAL",
+    "evidence": "5 reviewed train/val corrections, 30 negative crops; full new-image completeness not established"
+  },
+  {
+    "requirement": "Leakage and test protection",
+    "status": "PASS",
+    "evidence": "integrity_audit.json; exact hashes, source groups, GPS buffers; COCO geography limitation documented"
+  },
+  {
+    "requirement": "Controlled model progression",
+    "status": "PASS",
+    "evidence": "B/C 30 epochs each; D configured40 with early stopping; inference-only640 ablation; actual experiment.json files"
+  },
+  {
+    "requirement": "Validation-only selection",
+    "status": "PASS",
+    "evidence": "results/phase2/selection.json, sealed before test; common AP50-95 + 0.15 macro recall"
+  },
+  {
+    "requirement": "Validation confidence sweep",
+    "status": "PASS",
+    "evidence": "results/phase2/operating_points/selected_val; fixed test thresholds; AP separate"
+  },
+  {
+    "requirement": "Small-object analysis",
+    "status": "PASS",
+    "evidence": "Source/effective-model <16,16\u201331,32\u201363,64+ fixed0.25 recall; model_improvement_report.md"
+  },
+  {
+    "requirement": "Physical camera/depth validation",
+    "status": "PARTIAL",
+    "evidence": "Candidate requested pending; real measurements0; procedure, board, emptyCSV prepared"
+  },
+  {
+    "requirement": "Homography",
+    "status": "PASS",
+    "evidence": "src/navsight/homography.py; tests and actual video; qualitative nonmetric BEV"
+  },
+  {
+    "requirement": "Sparse cone optical flow",
+    "status": "PASS",
+    "evidence": "src/navsight/optical_flow.py; known-motion tests and actual LK vector records; pixels/frame"
+  },
+  {
+    "requirement": "Epipolar/stereo exercise",
+    "status": "PASS",
+    "evidence": "results/phase2/demo/stereo; explicitly synthetic known-geometry demonstration, not real stereo validation"
+  },
+  {
+    "requirement": "Tracking and per-object EMA",
+    "status": "PASS",
+    "evidence": "Class-gated IoU, expiration, ambiguity, invalid/gap resets; video raw/EMA trace; ID-switch limitations"
+  },
+  {
+    "requirement": "ONNX parity",
+    "status": "PASS",
+    "evidence": "results/phase2/export/parity.json; eight real validation inputs"
+  },
+  {
+    "requirement": "INT8 calibration/verification",
+    "status": "PASS",
+    "evidence": "Train-only128 images with hashes; QDQ graph/weights and actual CPU integer-kernel profiling"
+  },
+  {
+    "requirement": "CPU/GPU benchmark",
+    "status": "PASS",
+    "evidence": "results/phase2/benchmarks/matched_wsl.json; rotated synchronized FP32/FP16/PT/ONNX/INT8 suite"
+  },
+  {
+    "requirement": "Feature demonstration",
+    "status": "PASS",
+    "evidence": "results/phase2/demo/boston_extras; decoded frame/JSON agreement; uniform-time frames retain failures"
+  },
+  {
+    "requirement": "Automated tests",
+    "status": "PASS",
+    "evidence": "53 passed in 21.11s; original29 retained; Windows and isolated WSL"
+  },
+  {
+    "requirement": "Fresh isolated environment",
+    "status": "PASS",
+    "evidence": "WSL env created without system/user packages; official pinned dependencies; pip check and three-backend smoke"
+  },
+  {
+    "requirement": "Extracted submission smoke",
+    "status": "PASS",
+    "evidence": "results/phase2/extracted_smoke/verification.json"
+  },
+  {
+    "requirement": "Final ZIP",
+    "status": "PASS",
+    "evidence": "NavSight_ERIC_Robotics_Final_Submission.zip; adjacent archive_verification.json records final CRC/hash/smoke"
+  },
+  {
+    "requirement": "Licensing/publication preparation",
+    "status": "PARTIAL",
+    "evidence": "Notices and contact approved; repository remains local until separate publication authorization"
+  }
+]

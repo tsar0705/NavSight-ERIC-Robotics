@@ -1,0 +1,12 @@
+[
+  {
+    "TimeCreated": "2026-11-30T00:01:09.5273553+05:30",
+    "Id": 3077,
+    "Message": "Code Integrity determined that a process (\\Device\\HarddiskVolume3\\Python314\\python.exe) attempted to load \\Device\\HarddiskVolume3\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\.venv314\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll that did not meet the Enterprise signing level requirements or violated code integrity policy (Policy ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6})."
+  },
+  {
+    "TimeCreated": "2026-11-29T23:59:37.8262047+05:30",
+    "Id": 3077,
+    "Message": "Code Integrity determined that a process (\\Device\\HarddiskVolume3\\Python314\\python.exe) attempted to load \\Device\\HarddiskVolume3\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\.venv314\\Lib\\site-packages\\torch\\lib\\shm.dll that did not meet the Enterprise signing level requirements or violated code integrity policy (Policy ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6})."
+  }
+]

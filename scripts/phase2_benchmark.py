@@ -29,6 +29,8 @@ def main():
     if not images or any(i is None for i in images):
         raise ValueError("12 readable validation images required")
     specs = [
+        ("baseline320_cpu_fp32", "models/baseline_v1/best.pt", "cpu", False),
+        ("baseline640_cpu_fp32", "models/baseline_v1/best.pt", "cpu", False),
         ("pt_cpu_fp32", "models/phase2/best.pt", "cpu", False),
         ("onnx_cpu_fp32", "models/phase2/best.onnx", "cpu", False),
         ("onnx_cpu_int8", "models/phase2/navsight_int8.onnx", "cpu", False),
@@ -44,7 +46,13 @@ def main():
         )
     contexts, reports = {}, {}
     for name, model, device, half in specs:
-        options = SimpleNamespace(model=model, device=device, imgsz=args.imgsz, half=half, threads=4)
+        options = SimpleNamespace(
+            model=model,
+            device=device,
+            imgsz=320 if name.startswith("baseline320") else args.imgsz,
+            half=half,
+            threads=4,
+        )
         detector, pipeline, forward = prepare_context(options, images)
         contexts[name] = dict(predict=detector.predict, backend_forward=forward, end_to_end=pipeline.process)
         reports[name] = dict(
@@ -70,7 +78,11 @@ def main():
         ),
         input_files=[str(p) for p in paths],
         iterations=args.iterations,
-        timing_scope="Same OS/hardware and inputs; batch one, square640, synchronized GPU, rotated trials; decoded inputs in memory; no video IO. E2E includes geometry and drawing, excludes optional extras.",
+        warmup_per_trial=15,
+        repetitions=args.repetitions,
+        confidence_threshold=0.25,
+        nms_iou=0.7,
+        timing_scope="Same OS/hardware and inputs; batch one, square resize (size in each options record), synchronized GPU, rotated trials; decoded inputs in memory; no video IO. E2E includes geometry and drawing, excludes optional extras.",
         thread_policy="4 Torch/OpenCV/ORT threads, passive pools, ORT spinning disabled",
         results=reports,
     )

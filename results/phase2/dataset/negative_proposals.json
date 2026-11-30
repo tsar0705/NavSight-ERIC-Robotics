@@ -1,0 +1,506 @@
+[
+  {
+    "proposal_id": 0,
+    "source_image": "data/raw/bdd_images/30d7a21a-adeeac09.jpg",
+    "source_group": "30d7a21a-adeeac09",
+    "source_annotation_id": 3404,
+    "crop_xywh": [
+      1032.78,
+      151.43,
+      226.71,
+      187.81
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_00.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 1,
+    "source_image": "data/raw/bdd_images/3a01c498-57c03193.jpg",
+    "source_group": "3a01c498-57c03193",
+    "source_annotation_id": 3272,
+    "crop_xywh": [
+      1080.42,
+      29.96,
+      199.58,
+      198.38
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_01.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 2,
+    "source_image": "data/raw/bdd_images/79062d5b-d945fde3.jpg",
+    "source_group": "79062d5b-d945fde3",
+    "source_annotation_id": 2096,
+    "crop_xywh": [
+      709.1,
+      250.46,
+      273.85,
+      118.96
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_02.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 3,
+    "source_image": "data/raw/bdd_images/a3215d31-8acf332f.jpg",
+    "source_group": "a3215d31-8acf332f",
+    "source_annotation_id": 1448,
+    "crop_xywh": [
+      64.38,
+      51.32,
+      163.11,
+      172.11
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_03.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 4,
+    "source_image": "data/raw/bdd_images/230d920e-74ce90cc.jpg",
+    "source_group": "230d920e-74ce90cc",
+    "source_annotation_id": 3633,
+    "crop_xywh": [
+      1070.3,
+      270.14,
+      164.97,
+      151.53
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_04.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 5,
+    "source_image": "data/raw/bdd_images/238f270f-6ccb8963.jpg",
+    "source_group": "238f270f-6ccb8963",
+    "source_annotation_id": 3616,
+    "crop_xywh": [
+      863.75,
+      268.7,
+      142.44,
+      151.89
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_05.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 6,
+    "source_image": "data/raw/bdd_images/52a51caa-47839a1a.jpg",
+    "source_group": "52a51caa-47839a1a",
+    "source_annotation_id": 2656,
+    "crop_xywh": [
+      815.92,
+      317.57,
+      143.08,
+      130.11
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_06.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 7,
+    "source_image": "data/raw/bdd_images/071eee2a-054af08d.jpg",
+    "source_group": "071eee2a-054af08d",
+    "source_annotation_id": 4266,
+    "crop_xywh": [
+      664.97,
+      98.86,
+      127.53,
+      125.13
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_07.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 8,
+    "source_image": "data/raw/bdd_images/6fb651ec-74513e3b.jpg",
+    "source_group": "6fb651ec-74513e3b",
+    "source_annotation_id": 2287,
+    "crop_xywh": [
+      127.05,
+      114.91,
+      127.03,
+      122.02
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_08.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 9,
+    "source_image": "data/raw/bdd_images/f1b6c985-743e47c3.jpg",
+    "source_group": "f1b6c985-743e47c3",
+    "source_annotation_id": 91,
+    "crop_xywh": [
+      762.43,
+      83.8,
+      111.89,
+      122.41
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_09.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 10,
+    "source_image": "data/raw/bdd_images/bc4712a2-b5a5966b.jpg",
+    "source_group": "bc4712a2-b5a5966b",
+    "source_annotation_id": 988,
+    "crop_xywh": [
+      955.5,
+      191.36,
+      110.95,
+      114.2
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_10.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 11,
+    "source_image": "data/raw/bdd_images/325bf3b3-d7d0e527.jpg",
+    "source_group": "325bf3b3-d7d0e527",
+    "source_annotation_id": 3394,
+    "crop_xywh": [
+      1154.25,
+      291.9,
+      69.31,
+      168.81
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_11.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 12,
+    "source_image": "data/raw/bdd_images/2e21af3b-ff6238c6.jpg",
+    "source_group": "2e21af3b-ff6238c6",
+    "source_annotation_id": 3465,
+    "crop_xywh": [
+      821.88,
+      97.29,
+      91.82,
+      112.47
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_12.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 13,
+    "source_image": "data/raw/bdd_images/b728b79a-b1757497.jpg",
+    "source_group": "b728b79a-b1757497",
+    "source_annotation_id": 1058,
+    "crop_xywh": [
+      296.49,
+      48.3,
+      93.53,
+      102.78
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_13.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 14,
+    "source_image": "data/raw/bdd_images/dcd452e3-1e2737ed.jpg",
+    "source_group": "dcd452e3-1e2737ed",
+    "source_annotation_id": 416,
+    "crop_xywh": [
+      210.4,
+      159.5,
+      39.2,
+      231.0
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_14.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 15,
+    "source_image": "data/raw/bdd_images/dec39d60-9631eb7f.jpg",
+    "source_group": "dec39d60-9631eb7f",
+    "source_annotation_id": 362,
+    "crop_xywh": [
+      901.67,
+      194.02,
+      81.18,
+      110.25
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_15.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 16,
+    "source_image": "data/raw/bdd_images/edd85428-c0e3ca6f.jpg",
+    "source_group": "edd85428-c0e3ca6f",
+    "source_annotation_id": 129,
+    "crop_xywh": [
+      1211.25,
+      2.21,
+      68.75,
+      120.75
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_16.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 17,
+    "source_image": "data/raw/bdd_images/0204aad7-eeb13c43.jpg",
+    "source_group": "0204aad7-eeb13c43",
+    "source_annotation_id": 4310,
+    "crop_xywh": [
+      0.0,
+      196.31,
+      69.32,
+      113.68
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_17.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 18,
+    "source_image": "data/raw/bdd_images/b010e57d-4d602119.jpg",
+    "source_group": "b010e57d-4d602119",
+    "source_annotation_id": 1208,
+    "crop_xywh": [
+      1161.74,
+      337.78,
+      105.37,
+      73.63
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_18.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 19,
+    "source_image": "data/raw/bdd_images/c593756a-4d6ae1d1.jpg",
+    "source_group": "c593756a-4d6ae1d1",
+    "source_annotation_id": 800,
+    "crop_xywh": [
+      215.59,
+      317.11,
+      77.74,
+      94.01
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_19.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 20,
+    "source_image": "data/raw/bdd_images/87b34bee-61108624.jpg",
+    "source_group": "87b34bee-61108624",
+    "source_annotation_id": 1888,
+    "crop_xywh": [
+      214.43,
+      313.22,
+      87.12,
+      83.52
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_20.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 21,
+    "source_image": "data/raw/bdd_images/189d3882-dc9c3d68.jpg",
+    "source_group": "189d3882-dc9c3d68",
+    "source_annotation_id": 3980,
+    "crop_xywh": [
+      1029.26,
+      150.55,
+      62.96,
+      110.19
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_21.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 22,
+    "source_image": "data/raw/bdd_images/400d5f0d-901c3056.jpg",
+    "source_group": "400d5f0d-901c3056",
+    "source_annotation_id": 3129,
+    "crop_xywh": [
+      67.92,
+      0.0,
+      124.28,
+      51.38
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_22.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 23,
+    "source_image": "data/raw/bdd_images/4a86c8ef-fd65d5f7.jpg",
+    "source_group": "4a86c8ef-fd65d5f7",
+    "source_annotation_id": 2797,
+    "crop_xywh": [
+      920.09,
+      431.09,
+      82.36,
+      76.71
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_23.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 24,
+    "source_image": "data/raw/bdd_images/7230963a-f0c5a683.jpg",
+    "source_group": "7230963a-f0c5a683",
+    "source_annotation_id": 2226,
+    "crop_xywh": [
+      174.88,
+      146.46,
+      73.97,
+      80.46
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_24.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 25,
+    "source_image": "data/raw/bdd_images/7f3e059f-4f900bcb.jpg",
+    "source_group": "7f3e059f-4f900bcb",
+    "source_annotation_id": 2035,
+    "crop_xywh": [
+      36.56,
+      286.31,
+      47.56,
+      120.77
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_25.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 26,
+    "source_image": "data/raw/bdd_images/b91383d9-1f2454a4.jpg",
+    "source_group": "b91383d9-1f2454a4",
+    "source_annotation_id": 1036,
+    "crop_xywh": [
+      88.12,
+      117.91,
+      56.8,
+      94.85
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_26.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 27,
+    "source_image": "data/raw/bdd_images/3fc6dc94-358b37a6.jpg",
+    "source_group": "3fc6dc94-358b37a6",
+    "source_annotation_id": 3156,
+    "crop_xywh": [
+      1033.73,
+      542.74,
+      35.69,
+      146.86
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_27.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 28,
+    "source_image": "data/raw/bdd_images/87e78191-291740fc.jpg",
+    "source_group": "87e78191-291740fc",
+    "source_annotation_id": 1869,
+    "crop_xywh": [
+      221.28,
+      296.32,
+      64.07,
+      71.13
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_28.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 29,
+    "source_image": "data/raw/bdd_images/7085380b-33a5a649.jpg",
+    "source_group": "7085380b-33a5a649",
+    "source_annotation_id": 2269,
+    "crop_xywh": [
+      936.35,
+      119.92,
+      64.32,
+      64.76
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_29.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 30,
+    "source_image": "data/raw/bdd_images/abe43669-242c12bc.jpg",
+    "source_group": "abe43669-242c12bc",
+    "source_annotation_id": 1290,
+    "crop_xywh": [
+      649.01,
+      130.64,
+      55.09,
+      69.22
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_30.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 31,
+    "source_image": "data/raw/bdd_images/26e77b38-98ab4cf4.jpg",
+    "source_group": "26e77b38-98ab4cf4",
+    "source_annotation_id": 3543,
+    "crop_xywh": [
+      143.28,
+      296.26,
+      55.06,
+      62.43
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_31.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 32,
+    "source_image": "data/raw/bdd_images/cbadade4-3adcf244.jpg",
+    "source_group": "cbadade4-3adcf244",
+    "source_annotation_id": 706,
+    "crop_xywh": [
+      656.4,
+      191.4,
+      47.9,
+      64.45
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_32.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 33,
+    "source_image": "data/raw/bdd_images/2d5a778c-f7c75a42.jpg",
+    "source_group": "2d5a778c-f7c75a42",
+    "source_annotation_id": 3471,
+    "crop_xywh": [
+      559.7,
+      147.23,
+      46.31,
+      66.52
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_33.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 34,
+    "source_image": "data/raw/bdd_images/88a38f22-086373de.jpg",
+    "source_group": "88a38f22-086373de",
+    "source_annotation_id": 1853,
+    "crop_xywh": [
+      1005.3,
+      235.31,
+      53.75,
+      54.09
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_34.jpg",
+    "source_split": "train"
+  },
+  {
+    "proposal_id": 35,
+    "source_image": "data/raw/bdd_images/55c1775b-e79e8bc7.jpg",
+    "source_group": "55c1775b-e79e8bc7",
+    "source_annotation_id": 2604,
+    "crop_xywh": [
+      959.64,
+      262.97,
+      41.32,
+      70.08
+    ],
+    "crop_path": "data/raw/negative_proposals/proposal_35.jpg",
+    "source_split": "train"
+  }
+]

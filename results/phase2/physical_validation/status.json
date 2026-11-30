@@ -1,0 +1,6 @@
+{
+  "status": "PENDING",
+  "reason": "Candidate has no camera/tape/reference object available",
+  "real_measurements": 0,
+  "physical_accuracy_claim": false
+}

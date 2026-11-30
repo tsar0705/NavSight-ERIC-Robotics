@@ -16,7 +16,11 @@ def annotate(image, detections):
         value = (
             "distance unavailable"
             if z is None
-            else f"{'~' if d['distance_status'] != 'valid' else ''}{z:.1f}m depth"
+            else (
+                "unreliable depth"
+                if d["distance_status"] == "unreliable"
+                else f"{'~' if d['distance_status'] != 'valid' else ''}{z:.1f}m depth"
+            )
         )
         label = f"{d['class_name'].replace('_', ' ')}, {value}"
         label += f" {d['confidence']:.2f}"

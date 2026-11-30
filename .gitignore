@@ -23,6 +23,9 @@ yolo11n.pt
 /yolo*.pt
 results/**/val_batch*.jpg
 results/**/train_batch*.jpg
+results/phase2/dataset/new_training_contact.jpg
+results/phase2/smoke/
+results/phase2/runtime/
 *.zip
 .idea/
 .vscode/

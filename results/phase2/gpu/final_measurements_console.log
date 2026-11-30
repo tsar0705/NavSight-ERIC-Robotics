@@ -1,0 +1,1764 @@
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1967.7±524.5 MB/s, size: 598.8 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache... 180 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 180/180 24.4Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_1313e092c4d94bdf8349c99f763354b4_000000_07410.jpg: 4 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_b0e38fe839374b7e90fe124e4cc4b5f0_000002_03810.jpg: 4 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_1aa9064a82b94a2cb9c97f3145eddf6c_000003_09240.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_66223187eea64275b1b9cc48ec18b808_000001_07830.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/180 1.2it/s 0.2s<2:25
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 4/180 9.6it/s 0.3s<18.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 11/180 25.9it/s 0.5s<6.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 19/180 38.1it/s 0.6s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 26/180 45.7it/s 0.7s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 32/180 47.0it/s 0.8s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 37/180 47.7it/s 0.9s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 42/180 47.9it/s 1.0s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 48/180 50.7it/s 1.1s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 55/180 55.2it/s 1.2s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 60/180 53.5it/s 1.3s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 66/180 53.5it/s 1.4s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 71/180 51.3it/s 1.5s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 76/180 49.3it/s 1.7s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 82/180 49.8it/s 1.8s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 88/180 51.6it/s 1.9s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 95/180 56.9it/s 2.0s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 102/180 59.1it/s 2.1s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 109/180 59.9it/s 2.2s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 116/180 61.4it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 124/180 64.7it/s 2.4s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 132/180 66.8it/s 2.5s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 138/180 64.2it/s 2.6s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 145/180 63.6it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 153/180 67.6it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 161/180 69.0it/s 3.0s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 168/180 68.2it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 174/180 62.9it/s 3.2s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 180/180 54.7it/s 3.3s
+                   all        180        629      0.451      0.341      0.355      0.246
+                  cone         72        359      0.479      0.228      0.219     0.0848
+               barrier         55        179     0.0973     0.0335     0.0407     0.0248
+             stop_sign         80         91      0.776      0.761      0.805      0.627
+Speed: 0.6ms preprocess, 9.5ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/baseline_320_newtest[0m
+{
+  "precision": 0.45085786265052574,
+  "recall": 0.340943251436911,
+  "f1": 0.3882716073344445,
+  "map50": 0.3548288353903246,
+  "map50_95": 0.24555569766281388,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.479367726669745,
+      "recall": 0.22841225626740946,
+      "map50": 0.21877359206572136,
+      "map50_95": 0.08484642022302441
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.09732143433468224,
+      "recall": 0.0335195530726257,
+      "map50": 0.04066966526321808,
+      "map50_95": 0.02480493682737995
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.7758844269471499,
+      "recall": 0.7608979449706978,
+      "map50": 0.8050432488420344,
+      "map50_95": 0.6270157359380374
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/baseline_v1/best.pt",
+    "name": "baseline_320_newtest",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 320,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 0.6043228000028951,
+    "inference": 9.528302161121852,
+    "loss": 0.004043416690061956,
+    "postprocess": 1.4774307666685775
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 2979.9±1372.7 MB/s, size: 88.2 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/historical_test.cache... 45 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 45/45 4.0Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 1/45 1.1it/s 0.3s<41.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 5/45 12.0it/s 0.4s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 11/45 25.5it/s 0.5s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 18/45 34.6it/s 0.6s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 25/45 42.8it/s 0.7s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 32/45 47.6it/s 0.9s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 38/45 51.1it/s 1.0s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 44/45 52.9it/s 1.1s<0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 45/45 42.0it/s 1.1s
+                   all         45        122      0.777      0.375      0.442      0.299
+                  cone         16         51      0.749      0.176      0.217     0.0816
+               barrier         31         63      0.825       0.45      0.518      0.335
+             stop_sign          8          8      0.756        0.5       0.59      0.479
+Speed: 0.7ms preprocess, 9.8ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/baseline_320_historical[0m
+{
+  "precision": 0.7769605555879484,
+  "recall": 0.375303681486234,
+  "f1": 0.5061272362703276,
+  "map50": 0.44163259200443394,
+  "map50_95": 0.29858530121385346,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7491658018417371,
+      "recall": 0.17575088786345944,
+      "map50": 0.21716112978218496,
+      "map50_95": 0.0816495556606619
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.8253449909184888,
+      "recall": 0.45016015659524244,
+      "map50": 0.5179205217615271,
+      "map50_95": 0.3346509024363441
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.7563708740036192,
+      "recall": 0.5,
+      "map50": 0.5898161244695898,
+      "map50_95": 0.4794554455445543
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/baseline_v1/best.pt",
+    "name": "baseline_320_historical",
+    "data": "configs/phase2/dataset_v2_historical.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 320,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 0.6797585555634417,
+    "inference": 9.819257200009208,
+    "loss": 0.005364555606017045,
+    "postprocess": 1.5097794221825702
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1368.5±447.4 MB/s, size: 301.8 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test... 102 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 102/102 1.1Kit/s 0.1s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+[34m[1mval: [0mNew cache created: /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/102 1.6it/s 0.2s<1:01
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 5/102 11.9it/s 0.3s<8.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 11/102 24.4it/s 0.4s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━━────────── 17/102 34.7it/s 0.5s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 23/102 41.8it/s 0.6s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 29/102 47.1it/s 0.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 35/102 50.0it/s 0.8s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 41/102 48.9it/s 0.9s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 47/102 51.5it/s 1.1s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 53/102 52.6it/s 1.2s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 59/102 51.7it/s 1.3s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 66/102 54.5it/s 1.4s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 73/102 57.3it/s 1.5s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 78% ━━━━━━━━━─── 80/102 58.8it/s 1.6s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 87/102 60.7it/s 1.7s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 94/102 61.2it/s 1.8s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 99% ━━━━━━━━━━━╸ 101/102 62.2it/s 1.9s<0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 102/102 51.9it/s 2.0s
+                   all        102        207      0.492      0.297      0.334      0.239
+                  cone         15         65      0.515      0.123      0.144     0.0583
+               barrier         13         51     0.0891     0.0196     0.0422     0.0246
+             stop_sign         80         91      0.871      0.747      0.817      0.634
+Speed: 0.7ms preprocess, 9.9ms inference, 0.0ms loss, 1.4ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/baseline320_strict102[0m
+{
+  "precision": 0.49166161442768025,
+  "recall": 0.2966458378223084,
+  "f1": 0.37003169542716974,
+  "map50": 0.33426609015784403,
+  "map50_95": 0.23888338305244852,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.5150153825763844,
+      "recall": 0.12307692307692308,
+      "map50": 0.14396136405402005,
+      "map50_95": 0.05832230369262885
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.0890888374944611,
+      "recall": 0.0196078431372549,
+      "map50": 0.042236059694851495,
+      "map50_95": 0.024640433691119852
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.8708806232121953,
+      "recall": 0.7472527472527473,
+      "map50": 0.8166008467246605,
+      "map50_95": 0.6336874117735969
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/baseline_v1/best.pt",
+    "name": "baseline320_strict102",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 320,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+  },
+  "speed_ms": {
+    "preprocess": 0.6573469901798258,
+    "inference": 9.941535617639708,
+    "loss": 0.0037725098099697643,
+    "postprocess": 1.3733468431293623
+  },
+  "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3187.1±1456.7 MB/s, size: 94.1 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache... 102 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 102/102 23.8Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/102 1.5it/s 0.2s<1:07
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 5/102 10.6it/s 0.3s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 11/102 24.0it/s 0.4s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━━────────── 17/102 34.1it/s 0.5s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 23/102 39.8it/s 0.6s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 28/102 42.4it/s 0.8s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 34/102 47.4it/s 0.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 40/102 49.1it/s 1.0s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 47/102 52.8it/s 1.1s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 53/102 53.4it/s 1.2s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 59/102 54.8it/s 1.3s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 65/102 55.4it/s 1.4s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 72/102 57.7it/s 1.5s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 79/102 58.5it/s 1.6s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 85/102 57.5it/s 1.7s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 91/102 57.5it/s 1.8s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 98/102 59.0it/s 2.0s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 102/102 50.7it/s 2.0s
+                   all        102        207      0.529      0.353      0.373      0.242
+                  cone         15         65      0.603      0.323      0.306      0.144
+               barrier         13         51      0.256     0.0344     0.0691      0.038
+             stop_sign         80         91      0.727      0.702      0.745      0.545
+Speed: 1.0ms preprocess, 10.0ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/baseline640_strict102[0m
+{
+  "precision": 0.5286131209756547,
+  "recall": 0.353186142871013,
+  "f1": 0.42344972812511655,
+  "map50": 0.37345910762263496,
+  "map50_95": 0.24246915901269903,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.6025185603700536,
+      "recall": 0.3230769230769231,
+      "map50": 0.3064385653605044,
+      "map50_95": 0.1444766787763742
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.2563907143431794,
+      "recall": 0.03438592157809229,
+      "map50": 0.0691072943432782,
+      "map50_95": 0.03802716322823879
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.726930088213731,
+      "recall": 0.7020955839580237,
+      "map50": 0.7448314631641223,
+      "map50_95": 0.544903635033484
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/baseline_v1/best.pt",
+    "name": "baseline640_strict102",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+  },
+  "speed_ms": {
+    "preprocess": 1.0257469706157636,
+    "inference": 9.966729872566443,
+    "loss": 0.004692009773790749,
+    "postprocess": 1.5208364313776639
+  },
+  "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1325.0±373.2 MB/s, size: 284.2 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache... 102 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 102/102 7.9Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/102 1.3it/s 0.2s<1:16
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 5/102 12.4it/s 0.3s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 12/102 28.5it/s 0.4s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 19/102 38.6it/s 0.5s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 25/102 44.2it/s 0.7s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 31/102 48.7it/s 0.8s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 37/102 52.1it/s 0.9s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 43/102 52.0it/s 1.0s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 49% ━━━━━╸────── 50/102 54.7it/s 1.1s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 56/102 54.6it/s 1.2s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 61/102 51.5it/s 1.3s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 67/102 52.0it/s 1.4s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 73/102 53.1it/s 1.5s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 79/102 54.9it/s 1.6s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 85/102 56.3it/s 1.7s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 91/102 55.4it/s 1.8s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 97/102 53.9it/s 2.0s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 102/102 49.3it/s 2.1s
+                   all        102        207      0.763      0.505      0.557      0.394
+                  cone         15         65      0.788      0.431      0.481      0.257
+               barrier         13         51      0.619      0.216      0.303      0.162
+             stop_sign         80         91      0.883      0.868      0.889      0.762
+Speed: 1.1ms preprocess, 9.8ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/selected_strict102[0m
+{
+  "precision": 0.7632882385400461,
+  "recall": 0.5048624578036343,
+  "f1": 0.6077441383472608,
+  "map50": 0.5574589653924239,
+  "map50_95": 0.39401212303637306,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7880227123267646,
+      "recall": 0.4307692307692308,
+      "map50": 0.4812204172268956,
+      "map50_95": 0.25717592165681374
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6186265527997137,
+      "recall": 0.21568627450980393,
+      "map50": 0.30254590727150393,
+      "map50_95": 0.16241803615039513
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.88321545049366,
+      "recall": 0.8681318681318682,
+      "map50": 0.8886105716788723,
+      "map50_95": 0.7624424113019106
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/best.pt",
+    "name": "selected_strict102",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 640,
+    "device": "0",
+    "half": false,
+    "native_cache": true,
+    "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+  },
+  "speed_ms": {
+    "preprocess": 1.0657555490248412,
+    "inference": 9.766876411753865,
+    "loss": 0.004085245095933822,
+    "postprocess": 1.502804411770472
+  },
+  "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+💡 ProTip: Export to OpenVINO format for best performance on Intel hardware. Learn more at https://docs.ultralytics.com/integrations/openvino
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'models/phase2/best.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 7, 8400) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 17...
+[34m[1mONNX:[0m export success ✅ 2.3s, saved as 'models/phase2/best.onnx' (10.1 MB)
+
+Export complete (5.2s)
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/models/phase2/best.onnx[0m
+Predict:         yolo predict task=detect model=models/phase2/best.onnx imgsz=640 
+Validate:        yolo val task=detect model=models/phase2/best.onnx imgsz=640 data=/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/runtime/dataset_v2_linux.yaml 
+Visualize:       https://netron.app
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Please consider pre-processing before quantization. See https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+{
+  "method": "ORT static QDQ, unsigned activations/signed per-channel weights",
+  "samples": 128,
+  "calibration_split": "train",
+  "calibration_files": [
+    "bdd100k_roadwork_304f9b70-938e01a5.jpg",
+    "roadwork_main_los_angeles_15226d37fb55485cbc7e184b01b6359f_000002_15870.jpg",
+    "roadwork_main_pittsburgh_f37032e9e74d4f5ca54e81c8a6973121_000000_10650.jpg",
+    "roadwork_main_los_angeles_b7eb5ccf43a04a5e9845ddbc847ccfbc_000001_20070.jpg",
+    "bdd100k_roadwork_dde08f29-4bfa473c.jpg",
+    "coco2017_train_000000184138.jpg",
+    "coco2017_train_000000218388.jpg",
+    "coco2017_train_000000422877.jpg",
+    "roadwork_main_denver_6e22be6250e44215a1a0bd8feb9f3229_000000_18960.jpg",
+    "bdd100k_roadwork_4106dbae-a428956a.jpg",
+    "roadwork_main_san_antonio_43b21a415f004bc68a205c02d5a6b1d8_000001_13620.jpg",
+    "bdd100k_roadwork_084614d0-f3b8de35.jpg",
+    "roadwork_main_boston_9f13aff6b9a74cc796a64b06e4119a63_000003_17880.jpg",
+    "coco2017_train_000000124466.jpg",
+    "roadwork_main_new_york_city_1932e9f810904baaad8b6a19b01f3cb7_000001_05430.jpg",
+    "coco2017_train_000000039733.jpg",
+    "coco2017_train_000000486162.jpg",
+    "bdd100k_roadwork_eb3803ef-2f6162f0.jpg",
+    "bdd100k_roadwork_ab514bf7-d4f21dc3.jpg",
+    "negative_05.jpg",
+    "negative_03.jpg",
+    "bdd100k_roadwork_5f0b5c6f-9ed3d1eb.jpg",
+    "bdd100k_roadwork_26e77b38-98ab4cf4.jpg",
+    "coco2017_val_000000192716.jpg",
+    "roadwork_main_san_antonio_52f675ce4c644caf886c83a304827ba4_000000_08490.jpg",
+    "roadwork_main_chicago_01e321fc22a24909b03bf1b2df70d7ad_000003_07320.jpg",
+    "roadwork_main_san_antonio_52f675ce4c644caf886c83a304827ba4_000003_07740.jpg",
+    "bdd100k_roadwork_dc919e0b-4d030447.jpg",
+    "bdd100k_roadwork_064677da-e77145f4.jpg",
+    "coco2017_train_000000367107.jpg",
+    "bdd100k_roadwork_dd815cb8-03411bdb.jpg",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000003_07470.jpg",
+    "coco2017_train_000000282372.jpg",
+    "roadwork_main_boston_344db257af864142a18c582228d2920a_000003_00810.jpg",
+    "coco2017_train_000000015915.jpg",
+    "roadwork_main_detroit_6fd9c1f2f80c483484beb8ffac7bd4bb_000003_00870.jpg",
+    "roadwork_main_houston_72bd145a61e04b9c8d774dafe2c39f2f_000002_04110.jpg",
+    "bdd100k_roadwork_81de5326-a7752251.jpg",
+    "roadwork_main_washington_dc_6383eaf7becd41e4bf25ac66b1865fad_000002_10500.jpg",
+    "roadwork_main_pittsburgh_ab1277ef0ca2443dbc04db9945035339_000000_02850.jpg",
+    "roadwork_main_boston_e16d504a5070463f8e0fe68767ce98cd_000003_18030.jpg",
+    "roadwork_main_pittsburgh_f37032e9e74d4f5ca54e81c8a6973121_000000_15660.jpg",
+    "roadwork_main_boston_7b34288a75284083a1d9174adcf34be4_000001_02670.jpg",
+    "negative_33.jpg",
+    "roadwork_main_washington_dc_cee36ed036764215b905d7ae8cb4996a_000001_17010.jpg",
+    "bdd100k_roadwork_741dc9df-bb2acce5.jpg",
+    "coco2017_train_000000320926.jpg",
+    "coco2017_train_000000571790.jpg",
+    "roadwork_main_denver_1e67d7eca3324dd1a2cb87c9f86aae53_000001_16500.jpg",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000001_23460.jpg",
+    "coco2017_train_000000448053.jpg",
+    "roadwork_main_san_francisco_20c4fb2c1950438ca3be0130fc23a6f8_000001_06450.jpg",
+    "roadwork_main_san_francisco_587098fa13a744458b1cbcce00f798e9_000005_21930.jpg",
+    "roadwork_main_pittsburgh_43fc100acbcb4f9ca904cb9528e16b97_000000_23130.jpg",
+    "coco2017_train_000000432138.jpg",
+    "roadwork_main_boston_7fc8c152a8714a31ad7fbf41db2adead_000003_07590.jpg",
+    "coco2017_train_000000174474.jpg",
+    "bdd100k_roadwork_1773d8ef-08f7bfc6.jpg",
+    "coco2017_train_000000347177.jpg",
+    "roadwork_main_charlotte_9b8c81c8531a47a99db38ac91be9dcdc_000006_00030.jpg",
+    "coco2017_train_000000279837.jpg",
+    "coco2017_val_000000361506.jpg",
+    "roadwork_main_boston_2d8e13b1a8304d8395dcf6479ca61814_000005_18780.jpg",
+    "roadwork_main_charlotte_d2ecb42bd1e645189c8cfe9a0fe9263b_000001_19320.jpg",
+    "roadwork_main_boston_2d8e13b1a8304d8395dcf6479ca61814_000006_00660.jpg",
+    "coco2017_train_000000579176.jpg",
+    "roadwork_main_pittsburgh_2a4f725b67a34124a08edc29960c4d66_000001_05400.jpg",
+    "roadwork_main_minneapolis_a3203f30c39f42f4b49a10b339aeae44_000002_08820.jpg",
+    "bdd100k_roadwork_b728b79a-b1757497.jpg",
+    "coco2017_val_000000245513.jpg",
+    "coco2017_train_000000104965.jpg",
+    "roadwork_main_boston_be9e8350a2c448668cf2a680274feb8a_000001_22020.jpg",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000001_13950.jpg",
+    "coco2017_train_000000255069.jpg",
+    "roadwork_main_new_york_city_97a9abc48cfd4a9c9d098b7d454f9c73_000001_07860.jpg",
+    "coco2017_train_000000399512.jpg",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000001_12840.jpg",
+    "bdd100k_roadwork_5e68fc57-77245dd4.jpg",
+    "bdd100k_roadwork_30d7a21a-adeeac09.jpg",
+    "roadwork_main_los_angeles_91d4c6df4ada42ae97d8afdaba4a2a88_000000_00120.jpg",
+    "roadwork_main_detroit_ad516968de3745cab741abb181ecb5b3_000000_11790.jpg",
+    "bdd100k_roadwork_f6d85ca7-0d392fb4.jpg",
+    "roadwork_main_denver_1d442d363b3f48f09c34a481a7d56310_000002_00600.jpg",
+    "roadwork_main_san_francisco_800d4d787d6344e3b20b5b9e6dbf1961_000003_21960.jpg",
+    "roadwork_main_boston_4d91f8efe4d44a4694ecb0e440c74dc4_000002_02100.jpg",
+    "coco2017_train_000000185502.jpg",
+    "roadwork_main_denver_6d7e5b9e0c8a4547aaef7ef2c5c1b12e_000003_21720.jpg",
+    "coco2017_train_000000391392.jpg",
+    "roadwork_main_indianapolis_9ed0f726ba84457084db85d84fb358ea_000004_04050.jpg",
+    "coco2017_train_000000435163.jpg",
+    "bdd100k_roadwork_080a57f6-f8696896.jpg",
+    "coco2017_train_000000344422.jpg",
+    "roadwork_main_new_york_city_3ec070ff7bde4d878021fb2295128e0b_000000_23880.jpg",
+    "coco2017_train_000000079955.jpg",
+    "roadwork_main_washington_dc_07fc369382774eaa85d9886bb2fccf7a_000001_08670.jpg",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000004_06000.jpg",
+    "roadwork_main_detroit_6fd9c1f2f80c483484beb8ffac7bd4bb_000000_04500.jpg",
+    "coco2017_train_000000563233.jpg",
+    "roadwork_main_phoenix_2f42847bfef84e478b5c1214bb87a1e2_000001_01020.jpg",
+    "bdd100k_roadwork_7a32638e-f6bc5c86.jpg",
+    "coco2017_train_000000009673.jpg",
+    "coco2017_train_000000023542.jpg",
+    "coco2017_train_000000328836.jpg",
+    "coco2017_train_000000274864.jpg",
+    "roadwork_main_indianapolis_c0d43f673047484597525133e14a6ffa_000000_02160.jpg",
+    "bdd100k_roadwork_238f270f-6ccb8963.jpg",
+    "roadwork_main_boston_10cb4a5e9c0740c8a6ff092bae0d4873_000001_22890.jpg",
+    "roadwork_main_columbus_14d98d8b366d418c92c11c2a0fa33911_000003_03780.jpg",
+    "bdd100k_roadwork_87e78191-291740fc.jpg",
+    "bdd100k_roadwork_c3009124-d4c47e39.jpg",
+    "roadwork_main_boston_7b34288a75284083a1d9174adcf34be4_000001_02760.jpg",
+    "roadwork_main_jacksonville_dad2afac80f64b61b291b7960dbc6bea_000001_06240.jpg",
+    "roadwork_main_chicago_01e321fc22a24909b03bf1b2df70d7ad_000001_14730.jpg",
+    "bdd100k_roadwork_c37388ef-99765627.jpg",
+    "roadwork_main_detroit_d60a76df1a0746649f8b92ba85f40941_000001_07500.jpg",
+    "bdd100k_roadwork_82477c52-275a1d9a.jpg",
+    "roadwork_main_new_york_city_47bd01c0323b48978235d19919f3c317_000001_10440.jpg",
+    "bdd100k_roadwork_59b77a88-98c9a7ba.jpg",
+    "roadwork_main_charlotte_b61bafebbafb4b1b955cd1494bd282a5_000000_21480.jpg",
+    "roadwork_main_pittsburgh_2203a642a0024a57b764fb30ebb8084f_000002_02460.jpg",
+    "coco2017_train_000000028307.jpg",
+    "roadwork_main_new_york_city_2d93c6e95be44c23a13c7c9a513cd86f_000003_06780.jpg",
+    "coco2017_train_000000042960.jpg",
+    "roadwork_main_chicago_c2a225418250454baa0ae49c761f750c_000003_12600.jpg",
+    "bdd100k_roadwork_f1db69a6-f8f73e20.jpg",
+    "roadwork_main_denver_2607afbafe0a43758de59383f802887e_000001_19590.jpg",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000002_01770.jpg",
+    "roadwork_main_detroit_adcccfc0409c4c45ae109ac0065da544_000000_01170.jpg"
+  ],
+  "calibration_sha256": {
+    "bdd100k_roadwork_304f9b70-938e01a5.jpg": "3a98a7204e7f7410f5919618f5a33904a8a56151c2fd3314ec14ff902819a848",
+    "roadwork_main_los_angeles_15226d37fb55485cbc7e184b01b6359f_000002_15870.jpg": "8887830985c176fd1b5ebaac5cef34d15e4af6bbf1f4e8d358fb1fb8d6e32704",
+    "roadwork_main_pittsburgh_f37032e9e74d4f5ca54e81c8a6973121_000000_10650.jpg": "1df298fd8f7e07be0bdc486dc86465d2791ee658ae30e6c5b5b61a99ba2e520c",
+    "roadwork_main_los_angeles_b7eb5ccf43a04a5e9845ddbc847ccfbc_000001_20070.jpg": "6dbc3c759832efed770bc72becd7d53c37a63afa95ec2e38d9af038d8e131981",
+    "bdd100k_roadwork_dde08f29-4bfa473c.jpg": "2149946adcafd197f655cb90b266b3cdad4230c2490c1648c2fda7a08e1f3c92",
+    "coco2017_train_000000184138.jpg": "2fed44c622515f9b3018edb61c3c94ea99f6c0a2a6f1022ae5cc6e3f342362ee",
+    "coco2017_train_000000218388.jpg": "1dcbc6f4d09b0efa2ea273d0774dc826bbe2f2df990d5ea2b023169778acd0c0",
+    "coco2017_train_000000422877.jpg": "7b326ebac3c119b575524d53f3fe6956b43b2d21b1b123480b886358eb6373ac",
+    "roadwork_main_denver_6e22be6250e44215a1a0bd8feb9f3229_000000_18960.jpg": "6f32e318f19e932d4e757a3db1d9ef0b2cce8473283c9a6011fa727c907cd428",
+    "bdd100k_roadwork_4106dbae-a428956a.jpg": "71abdf48533904b1cd07b648124f5ad32a3612cf4938ba6d0c4b4daae7961e72",
+    "roadwork_main_san_antonio_43b21a415f004bc68a205c02d5a6b1d8_000001_13620.jpg": "8d77c4c6d3ff681da2b788d4c0ae2037461c25cdd3507b1b421624acea425d4f",
+    "bdd100k_roadwork_084614d0-f3b8de35.jpg": "f752c2cc27aa2422a23a3811993bdad1e24e2cd9496129cfaba8af721365dcc6",
+    "roadwork_main_boston_9f13aff6b9a74cc796a64b06e4119a63_000003_17880.jpg": "a4094ab3a3db7bd66223fe2f165f02ef34e88cb4bc346854dd7520e3a343d2b9",
+    "coco2017_train_000000124466.jpg": "13a70e0e34ee21ac381f6143e1db1881efc9f024ded1282c10891a72cd3a9133",
+    "roadwork_main_new_york_city_1932e9f810904baaad8b6a19b01f3cb7_000001_05430.jpg": "33f6930d1bf1981af85b123462a98145390964f1dca0e52ba449f5a7e8162121",
+    "coco2017_train_000000039733.jpg": "d1ef8330cf901d45399d56d69ca1e666a2df155658fdd036ea08cc98a3f160b3",
+    "coco2017_train_000000486162.jpg": "dacfa5e7e54766a11954711c513cee8d4842d266567cd7f478138ac0a72df92e",
+    "bdd100k_roadwork_eb3803ef-2f6162f0.jpg": "a40178b4644ff47094cd5630cff9f9e4205799a432473c70f2740edeff20f884",
+    "bdd100k_roadwork_ab514bf7-d4f21dc3.jpg": "9b86619b6ea3d635c235ba596422e77c9d16ba28cbf97c520723564ce6269aeb",
+    "negative_05.jpg": "1f267634d4c4e64399d8ffd107133226f55acc52e76c5badfc56d60819a34fec",
+    "negative_03.jpg": "0d9d7e0b2b8dead6882e2a68a25f0e06b7c4c8e0b2809970d20d1d5c31026ea7",
+    "bdd100k_roadwork_5f0b5c6f-9ed3d1eb.jpg": "882351d356e9ecc323656efda987b1d06ee15f3d0be2323ca6e6ba206af97884",
+    "bdd100k_roadwork_26e77b38-98ab4cf4.jpg": "ba6b1fd3d68e7e06ec6468db0e7bfd875d201e6fb6a0876a0bf9968e5dcd0310",
+    "coco2017_val_000000192716.jpg": "9a3223f94d7aaf079d3831b10c07ee5a84f36071c55c633394dd5c93a67c9c07",
+    "roadwork_main_san_antonio_52f675ce4c644caf886c83a304827ba4_000000_08490.jpg": "3b7e94bf38cffecf0c9cf684733659f440aa5dec213925e2d95e588161da6d11",
+    "roadwork_main_chicago_01e321fc22a24909b03bf1b2df70d7ad_000003_07320.jpg": "d1cdcb21ff3f54822734d5d4a566dde1a55e4190065e6ef18469ebc0fbb1efc8",
+    "roadwork_main_san_antonio_52f675ce4c644caf886c83a304827ba4_000003_07740.jpg": "2ba27db65d3b72d14650b444124a4f727a38a50fe8ce872f35caec1130822349",
+    "bdd100k_roadwork_dc919e0b-4d030447.jpg": "95924b646c9ba442d17ae0bc5fab5dc044b50c9fd432901c840c42cd1df9409e",
+    "bdd100k_roadwork_064677da-e77145f4.jpg": "9883c9c7d2eadd505d4e025d2ab8feb2bf14bf862d2f331bc3cc630cf65a57f1",
+    "coco2017_train_000000367107.jpg": "9b36e0c0524ddff7414955fd2de132b4e1cbfb98b582f91d806aa702c0decef4",
+    "bdd100k_roadwork_dd815cb8-03411bdb.jpg": "84a7a907e7b8877628913837a1dcb22c31f5e1437fd1fd7c1501a1cb099b2ec9",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000003_07470.jpg": "7c73c0aea640afeaa1e2eda1e687490e627c2965e3641d43a03396a1170bc198",
+    "coco2017_train_000000282372.jpg": "75d3fcae722c1b259071ffbe3d6f540e307edddf2f915ff2768649357c43408f",
+    "roadwork_main_boston_344db257af864142a18c582228d2920a_000003_00810.jpg": "9615f4a31dd034b75cefa2749b1e9e64add4f15019092ecc4ff84ae4a991c1a1",
+    "coco2017_train_000000015915.jpg": "dc9e293cc7c7563a9c07732dd4ab3b1cd813d8e59a89759ab45d42651a497769",
+    "roadwork_main_detroit_6fd9c1f2f80c483484beb8ffac7bd4bb_000003_00870.jpg": "27168d72881ef276baf21a2f0d6953d0ca2b171456b1d3af0bfb99c7a923fb47",
+    "roadwork_main_houston_72bd145a61e04b9c8d774dafe2c39f2f_000002_04110.jpg": "4f397ad1583b8b3fb69afed62fdad09cc79748335d0c61215f58bc65236af0a1",
+    "bdd100k_roadwork_81de5326-a7752251.jpg": "b7c3a911f5e1a76e04cc7e4737a898c670a04708656464e838d7d62bb190257e",
+    "roadwork_main_washington_dc_6383eaf7becd41e4bf25ac66b1865fad_000002_10500.jpg": "f085c5b4866f149c4c2c4ae13f3c975e7fd3fc79c98e78bc64b26f7377770839",
+    "roadwork_main_pittsburgh_ab1277ef0ca2443dbc04db9945035339_000000_02850.jpg": "6599a541ae6f253071595ab638aa9c483fbd30dfb320a7d20fff8549d51a8a64",
+    "roadwork_main_boston_e16d504a5070463f8e0fe68767ce98cd_000003_18030.jpg": "cf19c8da4f80c3f960b54dd0bef97e811f6fdabb9e54999120eb8b671e05aa1f",
+    "roadwork_main_pittsburgh_f37032e9e74d4f5ca54e81c8a6973121_000000_15660.jpg": "30653bb0b125da2c9f41c683381b065baa2b334d10feb530251fb6738a6c7f6c",
+    "roadwork_main_boston_7b34288a75284083a1d9174adcf34be4_000001_02670.jpg": "13840c8e1c1a190eaf27a8bee19eb1914ec1f8058c4da3605eb01196c605d3b9",
+    "negative_33.jpg": "2728b2c94662ef83c2e8fb380e3cfb4ee079b8836e6835ca81a50d3efcdee9e1",
+    "roadwork_main_washington_dc_cee36ed036764215b905d7ae8cb4996a_000001_17010.jpg": "d1ae33f999a12a241913a16376c4f634ff0bddf0961315adac1c9d6071edebbc",
+    "bdd100k_roadwork_741dc9df-bb2acce5.jpg": "a53fe364be93e485fb50cf808e41594013a137f84a4100495482160f34c4234a",
+    "coco2017_train_000000320926.jpg": "aa2f02ed674ae656095a625d89a74d1387aa30ff4f74f62047bc134c16ff8775",
+    "coco2017_train_000000571790.jpg": "0c9ebdc7dd835e4952fc63269b3a10afbbf3f292157f0c4956ecef223726bf5f",
+    "roadwork_main_denver_1e67d7eca3324dd1a2cb87c9f86aae53_000001_16500.jpg": "a7304e7012be9e7a011b5693f094517b4b14f7762b5f9a8b207bd7fd5321d1ae",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000001_23460.jpg": "8a84e949695399e529cbb4744d90b2e55b71fa5d9f8619952c7a5f199af289ac",
+    "coco2017_train_000000448053.jpg": "49720cbd106c5ee6d98922b2f87ec5c405b024128af7442ab72e44ad287e4709",
+    "roadwork_main_san_francisco_20c4fb2c1950438ca3be0130fc23a6f8_000001_06450.jpg": "bf421949b711716e82e369e0c33c93b0dfc4e16cffaadc8d4aff3e420524fcf0",
+    "roadwork_main_san_francisco_587098fa13a744458b1cbcce00f798e9_000005_21930.jpg": "555635f1a8585aa96a344440968ea2ace2da540b53343486eea29ca943c5d12b",
+    "roadwork_main_pittsburgh_43fc100acbcb4f9ca904cb9528e16b97_000000_23130.jpg": "4b62ae10d21aab0e2a28a19a767230368e79c0e3bd935664ef6017c71cfdb64b",
+    "coco2017_train_000000432138.jpg": "2b26fb17b4d26b271d7cdd96de2e7e28c9ae639bbffc2c37b6ada20c0a5f75e8",
+    "roadwork_main_boston_7fc8c152a8714a31ad7fbf41db2adead_000003_07590.jpg": "87a07003bb98a1356b1d98a4def67d5143260cf54dfc6e41fa7eaa0cb6b82bb5",
+    "coco2017_train_000000174474.jpg": "750cc63d6cae9c5100501496966f10518a56d0e34095547baf36cd60a6813039",
+    "bdd100k_roadwork_1773d8ef-08f7bfc6.jpg": "7084a5c23d3ecc0afcebbb338f85323d288f82739397e93544a1336528f58781",
+    "coco2017_train_000000347177.jpg": "190f66cef2a93ffb74f9cd4b5248b161c13cba0b8ea73cc0bd0c4306275882fb",
+    "roadwork_main_charlotte_9b8c81c8531a47a99db38ac91be9dcdc_000006_00030.jpg": "67b6e82917a851231b8f56516902e264668c1f1d31d5db66ac7fc2c71089c557",
+    "coco2017_train_000000279837.jpg": "9c077bb8082477e3c72cc35c0b0d18bdc3fe12b29ddc956cbc81237ff03258b0",
+    "coco2017_val_000000361506.jpg": "aed52f9761107cd7f1b886038d87d708652ca7b6871c27e417ff13fe4a0f2b53",
+    "roadwork_main_boston_2d8e13b1a8304d8395dcf6479ca61814_000005_18780.jpg": "ee5a01092b4a2904ebbfe39256d20bb912e86714874a28c1a39ca8be7623e0c2",
+    "roadwork_main_charlotte_d2ecb42bd1e645189c8cfe9a0fe9263b_000001_19320.jpg": "0c77ee086f72d99f3bee090f93fe5778c19a0b3f8ca1187e717a105578536c31",
+    "roadwork_main_boston_2d8e13b1a8304d8395dcf6479ca61814_000006_00660.jpg": "3d7f124b10e50a332c1a9b894ca2601e9c27e7d68fb6b3c1d8d32475b6a44262",
+    "coco2017_train_000000579176.jpg": "c9b089cf907a8fdff85275e554b252027e9f72bcd3828a5cdfbc6bebf6068b89",
+    "roadwork_main_pittsburgh_2a4f725b67a34124a08edc29960c4d66_000001_05400.jpg": "b3e4dfa6decbbceb36387b9e78dc7da58e27c08bdc2252ff734bea3e3f333db0",
+    "roadwork_main_minneapolis_a3203f30c39f42f4b49a10b339aeae44_000002_08820.jpg": "6ceaa87002986ea0fd71924bccd8145f8a39a6d02d8e73463efe713c90940bfa",
+    "bdd100k_roadwork_b728b79a-b1757497.jpg": "e05e81a3337e3c3eecbf0e26518bd1ec9523c01b5d95aa2aeb358d653aa5a5b9",
+    "coco2017_val_000000245513.jpg": "2fd09b0c7ee57e18458b21999fea4c9e2e0b9fb8fad467be286f9b53b2b3fb50",
+    "coco2017_train_000000104965.jpg": "9fe687f9351dd64b479bcf1e8b72261f0c28673b4f762f4952d9ae34b9d9eb27",
+    "roadwork_main_boston_be9e8350a2c448668cf2a680274feb8a_000001_22020.jpg": "458b9ed8e6159ccf7539c516fc09cbf715aec38809e00a84eb6d677dd88e60ba",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000001_13950.jpg": "02a137cdfeee67f7b5012cd75a92872d25d3a991d7f5f20e5f6ed2f00990ed96",
+    "coco2017_train_000000255069.jpg": "f155c0a87c4a052352701bcdf47979320154b6d7d87a3f119d1ea5009baa6a62",
+    "roadwork_main_new_york_city_97a9abc48cfd4a9c9d098b7d454f9c73_000001_07860.jpg": "87efd05b0bd53f2d55c8d4671009af5944b47274d959b11e3253bbd829522272",
+    "coco2017_train_000000399512.jpg": "7e18f833571620da283b73efb992f0d025d54231ebac057c9d9993ede5601871",
+    "roadwork_main_charlotte_844901b283d64e69bbcc4fe6ce59449b_000001_12840.jpg": "21ede6165f68b69c1fa739114cf2bfe3f8e59b55c6c554ebc0d586764437a0c3",
+    "bdd100k_roadwork_5e68fc57-77245dd4.jpg": "ac704a4c0a4540a74430d7a8aa9f5584fdec4cf71d09fdee47cfe896eccb930e",
+    "bdd100k_roadwork_30d7a21a-adeeac09.jpg": "71686273a9b631c246239e78e80c3873232fb1da3ba7d30bf9b5a6ea08c2b08f",
+    "roadwork_main_los_angeles_91d4c6df4ada42ae97d8afdaba4a2a88_000000_00120.jpg": "38c684381db1a4c0d513ce46878a08e272d92d7cb8daa22148284c1c322a3a72",
+    "roadwork_main_detroit_ad516968de3745cab741abb181ecb5b3_000000_11790.jpg": "b9c2e53a95b7dd8f4e43e7eca70c6e4fc56e32ac808227d70bf99af1ad4d0344",
+    "bdd100k_roadwork_f6d85ca7-0d392fb4.jpg": "2b2652535f64e37e380cf76431b279daabc88c570494c0ee2f6bcc316729b35b",
+    "roadwork_main_denver_1d442d363b3f48f09c34a481a7d56310_000002_00600.jpg": "0b819e28533e83806616f94955137563f6c32072b9be89371bb4ea7a0f9a045c",
+    "roadwork_main_san_francisco_800d4d787d6344e3b20b5b9e6dbf1961_000003_21960.jpg": "50a14ee0675c66a234fb0635883fe27fe3a8145a7c796ad5541ef7200e8f5853",
+    "roadwork_main_boston_4d91f8efe4d44a4694ecb0e440c74dc4_000002_02100.jpg": "550bd5e0988a56cf2b2409c141d3c84713982b5222ef20f3cfee3e0a08217ef2",
+    "coco2017_train_000000185502.jpg": "4413c5f2ecbd75fef100d9b6a5b0261c475da3eef41018e6fccb4c76a2f7c2d7",
+    "roadwork_main_denver_6d7e5b9e0c8a4547aaef7ef2c5c1b12e_000003_21720.jpg": "d84889a2b20aedbbe06429464dd8ac7f206321ac4cefda83d401cfd67d95bb06",
+    "coco2017_train_000000391392.jpg": "b7fc0b3827566a007c7bb99328f4197af8f7c1da57db5a2680e807f11846b4f6",
+    "roadwork_main_indianapolis_9ed0f726ba84457084db85d84fb358ea_000004_04050.jpg": "6f3c7fe23c95c80a33dd1c16b30c58f75e1f0ffa351f43911a0983858b28b662",
+    "coco2017_train_000000435163.jpg": "7b5d97092c708400ab75056dafa0cab6166d6dcd78e950802f51d2fdd2e81aad",
+    "bdd100k_roadwork_080a57f6-f8696896.jpg": "9550dbdd0ff61f3ae8905a6393010df583a6e6bfea82a35a0d697bae86357129",
+    "coco2017_train_000000344422.jpg": "faa7e71a93a25650bc3a474694f6e6c1bc9d54c38e80687d1cb913b9e5c46d1f",
+    "roadwork_main_new_york_city_3ec070ff7bde4d878021fb2295128e0b_000000_23880.jpg": "f301ccb8aaf759e21dfcb8c47349faaead8ff3640119fc6c66b1f110b93882b1",
+    "coco2017_train_000000079955.jpg": "63147c58f6ceb5ea9ea83eb5d23e8e406faaa8763b452fa7129a01b0aa109d69",
+    "roadwork_main_washington_dc_07fc369382774eaa85d9886bb2fccf7a_000001_08670.jpg": "22e59e14b6c4a36248aa3536ffae91fd9e2ab3301f6285fa81dfacc96959c4b7",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000004_06000.jpg": "09e6969f651bec097de06dfa938a128b89b7078e4a74e5c6e1a7c7d88e9af50e",
+    "roadwork_main_detroit_6fd9c1f2f80c483484beb8ffac7bd4bb_000000_04500.jpg": "ff7a5723797391de29fb628fda5d1d2d4f77651661b50eba9e3f6362dfc3f907",
+    "coco2017_train_000000563233.jpg": "f3a2d26fb818ee2c1e8c0f0c3aa01d00835352b83124e5e6cf927169a0d8e326",
+    "roadwork_main_phoenix_2f42847bfef84e478b5c1214bb87a1e2_000001_01020.jpg": "24411a6616007aec744eda86cf1ce3bf6a5149b89ea97f0550ef4d50bc4cfec8",
+    "bdd100k_roadwork_7a32638e-f6bc5c86.jpg": "30d661f7afaa10a513ab93f75d3d2196fa69015aba22306c4dea52fb354cb56a",
+    "coco2017_train_000000009673.jpg": "cc5f491f417637c826e953785c98cc8249d85368dedd9023a97d520a2a5bdcb1",
+    "coco2017_train_000000023542.jpg": "35f348757e5bda89826b743d2c2c97b5514b91a656f183611f8b694b6630efda",
+    "coco2017_train_000000328836.jpg": "75f88474ac687c0977eddf29499fd857812dacd39295b471f9bfd125d6856fed",
+    "coco2017_train_000000274864.jpg": "7dac71e3b8361716946290388e002e4e9a32f19c6c03ffcda6ba007586ad4da0",
+    "roadwork_main_indianapolis_c0d43f673047484597525133e14a6ffa_000000_02160.jpg": "ed4c3f8a77e4a1ec50993b8e86641fba1179c8b59c0c014289ed76fad4f74031",
+    "bdd100k_roadwork_238f270f-6ccb8963.jpg": "df3357a34613549dea806d7abb61bca4d3a49e0eb2a020c89d13de16f1dbd3ef",
+    "roadwork_main_boston_10cb4a5e9c0740c8a6ff092bae0d4873_000001_22890.jpg": "856d83dbaeff5a616502a583bc3b44d20574804cd58d5ac57c7b4e1963e2556c",
+    "roadwork_main_columbus_14d98d8b366d418c92c11c2a0fa33911_000003_03780.jpg": "abf63a06e4908b1c0082aee096ca4568c067fe1f23e2ba6bf090dd5f9a775494",
+    "bdd100k_roadwork_87e78191-291740fc.jpg": "e913c730e9b3eec8bb9d6aec410f1ae3a20107a8475cbf3f024a2a9639c3574d",
+    "bdd100k_roadwork_c3009124-d4c47e39.jpg": "9e28df820a8b3fae3f89351b7253f2b92cdc9eb2562fa0065acab57ccaf8c347",
+    "roadwork_main_boston_7b34288a75284083a1d9174adcf34be4_000001_02760.jpg": "57a59429a6998830d269eb3ffbc451dbc70f9d8281b548dc72d63c5924789f75",
+    "roadwork_main_jacksonville_dad2afac80f64b61b291b7960dbc6bea_000001_06240.jpg": "2627e2b4abb962364439886157c658230a8f5b3c411ec4a08b9f0d2b75499866",
+    "roadwork_main_chicago_01e321fc22a24909b03bf1b2df70d7ad_000001_14730.jpg": "00474ebaca3100ad689be21374727f0506c58c77c6c55cc7bc3e9f064a84ab14",
+    "bdd100k_roadwork_c37388ef-99765627.jpg": "821004fd3a717f5310a1fa59fa1e6e00da49f25bd36f64477c3c70bf2b1e8a3d",
+    "roadwork_main_detroit_d60a76df1a0746649f8b92ba85f40941_000001_07500.jpg": "23a33d254069597e0f5e91b4235fa17197bd26548ee064c0648b53f19495fff1",
+    "bdd100k_roadwork_82477c52-275a1d9a.jpg": "c8ceab5bf4c596a9a03c898216874752d8145786b9aef78d299afc7599630f20",
+    "roadwork_main_new_york_city_47bd01c0323b48978235d19919f3c317_000001_10440.jpg": "fd01b859655825187384f2a41e27248d11916c5dc508e38869f6dccc8164f1ee",
+    "bdd100k_roadwork_59b77a88-98c9a7ba.jpg": "d36e60f89d1baf4e8d5843921679d278b88c1ebc74fa61f9aac26f5a90d01be8",
+    "roadwork_main_charlotte_b61bafebbafb4b1b955cd1494bd282a5_000000_21480.jpg": "f8750dd2f25af532092978697bf510e07865ca64a349a0e490ca77ad6bd573a2",
+    "roadwork_main_pittsburgh_2203a642a0024a57b764fb30ebb8084f_000002_02460.jpg": "92430763d0e61edaee4986e703a93b6f6a89ee1ded5cd49eaa1a6071e5df2301",
+    "coco2017_train_000000028307.jpg": "438b2598597679f2c73371a39f40fa6263d1927349ccac50ca0c976f7c7a16b6",
+    "roadwork_main_new_york_city_2d93c6e95be44c23a13c7c9a513cd86f_000003_06780.jpg": "7570d51faf191aa20752748108b9d65d23e70e92f2238d5d8701402a7f5d4a22",
+    "coco2017_train_000000042960.jpg": "0577216c6bb4dea462b0635f96a5147a89433b21e823cefa1ad8d49352a385c0",
+    "roadwork_main_chicago_c2a225418250454baa0ae49c761f750c_000003_12600.jpg": "1f4109d1cf0e15af49edc63b2d39ef8a2038f6bf46d9bb44d78c2286fe9bde7b",
+    "bdd100k_roadwork_f1db69a6-f8f73e20.jpg": "9b0460867c9997a6dab71ea409e22c11443e70d7dc0a16b7bca143080cde8b30",
+    "roadwork_main_denver_2607afbafe0a43758de59383f802887e_000001_19590.jpg": "e92080daf093986d95a8a11a50711af7e4c5a54541103db60cb1d6cafbc82cf1",
+    "roadwork_main_los_angeles_42b0aaf10afe476389c043be5e9ac5d7_000002_01770.jpg": "c81f630970b1bbe01abe3c0c65963716c98436ba8762e8748ab1c93dee389f96",
+    "roadwork_main_detroit_adcccfc0409c4c45ae109ac0065da544_000000_01170.jpg": "7475d3483e83d48f7e5dfd3f6db5cc323017eb90fc4dcdf2eedd7392215d914d"
+  },
+  "source_model_sha256": "95bb8dd1132803b1c0ece24b03fe7cbcdba7eeb2c6471ea0544942f4b28305ce",
+  "output_model_sha256": "5e34854eb0a4169b67ba6b6ac46a8a951e0f669e3290f01b333a1fcbb5a18ea2",
+  "graph_ops": {
+    "Constant": 29,
+    "QuantizeLinear": 174,
+    "DequantizeLinear": 349,
+    "Conv": 88,
+    "Sigmoid": 78,
+    "Mul": 81,
+    "Split": 10,
+    "Add": 17,
+    "Concat": 21,
+    "MaxPool": 3,
+    "Reshape": 11,
+    "Transpose": 3,
+    "MatMul": 2,
+    "Softmax": 2,
+    "Resize": 2,
+    "Shape": 1,
+    "Gather": 1,
+    "Div": 2,
+    "Slice": 2,
+    "Sub": 2
+  },
+  "initializer_types": {
+    "UINT8": 174,
+    "FLOAT": 349,
+    "INT8": 176,
+    "INT32": 174
+  },
+  "model_bytes": 3169429,
+  "note": "Mixed precision graph; QDQ/INT8 weights verified. Hardware INT8 kernel selection requires runtime profiling."
+}
+{
+  "raw_profile": "results/phase2/export/int8_runtime_2026-11-30_11-35-32_099.json",
+  "executed_ops": {
+    "QuantizeLinear": 80,
+    "Transpose": 17,
+    "QLinearConv": 88,
+    "DequantizeLinear": 186,
+    "Sigmoid": 78,
+    "Mul": 79,
+    "Split": 11,
+    "Add": 14,
+    "Concat": 21,
+    "ReorderInput": 1,
+    "MaxPool": 3,
+    "ReorderOutput": 3,
+    "Reshape": 11,
+    "QLinearMatMul": 2,
+    "QLinearSoftmax": 1,
+    "QLinearAdd": 2,
+    "Resize": 2,
+    "Softmax": 1,
+    "Sub": 2,
+    "Div": 1
+  },
+  "providers": {
+    "CPUExecutionProvider": 603
+  },
+  "integer_kernel_events": {
+    "QLinearConv": 88,
+    "QLinearMatMul": 2,
+    "QLinearSoftmax": 1,
+    "QLinearAdd": 2
+  },
+  "integer_kernel_execution_observed": true,
+  "note": "Executed runtime operator evidence; not an assembly-level ISA inspection or an all-ops-INT8 claim"
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CPU (13th Gen Intel Core i5-13450HX)
+Loading models/phase2/best.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Setting batch=1 input of shape (1, 3, 640, 640)
+[34m[1mval: [0mFast image access ✅ (ping: 0.1±0.1 ms, read: 308.1±34.2 MB/s, size: 336.6 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/val.cache... 245 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 245/245 60.4Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_1aa9064a82b94a2cb9c97f3145eddf6c_000006_01020.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_6921f42ed03d45d2a20d1dee1ea9a9fc_000010_20100.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_8037fa57ddee41779b558f7d72d7d7fd_000003_07560.jpg: 1 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 2/245 5.1it/s 0.1s<48.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 5/245 9.7it/s 0.3s<24.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 3% ──────────── 8/245 13.1it/s 0.4s<18.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 11/245 15.2it/s 0.6s<15.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 14/245 17.2it/s 0.7s<13.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 17/245 18.7it/s 0.8s<12.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 19/245 18.7it/s 0.9s<12.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ━─────────── 22/245 19.7it/s 1.1s<11.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 25/245 20.3it/s 1.2s<10.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 28/245 20.6it/s 1.4s<10.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━╸────────── 31/245 21.3it/s 1.5s<10.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 34/245 21.8it/s 1.6s<9.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 37/245 22.4it/s 1.7s<9.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━╸────────── 40/245 22.4it/s 1.9s<9.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 42/245 21.5it/s 2.0s<9.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 45/245 22.1it/s 2.1s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 19% ━━────────── 48/245 22.2it/s 2.2s<8.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 51/245 22.6it/s 2.4s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 54/245 23.4it/s 2.5s<8.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 57/245 24.0it/s 2.6s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 60/245 24.6it/s 2.7s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 63/245 24.9it/s 2.8s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 66/245 24.7it/s 3.0s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 69/245 24.7it/s 3.1s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 72/245 24.5it/s 3.2s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 75/245 24.7it/s 3.3s<6.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 78/245 24.4it/s 3.5s<6.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━╸──────── 81/245 25.5it/s 3.6s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 84/245 25.2it/s 3.7s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 87/245 24.3it/s 3.8s<6.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 90/245 24.1it/s 3.9s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━╸─────── 93/245 24.1it/s 4.1s<6.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 96/245 23.8it/s 4.2s<6.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 99/245 23.3it/s 4.3s<6.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 101/245 22.2it/s 4.4s<6.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 104/245 22.0it/s 4.6s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 107/245 22.5it/s 4.7s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 110/245 22.9it/s 4.8s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 113/245 23.6it/s 4.9s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 116/245 23.5it/s 5.1s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 119/245 23.6it/s 5.2s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 49% ━━━━━╸────── 122/245 23.5it/s 5.3s<5.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 125/245 23.1it/s 5.5s<5.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 128/245 23.0it/s 5.6s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 131/245 24.5it/s 5.7s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 134/245 24.9it/s 5.8s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 137/245 25.3it/s 5.9s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 140/245 24.9it/s 6.1s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 143/245 24.8it/s 6.2s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 146/245 24.5it/s 6.3s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 149/245 23.4it/s 6.4s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 152/245 22.8it/s 6.6s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 155/245 22.4it/s 6.7s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 158/245 22.1it/s 6.9s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 161/245 21.7it/s 7.0s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━╸──── 163/245 21.2it/s 7.1s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 166/245 21.0it/s 7.3s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 169/245 20.9it/s 7.4s<3.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 171/245 20.0it/s 7.5s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 174/245 20.2it/s 7.7s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 176/245 20.1it/s 7.8s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 178/245 19.7it/s 7.9s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 181/245 19.8it/s 8.0s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 183/245 19.1it/s 8.1s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 186/245 19.5it/s 8.3s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 189/245 20.1it/s 8.4s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 191/245 19.7it/s 8.5s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 78% ━━━━━━━━━─── 193/245 18.7it/s 8.6s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━╸── 195/245 19.0it/s 8.8s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 198/245 19.6it/s 8.9s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 201/245 19.8it/s 9.0s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━╸── 204/245 20.3it/s 9.2s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 207/245 20.8it/s 9.3s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 210/245 20.5it/s 9.5s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 213/245 21.0it/s 9.6s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 216/245 21.2it/s 9.7s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 219/245 21.4it/s 9.9s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 221/245 20.7it/s 10.0s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 223/245 20.4it/s 10.1s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 226/245 20.8it/s 10.2s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 228/245 20.3it/s 10.3s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 230/245 19.8it/s 10.4s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 232/245 19.4it/s 10.5s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 234/245 19.4it/s 10.6s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 236/245 19.3it/s 10.8s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 238/245 19.4it/s 10.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 241/245 19.3it/s 11.0s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 99% ━━━━━━━━━━━╸ 243/245 19.2it/s 11.1s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 245/245 21.8it/s 11.2s
+                   all        245        681      0.714      0.586      0.605      0.405
+                  cone        106        388      0.757      0.522       0.53      0.279
+               barrier         91        194      0.602      0.479      0.485      0.269
+             stop_sign         92         99      0.783      0.758      0.801      0.668
+Speed: 1.2ms preprocess, 33.9ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/best_onnx_val[0m
+{
+  "precision": 0.7140757420809978,
+  "recall": 0.5864340870852016,
+  "f1": 0.6439910664657381,
+  "map50": 0.605320278949613,
+  "map50_95": 0.405317710608453,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7571628154565061,
+      "recall": 0.5223450603808782,
+      "map50": 0.5296550991853541,
+      "map50_95": 0.278857781743849
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6023753529416508,
+      "recall": 0.4793814432989691,
+      "map50": 0.48489322069335344,
+      "map50_95": 0.26901559241389295
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.7826890578448367,
+      "recall": 0.7575757575757576,
+      "map50": 0.8014125169701315,
+      "map50_95": 0.6680797576676171
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/best.onnx",
+    "name": "best_onnx_val",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "val",
+    "imgsz": 640,
+    "device": "cpu",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 1.1964826081473765,
+    "inference": 33.9383912163482,
+    "loss": 0.001309351021945429,
+    "postprocess": 0.7755733795773044
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CPU (13th Gen Intel Core i5-13450HX)
+Loading models/phase2/navsight_int8.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Setting batch=1 input of shape (1, 3, 640, 640)
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 4924.4±3062.2 MB/s, size: 597.1 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/val.cache... 245 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 245/245 57.1Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_1aa9064a82b94a2cb9c97f3145eddf6c_000006_01020.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_6921f42ed03d45d2a20d1dee1ea9a9fc_000010_20100.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_8037fa57ddee41779b558f7d72d7d7fd_000003_07560.jpg: 1 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 2/245 4.3it/s 0.1s<55.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 4/245 8.7it/s 0.2s<27.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 7/245 12.9it/s 0.4s<18.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ──────────── 10/245 15.1it/s 0.5s<15.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 13/245 17.7it/s 0.7s<13.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 16/245 18.7it/s 0.8s<12.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 19/245 21.4it/s 0.9s<10.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ━─────────── 22/245 21.6it/s 1.0s<10.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 25/245 22.5it/s 1.2s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 28/245 24.0it/s 1.3s<9.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━╸────────── 31/245 25.2it/s 1.4s<8.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 34/245 25.8it/s 1.5s<8.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 37/245 25.8it/s 1.6s<8.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━╸────────── 40/245 24.1it/s 1.8s<8.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 42/245 20.8it/s 1.9s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 43/245 16.5it/s 2.1s<12.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 45/245 15.2it/s 2.2s<13.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 19% ━━────────── 47/245 15.9it/s 2.3s<12.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 49/245 15.9it/s 2.5s<12.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 51/245 15.2it/s 2.6s<12.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 21% ━━╸───────── 53/245 16.1it/s 2.7s<11.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 55/245 16.5it/s 2.8s<11.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 58/245 18.1it/s 3.0s<10.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 61/245 20.2it/s 3.1s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 64/245 20.5it/s 3.2s<8.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 67/245 21.7it/s 3.4s<8.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 70/245 22.5it/s 3.5s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 73/245 22.9it/s 3.6s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 76/245 23.6it/s 3.7s<7.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 79/245 23.9it/s 3.8s<6.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 82/245 24.3it/s 4.0s<6.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 85/245 25.1it/s 4.1s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 88/245 24.5it/s 4.2s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━──────── 91/245 25.2it/s 4.3s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 94/245 25.3it/s 4.4s<6.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 97/245 26.0it/s 4.5s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 100/245 26.0it/s 4.7s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 103/245 25.7it/s 4.8s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 106/245 24.7it/s 4.9s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 109/245 25.0it/s 5.0s<5.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 112/245 25.1it/s 5.1s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 115/245 26.1it/s 5.3s<5.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 118/245 26.3it/s 5.4s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 49% ━━━━━╸────── 121/245 26.0it/s 5.5s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 124/245 25.4it/s 5.6s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 127/245 26.1it/s 5.7s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 130/245 25.8it/s 5.8s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 133/245 26.4it/s 5.9s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 136/245 26.6it/s 6.1s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 139/245 26.3it/s 6.2s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 142/245 26.3it/s 6.3s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 145/245 26.5it/s 6.4s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 147/245 24.6it/s 6.5s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 61% ━━━━━━━───── 150/245 23.7it/s 6.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 153/245 22.3it/s 6.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 156/245 22.3it/s 6.9s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 158/245 21.0it/s 7.0s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 160/245 20.6it/s 7.1s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━╸──── 163/245 20.9it/s 7.3s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 165/245 20.5it/s 7.4s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 168/245 20.3it/s 7.5s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 170/245 19.4it/s 7.6s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 172/245 17.5it/s 7.8s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 174/245 16.4it/s 7.9s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 176/245 15.5it/s 8.1s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 178/245 15.6it/s 8.2s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 180/245 16.2it/s 8.3s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 182/245 16.6it/s 8.4s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 184/245 17.6it/s 8.5s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 187/245 19.0it/s 8.7s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 189/245 18.9it/s 8.8s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 78% ━━━━━━━━━─── 192/245 19.9it/s 8.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━╸── 195/245 20.5it/s 9.1s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 197/245 20.3it/s 9.2s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 200/245 20.2it/s 9.3s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 202/245 19.4it/s 9.4s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 205/245 19.2it/s 9.6s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 207/245 19.1it/s 9.7s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 209/245 18.9it/s 9.8s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 211/245 17.9it/s 9.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 213/245 18.2it/s 10.0s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━╸─ 215/245 18.4it/s 10.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 217/245 18.4it/s 10.3s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 220/245 18.8it/s 10.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 223/245 19.5it/s 10.5s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 226/245 20.3it/s 10.7s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 229/245 20.4it/s 10.8s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 232/245 20.7it/s 11.0s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━╸ 235/245 21.1it/s 11.1s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 237/245 20.8it/s 11.2s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 239/245 20.4it/s 11.3s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 241/245 19.7it/s 11.4s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 99% ━━━━━━━━━━━╸ 244/245 20.0it/s 11.6s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 245/245 21.1it/s 11.6s
+                   all        245        681       0.73      0.575      0.601        0.4
+                  cone        106        388        0.7      0.521      0.533      0.274
+               barrier         91        194      0.674      0.438      0.453      0.247
+             stop_sign         92         99      0.817      0.765      0.817      0.678
+Speed: 1.2ms preprocess, 35.7ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/navsight_int8_onnx_val[0m
+{
+  "precision": 0.730196750958934,
+  "recall": 0.5745690702644752,
+  "f1": 0.6431015611908458,
+  "map50": 0.6011200049052507,
+  "map50_95": 0.3997674075564505,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.6996184569004547,
+      "recall": 0.520618556701031,
+      "map50": 0.5332711896558726,
+      "map50_95": 0.27417892037139124
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6743049776475712,
+      "recall": 0.4381443298969072,
+      "map50": 0.4526871192680528,
+      "map50_95": 0.24718312102184833
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.8166668183287759,
+      "recall": 0.7649443241954875,
+      "map50": 0.8174017057918268,
+      "map50_95": 0.6779401812761121
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/navsight_int8.onnx",
+    "name": "navsight_int8_onnx_val",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "val",
+    "imgsz": 640,
+    "device": "cpu",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 1.188670024479581,
+    "inference": 35.67228882856565,
+    "loss": 0.001466297965876316,
+    "postprocess": 0.768271306112313
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CUDA:0 (NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144MiB)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1185.9±685.3 MB/s, size: 287.0 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/val.cache... 245 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 245/245 68.5Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_1aa9064a82b94a2cb9c97f3145eddf6c_000006_01020.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_6921f42ed03d45d2a20d1dee1ea9a9fc_000010_20100.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_8037fa57ddee41779b558f7d72d7d7fd_000003_07560.jpg: 1 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/245 1.3it/s 0.2s<3:08
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 3/245 5.6it/s 0.4s<43.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 3% ──────────── 8/245 17.1it/s 0.5s<13.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 13/245 25.3it/s 0.6s<9.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 18/245 31.8it/s 0.7s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 23/245 36.4it/s 0.8s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 27/245 36.7it/s 0.9s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 33/245 41.7it/s 1.0s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 39/245 46.8it/s 1.1s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 45/245 49.9it/s 1.2s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 50/245 48.0it/s 1.3s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 54/245 45.4it/s 1.4s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 59/245 45.3it/s 1.6s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 63/245 42.5it/s 1.7s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 68/245 43.4it/s 1.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 73/245 45.0it/s 1.9s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 79/245 48.3it/s 2.0s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 84/245 47.1it/s 2.1s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━╸─────── 92/245 52.5it/s 2.2s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 96/245 47.2it/s 2.3s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 101/245 46.2it/s 2.4s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 107/245 49.8it/s 2.6s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 113/245 49.3it/s 2.7s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 118/245 48.6it/s 2.8s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 125/245 53.3it/s 2.9s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 131/245 54.7it/s 3.0s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 137/245 54.0it/s 3.1s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 143/245 54.3it/s 3.2s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 149/245 55.5it/s 3.3s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 155/245 54.5it/s 3.4s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 161/245 54.5it/s 3.5s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 167/245 55.9it/s 3.6s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 172/245 52.4it/s 3.8s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 177/245 50.3it/s 3.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 182/245 47.8it/s 4.0s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 187/245 48.0it/s 4.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━╸── 194/245 52.8it/s 4.2s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 199/245 51.2it/s 4.3s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━╸── 204/245 50.4it/s 4.4s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 210/245 52.8it/s 4.5s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 216/245 54.8it/s 4.6s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 222/245 52.7it/s 4.7s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 226/245 48.5it/s 4.8s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 231/245 48.8it/s 4.9s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 237/245 50.9it/s 5.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 242/245 50.4it/s 5.2s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 245/245 47.0it/s 5.2s
+                   all        245        681      0.738      0.567      0.605      0.404
+                  cone        106        388      0.761      0.495      0.526      0.276
+               barrier         91        194      0.648      0.459      0.488      0.271
+             stop_sign         92         99      0.805      0.747      0.801      0.665
+Speed: 1.0ms preprocess, 12.1ms inference, 0.0ms loss, 1.6ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/selected_fp16_val[0m
+{
+  "precision": 0.7379829054837744,
+  "recall": 0.5670276649658094,
+  "f1": 0.6413077919161796,
+  "map50": 0.6049072362722676,
+  "map50_95": 0.40400717896982297,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7610581192361731,
+      "recall": 0.4948453608247423,
+      "map50": 0.5258273299448581,
+      "map50_95": 0.27634279139492635
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6482732070905137,
+      "recall": 0.4587628865979381,
+      "map50": 0.48766898117758595,
+      "map50_95": 0.2711133126767077
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.8046173901246365,
+      "recall": 0.7474747474747475,
+      "map50": 0.8012253976943586,
+      "map50_95": 0.6645654328378348
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/best.pt",
+    "name": "selected_fp16_val",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "val",
+    "imgsz": 640,
+    "device": "0",
+    "half": true,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 1.0325778326530002,
+    "inference": 12.109881293889309,
+    "loss": 0.00438612652422827,
+    "postprocess": 1.6142167795973068
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CPU (13th Gen Intel Core i5-13450HX)
+YOLO11n summary (fused): 101 layers, 2,597,537 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 1438.6±905.3 MB/s, size: 580.1 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/val.cache... 245 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 245/245 68.5Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_1aa9064a82b94a2cb9c97f3145eddf6c_000006_01020.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_6921f42ed03d45d2a20d1dee1ea9a9fc_000010_20100.jpg: 1 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/val/roadwork_main_philadelphia_8037fa57ddee41779b558f7d72d7d7fd_000003_07560.jpg: 1 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/245 2.7it/s 0.1s<1:29
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 3/245 6.6it/s 0.2s<36.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 5/245 10.2it/s 0.3s<23.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 3% ──────────── 8/245 14.6it/s 0.5s<16.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 11/245 17.3it/s 0.6s<13.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 14/245 19.6it/s 0.7s<11.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 17/245 21.2it/s 0.8s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ╸─────────── 20/245 22.4it/s 1.0s<10.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 23/245 22.7it/s 1.1s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 26/245 23.1it/s 1.2s<9.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 29/245 23.7it/s 1.3s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 32/245 23.8it/s 1.4s<8.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 35/245 24.4it/s 1.6s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 38/245 24.6it/s 1.7s<8.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━━────────── 41/245 24.4it/s 1.8s<8.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 44/245 23.7it/s 1.9s<8.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 19% ━━────────── 47/245 23.8it/s 2.1s<8.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 50/245 24.1it/s 2.2s<8.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 21% ━━╸───────── 53/245 24.5it/s 2.3s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 56/245 25.0it/s 2.4s<7.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 59/245 25.2it/s 2.5s<7.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 62/245 25.4it/s 2.7s<7.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 65/245 25.5it/s 2.8s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 68/245 25.4it/s 2.9s<7.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 71/245 25.7it/s 3.0s<6.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 74/245 25.5it/s 3.1s<6.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 77/245 25.4it/s 3.2s<6.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 80/245 25.6it/s 3.4s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 83/245 26.1it/s 3.5s<6.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 86/245 26.1it/s 3.6s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 89/245 26.2it/s 3.7s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━╸─────── 92/245 25.6it/s 3.8s<6.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 95/245 25.9it/s 3.9s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 98/245 25.9it/s 4.1s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 101/245 26.0it/s 4.2s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 104/245 26.4it/s 4.3s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 107/245 26.4it/s 4.4s<5.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 110/245 25.5it/s 4.5s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 113/245 25.8it/s 4.6s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 116/245 26.3it/s 4.7s<4.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 119/245 26.4it/s 4.9s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 49% ━━━━━╸────── 122/245 26.8it/s 5.0s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 125/245 26.5it/s 5.1s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 128/245 26.0it/s 5.2s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 131/245 26.2it/s 5.3s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 134/245 26.4it/s 5.4s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 137/245 26.4it/s 5.5s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 140/245 26.4it/s 5.7s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 143/245 26.8it/s 5.8s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 146/245 26.3it/s 5.9s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 149/245 24.9it/s 6.0s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 152/245 23.6it/s 6.2s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 155/245 22.8it/s 6.3s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 158/245 22.2it/s 6.5s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 161/245 22.1it/s 6.6s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 164/245 21.7it/s 6.7s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 167/245 21.7it/s 6.9s<3.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 170/245 21.6it/s 7.0s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 173/245 21.6it/s 7.1s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 176/245 21.7it/s 7.3s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 179/245 21.6it/s 7.4s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 182/245 21.5it/s 7.6s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 185/245 21.4it/s 7.7s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 188/245 21.8it/s 7.8s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 191/245 22.2it/s 8.0s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━╸── 194/245 22.2it/s 8.1s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 197/245 21.9it/s 8.2s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 200/245 21.9it/s 8.4s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 203/245 21.9it/s 8.5s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 206/245 22.1it/s 8.7s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 209/245 22.4it/s 8.8s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 212/245 22.1it/s 8.9s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━╸─ 215/245 21.0it/s 9.1s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 218/245 21.2it/s 9.2s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 221/245 21.3it/s 9.4s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 224/245 21.5it/s 9.5s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 227/245 21.1it/s 9.7s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 230/245 20.2it/s 9.8s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 233/245 20.4it/s 10.0s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 236/245 20.4it/s 10.1s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 239/245 20.7it/s 10.2s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 242/245 20.6it/s 10.4s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 245/245 23.3it/s 10.5s
+                   all        245        681      0.714      0.586      0.605      0.405
+                  cone        106        388      0.757      0.522       0.53      0.279
+               barrier         91        194      0.602      0.479      0.485      0.269
+             stop_sign         92         99      0.783      0.758      0.801      0.668
+Speed: 0.5ms preprocess, 33.3ms inference, 0.0ms loss, 0.6ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/selected_pt_cpu_val[0m
+{
+  "precision": 0.7140758120104485,
+  "recall": 0.5864340187472337,
+  "f1": 0.6439910536985501,
+  "map50": 0.6053202291990512,
+  "map50_95": 0.40531765070805414,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.757162743199104,
+      "recall": 0.5223448553669743,
+      "map50": 0.5296550991853541,
+      "map50_95": 0.2788578030636045
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6023756392450371,
+      "recall": 0.4793814432989691,
+      "map50": 0.48489307144166766,
+      "map50_95": 0.2690153913929409
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.7826890535872041,
+      "recall": 0.7575757575757576,
+      "map50": 0.8014125169701315,
+      "map50_95": 0.6680797576676171
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/best.pt",
+    "name": "selected_pt_cpu_val",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "val",
+    "imgsz": 640,
+    "device": "cpu",
+    "half": false,
+    "native_cache": true,
+    "test_list": null
+  },
+  "speed_ms": {
+    "preprocess": 0.5244677183717222,
+    "inference": 33.31097002449181,
+    "loss": 0.00112633060965965,
+    "postprocess": 0.5809825224379002
+  },
+  "test_list_sha256": null
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CPU (13th Gen Intel Core i5-13450HX)
+Loading models/phase2/best.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Setting batch=1 input of shape (1, 3, 640, 640)
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 447.3±202.6 MB/s, size: 167.5 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache... 102 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 102/102 22.5Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 2/102 4.5it/s 0.1s<22.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 3% ──────────── 4/102 7.6it/s 0.3s<12.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 7/102 12.2it/s 0.4s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 10/102 16.1it/s 0.5s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 12/102 16.9it/s 0.6s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 15/102 18.3it/s 0.8s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 18/102 18.2it/s 0.9s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 21/102 19.6it/s 1.1s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 24/102 21.0it/s 1.2s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 27/102 21.4it/s 1.3s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 29/102 20.8it/s 1.4s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 32/102 21.1it/s 1.6s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 34/102 20.5it/s 1.7s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 36/102 19.8it/s 1.8s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━──────── 38/102 19.6it/s 1.9s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 40/102 19.4it/s 2.0s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 43/102 19.7it/s 2.1s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 46/102 20.3it/s 2.3s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 49/102 21.0it/s 2.4s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 52/102 22.1it/s 2.5s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 55/102 22.6it/s 2.7s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 58/102 22.8it/s 2.8s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 61/102 23.1it/s 2.9s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━╸──── 64/102 22.9it/s 3.0s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 67/102 22.5it/s 3.2s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 70/102 21.9it/s 3.3s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 73/102 21.6it/s 3.5s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 76/102 22.7it/s 3.6s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 79/102 22.3it/s 3.7s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 82/102 21.6it/s 3.9s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 85/102 21.0it/s 4.0s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 87/102 20.4it/s 4.1s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━── 89/102 19.4it/s 4.3s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 91/102 19.6it/s 4.4s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 94/102 19.0it/s 4.5s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 96/102 18.7it/s 4.6s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 98/102 18.9it/s 4.7s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 100/102 18.6it/s 4.9s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 102/102 20.6it/s 5.0s
+                   all        102        207      0.763      0.505      0.558      0.395
+                  cone         15         65      0.788      0.431      0.481      0.257
+               barrier         13         51      0.619      0.216      0.303      0.162
+             stop_sign         80         91      0.883      0.868      0.889      0.764
+Speed: 2.1ms preprocess, 37.7ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/best_onnx_strict102[0m
+{
+  "precision": 0.7633386880484377,
+  "recall": 0.5048624578036343,
+  "f1": 0.6077601292905445,
+  "map50": 0.5575145134352041,
+  "map50_95": 0.39452653759937284,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7881822512004194,
+      "recall": 0.4307692307692308,
+      "map50": 0.48121401457568536,
+      "map50_95": 0.257173908768495
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.6190544807595487,
+      "recall": 0.21568627450980393,
+      "map50": 0.3025608920370807,
+      "map50_95": 0.1624618023318057
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.882779332185345,
+      "recall": 0.8681318681318682,
+      "map50": 0.8887686336928462,
+      "map50_95": 0.7639439016978178
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/best.onnx",
+    "name": "best_onnx_strict102",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 640,
+    "device": "cpu",
+    "half": false,
+    "native_cache": true,
+    "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+  },
+  "speed_ms": {
+    "preprocess": 2.1417269019509027,
+    "inference": 37.72319100001226,
+    "loss": 0.001678980384788113,
+    "postprocess": 0.7680734019561665
+  },
+  "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+}
+Ultralytics 8.4.220 🚀 Python-3.12.3 torch-2.10.0+cu128 CPU (13th Gen Intel Core i5-13450HX)
+Loading models/phase2/navsight_int8.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Setting batch=1 input of shape (1, 3, 640, 640)
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3650.4±2147.4 MB/s, size: 335.6 KB)
+
+[K[34m[1mval: [0mScanning /home/dell/.cache/navsight/datasets/b733bb42f84d4904/labels/test.cache... 102 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 102/102 26.7Mit/s 0.0s
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_houston_754820fa4bc34fd798a8b1541dd1fb7a_000002_19020.jpg: 3 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_10d523eca13747e58916fb07e9ea8408_000002_23880.jpg: 7 duplicate labels removed
+[34m[1mval: [0m/home/dell/.cache/navsight/datasets/b733bb42f84d4904/images/test/roadwork_main_philadelphia_828ed3aacd9442cf922819cdee32dbe4_000000_00240.jpg: 4 duplicate labels removed
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 2/102 3.7it/s 0.2s<27.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 5/102 8.9it/s 0.3s<10.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 7/102 11.5it/s 0.4s<8.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 10/102 14.6it/s 0.6s<6.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━╸────────── 13/102 16.9it/s 0.7s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 15/102 17.5it/s 0.8s<5.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 18/102 19.7it/s 0.9s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 21/102 20.5it/s 1.1s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 24/102 20.8it/s 1.2s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 27/102 22.5it/s 1.3s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 30/102 22.6it/s 1.4s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 33/102 21.9it/s 1.6s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 35/102 21.1it/s 1.7s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━──────── 38/102 21.3it/s 1.8s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 41/102 21.9it/s 2.0s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 43/102 21.3it/s 2.1s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 46/102 21.5it/s 2.2s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 49/102 22.1it/s 2.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 52/102 22.4it/s 2.4s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 54/102 21.4it/s 2.6s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 57/102 21.1it/s 2.7s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 60/102 21.3it/s 2.8s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 61% ━━━━━━━───── 63/102 22.1it/s 3.0s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 66/102 23.1it/s 3.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 69/102 23.2it/s 3.2s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 72/102 23.0it/s 3.3s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 75/102 22.8it/s 3.5s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 78/102 23.3it/s 3.6s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━╸── 81/102 22.4it/s 3.7s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 83/102 21.1it/s 3.9s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 85/102 19.4it/s 4.0s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 87/102 18.9it/s 4.1s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━── 89/102 18.7it/s 4.2s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 91/102 18.7it/s 4.3s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 93/102 19.0it/s 4.4s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 95/102 18.6it/s 4.5s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 97/102 18.8it/s 4.6s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 100/102 19.2it/s 4.8s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 102/102 20.8it/s 4.9s
+                   all        102        207      0.793       0.47      0.542      0.386
+                  cone         15         65      0.797      0.369      0.459      0.233
+               barrier         13         51      0.712      0.196      0.286       0.16
+             stop_sign         80         91      0.869      0.846      0.882      0.764
+Speed: 2.5ms preprocess, 36.5ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to [1m/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/evaluation/navsight_int8_onnx_strict102[0m
+{
+  "precision": 0.7926544136155309,
+  "recall": 0.4704876822523881,
+  "f1": 0.5904864371301785,
+  "map50": 0.5423562211737329,
+  "map50_95": 0.38575236395025436,
+  "per_class": {
+    "0": {
+      "class_name": "cone",
+      "precision": 0.7967159429575028,
+      "recall": 0.36923076923076925,
+      "map50": 0.45906407525264914,
+      "map50_95": 0.23325602599554346
+    },
+    "1": {
+      "class_name": "barrier",
+      "precision": 0.7119021097558461,
+      "recall": 0.19607843137254902,
+      "map50": 0.285848963953035,
+      "map50_95": 0.1598509237113815
+    },
+    "2": {
+      "class_name": "stop_sign",
+      "precision": 0.8693451881332439,
+      "recall": 0.8461538461538461,
+      "map50": 0.8821556243155146,
+      "map50_95": 0.7641501421438381
+    }
+  },
+  "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+  "arguments": {
+    "model": "models/phase2/navsight_int8.onnx",
+    "name": "navsight_int8_onnx_strict102",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "split": "test",
+    "imgsz": 640,
+    "device": "cpu",
+    "half": false,
+    "native_cache": true,
+    "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+  },
+  "speed_ms": {
+    "preprocess": 2.4765665294161607,
+    "inference": 36.47653599999584,
+    "loss": 0.0016390882218034035,
+    "postprocess": 0.7677890195879502
+  },
+  "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+}
+Loading models/phase2/best.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Loading models/phase2/navsight_int8.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+predict baseline320_cpu_fp32 0 21.22
+predict baseline640_cpu_fp32 0 9.72
+predict pt_cpu_fp32 0 10.2
+predict onnx_cpu_fp32 0 24.57
+predict onnx_cpu_int8 0 15.72
+predict pt_gpu_fp32 0 65.25
+predict pt_gpu_fp16 0 74.82
+predict baseline640_cpu_fp32 1 12.09
+predict pt_cpu_fp32 1 15.07
+predict onnx_cpu_fp32 1 22.42
+predict onnx_cpu_int8 1 16.53
+predict pt_gpu_fp32 1 70.84
+predict pt_gpu_fp16 1 66.65
+predict baseline320_cpu_fp32 1 28.33
+predict pt_cpu_fp32 2 16.58
+predict onnx_cpu_fp32 2 22.73
+predict onnx_cpu_int8 2 15.56
+predict pt_gpu_fp32 2 67.51
+predict pt_gpu_fp16 2 69.46
+predict baseline320_cpu_fp32 2 31.1
+predict baseline640_cpu_fp32 2 10.84
+backend_forward baseline320_cpu_fp32 0 19.93
+backend_forward baseline640_cpu_fp32 0 12.3
+backend_forward pt_cpu_fp32 0 17.67
+backend_forward onnx_cpu_fp32 0 25.75
+backend_forward onnx_cpu_int8 0 18.11
+backend_forward pt_gpu_fp32 0 119.94
+backend_forward pt_gpu_fp16 0 112.75
+backend_forward baseline640_cpu_fp32 1 18.31
+backend_forward pt_cpu_fp32 1 16.16
+backend_forward onnx_cpu_fp32 1 24.74
+backend_forward onnx_cpu_int8 1 18.57
+backend_forward pt_gpu_fp32 1 115.55
+backend_forward pt_gpu_fp16 1 97.4
+backend_forward baseline320_cpu_fp32 1 27.65
+backend_forward pt_cpu_fp32 2 16.55
+backend_forward onnx_cpu_fp32 2 26.14
+backend_forward onnx_cpu_int8 2 17.56
+backend_forward pt_gpu_fp32 2 111.12
+backend_forward pt_gpu_fp16 2 100.95
+backend_forward baseline320_cpu_fp32 2 30.39
+backend_forward baseline640_cpu_fp32 2 17.68
+end_to_end baseline320_cpu_fp32 0 27.75
+end_to_end baseline640_cpu_fp32 0 12.86
+end_to_end pt_cpu_fp32 0 13.99
+end_to_end onnx_cpu_fp32 0 20.97
+end_to_end onnx_cpu_int8 0 15.33
+end_to_end pt_gpu_fp32 0 70.29
+end_to_end pt_gpu_fp16 0 71.93
+end_to_end baseline640_cpu_fp32 1 13.53
+end_to_end pt_cpu_fp32 1 15.55
+end_to_end onnx_cpu_fp32 1 19.93
+end_to_end onnx_cpu_int8 1 16.06
+end_to_end pt_gpu_fp32 1 58.46
+end_to_end pt_gpu_fp16 1 65.99
+end_to_end baseline320_cpu_fp32 1 26.35
+end_to_end pt_cpu_fp32 2 16.27
+end_to_end onnx_cpu_fp32 2 19.63
+end_to_end onnx_cpu_int8 2 15.96
+end_to_end pt_gpu_fp32 2 76.86
+end_to_end pt_gpu_fp16 2 77.09
+end_to_end baseline320_cpu_fp32 2 27.57
+end_to_end baseline640_cpu_fp32 2 15.14
+{
+  "experiment": "SYNTHETIC known rectified projection only",
+  "focal_px": 400.0,
+  "baseline_m": 0.12,
+  "intrinsics_matrix": [
+    [
+      400.0,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      400.0,
+      180.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "specified_points_xyz_m": [
+    [
+      -0.4,
+      0.1,
+      2.0
+    ],
+    [
+      -0.1,
+      -0.1,
+      4.0
+    ],
+    [
+      0.2,
+      0.1,
+      8.0
+    ],
+    [
+      0.4,
+      0.4,
+      12.0
+    ]
+  ],
+  "camera_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "camera_translation_m": [
+    -0.12,
+    0,
+    0
+  ],
+  "essential_matrix": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.12
+    ],
+    [
+      0.0,
+      -0.12,
+      0.0
+    ]
+  ],
+  "fundamental_matrix": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0003
+    ],
+    [
+      0.0,
+      -0.0003,
+      0.0
+    ]
+  ],
+  "epipolar_constraint": "x_right.T @ F @ x_left = 0; known synthetic correspondences",
+  "max_absolute_epipolar_residual": 0.0,
+  "max_rectified_vertical_disparity_px": 0.0,
+  "max_roundtrip_error_m": 0.0,
+  "points": [
+    {
+      "point": 0,
+      "x_left_px": 240.0,
+      "x_right_px": 216.0,
+      "disparity_px": 24.0,
+      "specified_depth_m": 2.0,
+      "recovered_depth_m": 2.0
+    },
+    {
+      "point": 1,
+      "x_left_px": 310.0,
+      "x_right_px": 298.0,
+      "disparity_px": 12.0,
+      "specified_depth_m": 4.0,
+      "recovered_depth_m": 4.0
+    },
+    {
+      "point": 2,
+      "x_left_px": 330.0,
+      "x_right_px": 324.0,
+      "disparity_px": 6.0,
+      "specified_depth_m": 8.0,
+      "recovered_depth_m": 8.0
+    },
+    {
+      "point": 3,
+      "x_left_px": 333.3333333333333,
+      "x_right_px": 329.3333333333333,
+      "disparity_px": 4.0,
+      "specified_depth_m": 12.0,
+      "recovered_depth_m": 12.0
+    }
+  ],
+  "real_stereo_data": "not supplied",
+  "monocular_pipeline": "separate; no BDD frame pairing used"
+}

@@ -1,26 +1,15 @@
-# Evaluation methodology and evidence
+# Evaluation protocol
 
-The selected checkpoint is the best validation-fitness result of one 20-epoch CPU transfer-learning
-run. All 45 test images are excluded from training, model selection and quantization calibration.
-The test split contains 51 cone, 63 barrier and eight stop-sign boxes. Source/class confounding,
-possible cross-vocabulary omissions and small sample sizes limit conclusions.
+Candidate selection uses common v2 validation AP50–95 +0.15×macro recall; the selection record is sealed before test. Confidence thresholds use per-class validation F1 only. Test is never used for checkpoint/threshold decisions. Historical45 and new180 results are clearly separated. AP evaluations use pinned Ultralytics, square letterboxing and batch one; standard AP sweeps confidence.
 
-Final comparisons explicitly set `rect=False`, matching square letterboxing at 320 pixels for
-PyTorch, ONNX FP32 and ONNX mixed INT8 QDQ. An initial PyTorch evaluation used the library's default
-rectangular padding. Its metrics are retained under results/evaluation/initial_rect_default, but
-are excluded from final comparisons. This correction standardizes preprocessing rather than tuning
-the model. Raw FP32 tensor parity passed before the comparison.
+Ultralytics P/R use each evaluated split's smoothed mean-F1 point. They are descriptive metrics and do not specify deployed thresholds. Fixed-threshold scoring separately greedily matches class-aware predictions in confidence order at IoU≥0.5, one match per target; duplicate detections count as false positives. Raw predictions and the complete validation grid are retained. Tests cover duplicate matching and class separation.
 
-Precision/recall use Ultralytics' smoothed mean-F1 operating point computed on the evaluated split;
-they are curve summaries, not the deployed threshold's performance. Reported F1 is the harmonic
-mean of macro P/R. AP50 uses IoU .5, while AP50–95 averages .5:.05:.95. scripts/analyze_errors.py
-separately analyzes the deployed confidence .25, IoU .5 using descending-confidence greedy matching.
-Its small-object diagnostic uses source box height <32 pixels, not COCO AP-small.
+Small-object recall at confidence0.25 is stratified by source and effective-model height: <16,16–31,32–63,64+ px. Effective height equals source height×input-size/max(source-width,source-height), excluding padding. Source bins compare the same targets; model bins change membership across resolutions. Count denominators accompany recall. Source annotations can be incomplete, especially for small/occluded objects.
 
-Metrics and per-class CSVs are under results/evaluation/{pytorch_test,onnx_test,int8_test}. Curves,
-confusion matrices, real sample predictions and deterministic BDD failure examples accompany them.
-The local 437-image subset is not an official BDD100K or COCO benchmark; COCO-pretrained features may
-already be familiar with the COCO domain. No fabricated physical distance labels are introduced.
+ONNX raw tensor parity and FP16/INT8 validation AP are checked independently. Runtime graph/kernel evidence is separate from filename/model-size claims. Matched deployment timings rotate backend order, synchronize CUDA, fix CPU threads and save repeated latency samples. See [measured results](model_improvement_report.md); original Phase1 protocol corrections are in [initial audit](phase2_initial_audit.md).
 
-Synthetic depth results only validate equations. Physical camera/object measurements are required
-before reporting actual distance MAE, RMSE or MAPE. See geometry.md and the candidate capture template.
+Raw source labels preserve duplicate annotation records for exact provenance. Ultralytics canonicalizes identical float32 rows at load (92 train,3 validation,24 full-test duplicates removed); fixed-threshold scoring uses the same rule. Effective unique boxes are recorded in results/phase2/dataset/duplicate_annotation_audit.json. Historical45 labels have no duplicates and remain byte-identical.
+
+## Recording-overlap correction
+
+Distinct30-second groups and150m GPS buffers do not establish full-video independence. Some longer ROADWork videos overlap the original v2 training/validation/test image splits. Before any test evaluation, a strict102 subset was frozen and committed, excluding every ROADWork test source-video ID appearing in training or validation across all sequences/time bins. It contains22 ROADWork images plus80 COCO images; COCO scene independence remains unknown. This is a subset of180, not additional data. Strict102 is the primary protected comparison; full180 results are secondary with recording overlap disclosed. Common validation retains longer-video overlap with training. The small22-image ROADWork portion limits statistical confidence.

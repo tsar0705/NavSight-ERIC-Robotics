@@ -1,0 +1,8 @@
+{
+  "url": "https://bootstrap.pypa.io/virtualenv.pyz",
+  "sha256": "e8da0c57cbfad27446e5f7b6c6304d2ca1612bd556a2cec4792881e3db00dbdd",
+  "bytes": 11815178,
+  "tool": "Official PyPA virtualenv zipapp",
+  "version": "21.15.14",
+  "admin_or_security_changes": false
+}

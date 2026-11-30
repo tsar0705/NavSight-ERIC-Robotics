@@ -12,4 +12,6 @@ When equipment becomes available:
 4. Record original images, measured height/depth, exact pixel box height and the pipeline estimate in the empty CSV. Keep partially occluded, tilted and truncated cases separate. Do not use nominal cone or sign dimensions as measured ground truth.
 5. Report count, signed bias, MAE, median absolute error, relative error and errors by range. Preserve failures. Calibrating intrinsics does not remove bounding-box, object-height, tilt or occlusion uncertainty.
 
+After filling real rows, run `python scripts/evaluate_physical_reference.py --csv results/phase2/physical_validation/reference_measurements.csv --camera configs/calibrated_camera.yaml --output results/phase2/physical_validation/measured_errors.json`. The evaluator refuses an empty template, nonfinite/nonpositive measurements and an uncalibrated camera. Its arithmetic unit fixtures are explicitly synthetic tests, not physical validation evidence.
+
 The illustrative homography and synthetic stereo demonstration are separate exercises. Neither supplies measured monocular depth calibration.

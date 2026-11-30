@@ -1,6 +1,7 @@
 """ONNX Runtime static QDQ quantization using training images only."""
 
 import argparse
+import hashlib
 import json
 import random
 from collections import Counter
@@ -69,6 +70,9 @@ def main():
         samples=len(images),
         calibration_split="train",
         calibration_files=[p.name for p in images],
+        calibration_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in images},
+        source_model_sha256=hashlib.sha256(Path(a.model).read_bytes()).hexdigest(),
+        output_model_sha256=hashlib.sha256(Path(a.output).read_bytes()).hexdigest(),
         graph_ops=dict(ops),
         initializer_types=dict(types),
         model_bytes=Path(a.output).stat().st_size,

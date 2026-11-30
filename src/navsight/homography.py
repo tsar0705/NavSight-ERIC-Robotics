@@ -87,11 +87,11 @@ class Homography:
             )
             if inside:
                 cv2.circle(bird, (int(x), int(y)), 5, (40, 200, 255), -1)
-        cv2.rectangle(bird, (0, 0), (self.output_width, 56), (22, 25, 30), -1)
-        cv2.putText(bird, "Qualitative bird's-eye", (8, 22), 0, 0.55, (255, 255, 255), 1, cv2.LINE_AA)
-        cv2.putText(bird, "not metric; ground points only", (8, 44), 0, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
         h = annotated.shape[0]
         bird = cv2.resize(bird, (round(self.output_width * h / self.output_height), h))
+        cv2.rectangle(bird, (0, 0), (bird.shape[1], 56), (22, 25, 30), -1)
+        cv2.putText(bird, "Qualitative bird's-eye", (8, 22), 0, 0.55, (255, 255, 255), 1, cv2.LINE_AA)
+        cv2.putText(bird, "not metric; ground points only", (8, 44), 0, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
         return np.concatenate([annotated, bird], axis=1), dict(
             metric=False, units="birdseye_pixels", ground_contact_points=points
         )

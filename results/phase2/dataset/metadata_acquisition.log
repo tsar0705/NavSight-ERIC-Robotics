@@ -1,0 +1,2 @@
+COCO stop images/boxes: 1734 1983
+ROADWork images: {'train': 5318, 'val': 2098}

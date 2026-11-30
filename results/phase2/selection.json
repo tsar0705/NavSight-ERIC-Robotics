@@ -1,0 +1,228 @@
+{
+  "selected": "d_expanded",
+  "rule": "Common v2 validation AP50-95 + 0.15*macro recall",
+  "test_used": false,
+  "candidates": {
+    "b_highres_frozen": {
+      "path": "models/phase2/candidates/b_highres_frozen_best.pt",
+      "sha256": "8a4f1b155f6c765c9c330e463fc3279850ddd63e778bf110ae336e3ad2587294",
+      "metrics": {
+        "precision": 0.6776009123831536,
+        "recall": 0.4555632748672804,
+        "f1": 0.5448285326548266,
+        "map50": 0.47219566972084737,
+        "map50_95": 0.30276589269093646,
+        "per_class": {
+          "0": {
+            "class_name": "cone",
+            "precision": 0.7428427867258142,
+            "recall": 0.39458773154844234,
+            "map50": 0.44058256646489535,
+            "map50_95": 0.2162612207447761
+          },
+          "1": {
+            "class_name": "barrier",
+            "precision": 0.55624607558231,
+            "recall": 0.30412371134020616,
+            "map50": 0.29333259402004175,
+            "map50_95": 0.1537456258875276
+          },
+          "2": {
+            "class_name": "stop_sign",
+            "precision": 0.7337138748413364,
+            "recall": 0.6679783817131926,
+            "map50": 0.6826718486776051,
+            "map50_95": 0.5382908314405057
+          }
+        },
+        "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+        "arguments": {
+          "model": "models/phase2/candidates/b_highres_frozen_best.pt",
+          "name": "b_highres_frozen_v2val",
+          "data": "configs/phase2/dataset_v2.yaml",
+          "manifest": "results/phase2/dataset/manifest_v2.json",
+          "split": "val",
+          "imgsz": 640,
+          "device": "0",
+          "half": false,
+          "native_cache": true,
+          "test_list": null
+        },
+        "speed_ms": {
+          "preprocess": 1.302360269374378,
+          "inference": 12.121180697967972,
+          "loss": 0.004716799997238143,
+          "postprocess": 1.7772598571503535
+        },
+        "test_list_sha256": null
+      },
+      "score": 0.3711003839210285
+    },
+    "c_highres_unfrozen": {
+      "path": "models/phase2/candidates/c_highres_unfrozen_best.pt",
+      "sha256": "7a85a55aa89f2ff921bc2038b5e9618326038c5a3ca9f7a6646feb86c14bb8af",
+      "metrics": {
+        "precision": 0.6863194257755173,
+        "recall": 0.46356173418029084,
+        "f1": 0.5533640071576568,
+        "map50": 0.49803133226450624,
+        "map50_95": 0.3225326631621291,
+        "per_class": {
+          "0": {
+            "class_name": "cone",
+            "precision": 0.7402099568254157,
+            "recall": 0.3943298969072165,
+            "map50": 0.4368715428728427,
+            "map50_95": 0.2164574925436244
+          },
+          "1": {
+            "class_name": "barrier",
+            "precision": 0.6065919284848638,
+            "recall": 0.31958762886597936,
+            "map50": 0.338189894472286,
+            "map50_95": 0.1823802704088584
+          },
+          "2": {
+            "class_name": "stop_sign",
+            "precision": 0.7121563920162725,
+            "recall": 0.6767676767676768,
+            "map50": 0.7190325594483901,
+            "map50_95": 0.5687602265339046
+          }
+        },
+        "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+        "arguments": {
+          "model": "models/phase2/candidates/c_highres_unfrozen_best.pt",
+          "name": "c_highres_unfrozen_v2val",
+          "data": "configs/phase2/dataset_v2.yaml",
+          "manifest": "results/phase2/dataset/manifest_v2.json",
+          "split": "val",
+          "imgsz": 640,
+          "device": "0",
+          "half": false,
+          "native_cache": true,
+          "test_list": null
+        },
+        "speed_ms": {
+          "preprocess": 1.2661800734702189,
+          "inference": 11.921807697939473,
+          "loss": 0.004794681652648641,
+          "postprocess": 1.800787783681049
+        },
+        "test_list_sha256": null
+      },
+      "score": 0.3920669232891727
+    },
+    "d_expanded": {
+      "path": "models/phase2/candidates/d_expanded_best.pt",
+      "sha256": "4b29a439749cd072a9ccd7cb91624779fcb18b1906188965129f7b2430e59b13",
+      "metrics": {
+        "precision": 0.7148938796632375,
+        "recall": 0.5861706050082964,
+        "f1": 0.6441645020611277,
+        "map50": 0.6051050436678221,
+        "map50_95": 0.4058830328891398,
+        "per_class": {
+          "0": {
+            "class_name": "cone",
+            "precision": 0.7568842217126042,
+            "recall": 0.5215546141501627,
+            "map50": 0.528862270506538,
+            "map50_95": 0.2794624059348409
+          },
+          "1": {
+            "class_name": "barrier",
+            "precision": 0.6047808692301311,
+            "recall": 0.4793814432989691,
+            "map50": 0.4848816901598923,
+            "map50_95": 0.2689801536981501
+          },
+          "2": {
+            "class_name": "stop_sign",
+            "precision": 0.7830165480469774,
+            "recall": 0.7575757575757576,
+            "map50": 0.8015711703370363,
+            "map50_95": 0.6692065390344284
+          }
+        },
+        "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+        "arguments": {
+          "model": "models/phase2/candidates/d_expanded_best.pt",
+          "name": "d_expanded_v2val",
+          "data": "configs/phase2/dataset_v2.yaml",
+          "manifest": "results/phase2/dataset/manifest_v2.json",
+          "split": "val",
+          "imgsz": 640,
+          "device": "0",
+          "half": false,
+          "native_cache": true,
+          "test_list": null
+        },
+        "speed_ms": {
+          "preprocess": 1.008527636726545,
+          "inference": 9.827847669390506,
+          "loss": 0.00474758367368961,
+          "postprocess": 1.5501015510325282
+        },
+        "test_list_sha256": null
+      },
+      "score": 0.49380862364038425
+    },
+    "baseline": {
+      "path": "models/baseline_v1/best.pt",
+      "sha256": "32708b1aa7a92d2f5dd14ff94ff74b5da9477db45be729c5aa425a1344058030",
+      "metrics": {
+        "precision": 0.5733289420832399,
+        "recall": 0.3950995263834856,
+        "f1": 0.4678135780904423,
+        "map50": 0.39592545056949935,
+        "map50_95": 0.22698828850878655,
+        "per_class": {
+          "0": {
+            "class_name": "cone",
+            "precision": 0.6677001954486824,
+            "recall": 0.3676894986547786,
+            "map50": 0.38119443415568915,
+            "map50_95": 0.17376936091945816
+          },
+          "1": {
+            "class_name": "barrier",
+            "precision": 0.5184011158624631,
+            "recall": 0.22164948453608246,
+            "map50": 0.22378881723994068,
+            "map50_95": 0.10060979242940793
+          },
+          "2": {
+            "class_name": "stop_sign",
+            "precision": 0.5338855149385742,
+            "recall": 0.5959595959595959,
+            "map50": 0.5827931003128682,
+            "map50_95": 0.4065857121774936
+          }
+        },
+        "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+        "arguments": {
+          "model": "models/baseline_v1/best.pt",
+          "name": "baseline_v2val",
+          "data": "configs/phase2/dataset_v2.yaml",
+          "manifest": "results/phase2/dataset/manifest_v2.json",
+          "split": "val",
+          "imgsz": 640,
+          "device": "0",
+          "half": false,
+          "native_cache": true,
+          "test_list": null
+        },
+        "speed_ms": {
+          "preprocess": 1.3223926244828195,
+          "inference": 14.038411277542021,
+          "loss": 0.005544126539387769,
+          "postprocess": 2.149227918371067
+        },
+        "test_list_sha256": null
+      },
+      "score": 0.2862532174663094
+    }
+  },
+  "checkpoint_sha256": "4b29a439749cd072a9ccd7cb91624779fcb18b1906188965129f7b2430e59b13"
+}

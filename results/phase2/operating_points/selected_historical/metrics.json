@@ -1,0 +1,170 @@
+{
+  "arguments": {
+    "model": "models/phase2/best.pt",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "root": "data/v2",
+    "split": "historical_test",
+    "imgsz": 640,
+    "device": "0",
+    "name": "selected_historical",
+    "thresholds": "results/phase2/operating_points/selected_val/thresholds.yaml",
+    "filenames_json": null
+  },
+  "model_sha256": "4b29a439749cd072a9ccd7cb91624779fcb18b1906188965129f7b2430e59b13",
+  "manifest_sha256": "b733bb42f84d4904cfc82444ce030c899ec9908408181e7c0a504c5b75bcb278",
+  "thresholds": {
+    "0": 0.2,
+    "1": 0.3,
+    "2": 0.6
+  },
+  "policy": "Per-class validation F1 maximization; ties choose higher threshold; IoU 0.5",
+  "selected": {
+    "per_class": {
+      "0": {
+        "tp": 24,
+        "fp": 4,
+        "fn": 27,
+        "precision": 0.8571428571428571,
+        "recall": 0.47058823529411764,
+        "f1": 0.6075949367088608
+      },
+      "1": {
+        "tp": 38,
+        "fp": 22,
+        "fn": 25,
+        "precision": 0.6333333333333333,
+        "recall": 0.6031746031746031,
+        "f1": 0.6178861788617886
+      },
+      "2": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1": 0.5714285714285714
+      }
+    },
+    "size_recall": {
+      "source": {
+        "<16": {
+          "targets": 10,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "16-31": {
+          "targets": 17,
+          "matched": 4,
+          "recall": 0.23529411764705882
+        },
+        "32-63": {
+          "targets": 30,
+          "matched": 9,
+          "recall": 0.3
+        },
+        "64+": {
+          "targets": 65,
+          "matched": 53,
+          "recall": 0.8153846153846154
+        }
+      },
+      "model": {
+        "<16": {
+          "targets": 26,
+          "matched": 4,
+          "recall": 0.15384615384615385
+        },
+        "16-31": {
+          "targets": 31,
+          "matched": 9,
+          "recall": 0.2903225806451613
+        },
+        "32-63": {
+          "targets": 25,
+          "matched": 17,
+          "recall": 0.68
+        },
+        "64+": {
+          "targets": 40,
+          "matched": 36,
+          "recall": 0.9
+        }
+      }
+    }
+  },
+  "fixed_025": {
+    "per_class": {
+      "0": {
+        "tp": 22,
+        "fp": 3,
+        "fn": 29,
+        "precision": 0.88,
+        "recall": 0.43137254901960786,
+        "f1": 0.5789473684210527
+      },
+      "1": {
+        "tp": 38,
+        "fp": 23,
+        "fn": 25,
+        "precision": 0.6229508196721312,
+        "recall": 0.6031746031746031,
+        "f1": 0.6129032258064516
+      },
+      "2": {
+        "tp": 5,
+        "fp": 5,
+        "fn": 3,
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1": 0.5555555555555556
+      }
+    },
+    "size_recall": {
+      "source": {
+        "<16": {
+          "targets": 10,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "16-31": {
+          "targets": 17,
+          "matched": 3,
+          "recall": 0.17647058823529413
+        },
+        "32-63": {
+          "targets": 30,
+          "matched": 8,
+          "recall": 0.26666666666666666
+        },
+        "64+": {
+          "targets": 65,
+          "matched": 54,
+          "recall": 0.8307692307692308
+        }
+      },
+      "model": {
+        "<16": {
+          "targets": 26,
+          "matched": 3,
+          "recall": 0.11538461538461539
+        },
+        "16-31": {
+          "targets": 31,
+          "matched": 8,
+          "recall": 0.25806451612903225
+        },
+        "32-63": {
+          "targets": 25,
+          "matched": 17,
+          "recall": 0.68
+        },
+        "64+": {
+          "targets": 40,
+          "matched": 37,
+          "recall": 0.925
+        }
+      }
+    }
+  },
+  "sweep": {}
+}

@@ -1,0 +1,63 @@
+{
+  "arguments": {
+    "name": "d_expanded",
+    "model": "models/phase2/candidates/c_highres_unfrozen_best.pt",
+    "data": "configs/phase2/dataset_v2.yaml",
+    "manifest": "results/phase2/dataset/manifest_v2.json",
+    "imgsz": 640,
+    "epochs": 40,
+    "batch": 8,
+    "freeze": 0,
+    "lr0": 0.0001,
+    "patience": 12,
+    "device": "0",
+    "native_cache": true
+  },
+  "completed_epochs": 40,
+  "training_duration_seconds": 1081.9854978269998,
+  "initialization_sha256": "7a85a55aa89f2ff921bc2038b5e9618326038c5a3ca9f7a6646feb86c14bb8af",
+  "checkpoint": "models/phase2/candidates/d_expanded_best.pt",
+  "checkpoint_sha256": "4b29a439749cd072a9ccd7cb91624779fcb18b1906188965129f7b2430e59b13",
+  "dataset_manifest_sha256": "b733bb42f84d4904cfc82444ce030c899ec9908408181e7c0a504c5b75bcb278",
+  "data_runtime": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/results/phase2/runtime/dataset_v2_linux.yaml",
+  "validation": {
+    "precision": 0.77016306205357,
+    "recall": 0.5493293471404931,
+    "f1": 0.6412665493513842,
+    "map50": 0.6009122319943705,
+    "map50_95": 0.4081256247460311,
+    "per_class": {
+      "0": {
+        "class_name": "cone",
+        "precision": 0.7890084274196403,
+        "recall": 0.4722617059013294,
+        "map50": 0.5218912778893701,
+        "map50_95": 0.2752844733620973
+      },
+      "1": {
+        "class_name": "barrier",
+        "precision": 0.6956890810224143,
+        "recall": 0.4484536082474227,
+        "map50": 0.48358155612687304,
+        "map50_95": 0.28385171483174687
+      },
+      "2": {
+        "class_name": "stop_sign",
+        "precision": 0.8257916777186554,
+        "recall": 0.7272727272727273,
+        "map50": 0.7972638619668685,
+        "map50_95": 0.6652406860442491
+      }
+    },
+    "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+    "selection_score": 0.4905250268171051
+  },
+  "hardware": {
+    "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "checkpoint_rule": "Best Ultralytics validation AP fitness within run; candidate selection compares validation AP50-95 + 0.15*macro recall"
+}

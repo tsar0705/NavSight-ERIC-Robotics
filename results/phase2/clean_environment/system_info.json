@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "executable": "/home/dell/.venvs/navsight-phase2-clean/bin/python",
+  "prefix": "/home/dell/.venvs/navsight-phase2-clean",
+  "base_prefix": "/usr",
+  "system_site_packages": false,
+  "user_site_packages": false,
+  "imported_source": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase2_zip_candidate/src/navsight/__init__.py",
+  "checkout": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase2_zip_candidate",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "ultralytics": "8.4.220",
+    "numpy": "2.4.1",
+    "opencv-python": "4.13.0.92",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "pytest": "8.4.2"
+  },
+  "cpu_tensor_result": 2097152.0,
+  "note": "Second independent CPU-only environment, installed from extracted bundle's pinned requirements; GPU evidence belongs to separate training environment"
+}

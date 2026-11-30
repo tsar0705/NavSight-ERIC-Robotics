@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scanned_text_files": 456,
+  "credential_pattern_findings": [],
+  "broken_current_document_links": [],
+  "scope": "Common credential patterns in nonignored source/evidence; local links in current README/docs/model card. Archival baseline links intentionally unchanged. Not a guarantee against all secret formats."
+}

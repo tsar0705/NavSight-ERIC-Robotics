@@ -1,0 +1,41 @@
+Acquired 100/1660 CRC/decodable images
+Acquired 200/1660 CRC/decodable images
+Acquired 300/1660 CRC/decodable images
+Acquired 400/1660 CRC/decodable images
+Acquired 500/1660 CRC/decodable images
+Acquired 600/1660 CRC/decodable images
+Acquired 700/1660 CRC/decodable images
+Acquired 800/1660 CRC/decodable images
+Acquired 900/1660 CRC/decodable images
+Acquired 1000/1660 CRC/decodable images
+Traceback (most recent call last):
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\phase2_acquire.py", line 123, in <module>
+    target = RAW / f"instances_{split}_gps_split_with_signs.json"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\phase2_acquire.py", line 113, in download_selected
+    output.write_text(json.dumps(selected, indent=2))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\phase2_acquire.py", line 107, in download
+    images=[i for i in data["images"] if i["id"] in ids],
+    
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\phase2_acquire.py", line 25, in get
+    try:
+    
+  File "C:\Users\Dell\AppData\Roaming\Python\Python314\site-packages\requests\models.py", line 1028, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://huggingface.co/datasets/merve/coco/resolve/main/train2017/000000231326.jpg

@@ -10,6 +10,10 @@ for NAVSIGHT_BACKEND in best navsight_int8; do
   "$NAVSIGHT_PYTHON" scripts/phase2_evaluate.py --model "models/phase2/${NAVSIGHT_BACKEND}.onnx" --name "${NAVSIGHT_BACKEND}_onnx_val" --data configs/phase2/dataset_v2.yaml --manifest results/phase2/dataset/manifest_v2.json --device cpu --native-cache
 done
 "$NAVSIGHT_PYTHON" scripts/phase2_evaluate.py --model models/phase2/best.pt --name selected_fp16_val --data configs/phase2/dataset_v2.yaml --manifest results/phase2/dataset/manifest_v2.json --half --native-cache
+"$NAVSIGHT_PYTHON" scripts/phase2_evaluate.py --model models/phase2/best.pt --name selected_pt_cpu_val --data configs/phase2/dataset_v2.yaml --manifest results/phase2/dataset/manifest_v2.json --device cpu --native-cache
+for NAVSIGHT_BACKEND in best navsight_int8; do
+  "$NAVSIGHT_PYTHON" scripts/phase2_evaluate.py --model "models/phase2/${NAVSIGHT_BACKEND}.onnx" --name "${NAVSIGHT_BACKEND}_onnx_strict102" --split test --data configs/phase2/dataset_v2.yaml --manifest results/phase2/dataset/manifest_v2.json --device cpu --native-cache --test-list results/phase2/dataset/strict_recording_holdout.json
+done
 "$NAVSIGHT_PYTHON" scripts/phase2_benchmark.py
 "$NAVSIGHT_PYTHON" main.py infer --source data/raw/roadwork_boston.mp4 --model models/phase2/best.pt --imgsz 640 --device 0 --tracking --optical-flow --birdseye --class-thresholds results/phase2/operating_points/selected_val/thresholds.yaml --output results/phase2/demo/boston_extras
 "$NAVSIGHT_PYTHON" scripts/demo_stereo_geometry.py

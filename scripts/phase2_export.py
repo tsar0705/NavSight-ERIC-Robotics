@@ -7,6 +7,7 @@ from pathlib import Path
 
 import cv2
 import numpy as np
+import onnx
 import onnxruntime as ort
 import torch
 from phase2_train import sha
@@ -26,6 +27,7 @@ def main():
     target = Path("models/phase2/best.onnx")
     if Path(exported).resolve() != target.resolve():
         shutil.copy2(exported, target)
+    onnx.checker.check_model(onnx.load(target), full_check=True)
     model = YOLO(a.model).model.float().eval().cpu()
     session = ort.InferenceSession(str(target), providers=["CPUExecutionProvider"])
     samples = []

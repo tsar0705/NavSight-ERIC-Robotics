@@ -6,7 +6,7 @@ import platform
 from pathlib import Path
 
 import yaml
-from phase2_train import PROJECT, resolve_data
+from phase2_train import PROJECT, resolve_data, sha
 
 from navsight.evaluation import detection_metrics
 
@@ -60,7 +60,11 @@ if __name__ == "__main__":
     )
     report = detection_metrics(metrics)
     arguments = vars(a) | {"test_list": str(a.test_list) if a.test_list else None}
-    report.update(arguments=arguments, speed_ms=metrics.speed)
+    report.update(
+        arguments=arguments,
+        speed_ms=metrics.speed,
+        test_list_sha256=sha(a.test_list) if a.test_list else None,
+    )
     out.mkdir(parents=True, exist_ok=True)
     (out / "metrics.json").write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))

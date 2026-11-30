@@ -1,27 +1,16 @@
-To: info@ericrobotics.com
-Cc: Parmeet.khatat@ericrobotics.com; shubham.petkar@ericrobotics.com; abhishek.singh@ericrobotics.com; muskan.sohaney@ericrobotics.com
-Subject: Re: Machine Learning Technical Assignment – ERIC Robotics
+DRAFT — candidate review and manual sending required
+Subject: ERIC Robotics Assignment Submission — NavSight — Anantharaman T S
 
-Dear ERIC Robotics Talent Team,
+Dear ERIC Robotics Team,
 
-Thank you for the opportunity to complete the Machine Learning technical assignment.
+Please find attached NavSight_ERIC_Robotics_Final_Submission.zip, containing the source, trained/exported models, actual experiments, demonstrations and technical report for my object detection and distance-estimation assignment.
 
-Full Name: Anantharaman T S
-GitHub Username: tsar0705
-Assignment Repository: [INSERT VERIFIED REPOSITORY URL AFTER PUBLICATION]
+The selected model achieved AP50–95 0.3940 on a protected102-image subset, including22 ROADWork images with full source-video exclusion and80 COCO image holdouts with unknown scene independence. The report also shows the full180-image benchmark with its recording-overlap limitation, validation selection, historical tests and fixed-threshold recall. It includes matched CPU/GPU benchmarks, homography, optical flow, tracking and a synthetic stereo exercise. CUDA was verified safely in WSL. Physical distance validation remains pending; public-image distance estimates use assumed geometry.
 
-My NavSight submission implements object detection and geometric distance estimation for robotics
-perception, including dataset preparation, transfer-learning and evaluation tooling, CPU deployment
-experiments, and reproducibility instructions. Please refer to the technical report for the actual
-completed experiments, their results, and documented limitations. Public-image distance estimates
-use assumed geometry; physical calibration/accuracy remain unvalidated. Local CUDA execution was
-blocked by Windows application control, so no GPU FPS is claimed.
+Please start with README.md and docs/phase2_completion_report.md. GitHub publication has not yet been authorized, so no public repository link is claimed.
 
-I look forward to your feedback and the next steps in the recruitment process.
-
-Best regards,
+Regards,
 Anantharaman T S
 anantharaaman.ts@gmail.com
 8778921236
-
-DRAFT ONLY — not sent. Replace the repository URL and recheck the final experiment status before sending.
+GitHub profile: https://github.com/tsar0705

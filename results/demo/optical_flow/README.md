@@ -1,0 +1,3 @@
+# Actual optical_flow demonstration
+
+Real ROADWork Boston frame 245, selected for visible accepted LK vectors with at most six labels for readability; not an accuracy sample. [Full executed video](../../phase2/demo/boston_extras/prediction.mp4) and uniform-time failure frames are preserved. Bird's-eye is qualitative/nonmetric; only cone/barrier contacts are mapped. LK is apparent pixels/frame including camera motion, not proof that a cone moved. Original object depths use assumed geometry. Possible source-scene overlap with training is unverified, so this is qualitative only. [Attribution/restrictions](../../../THIRD_PARTY_NOTICES.md) apply.

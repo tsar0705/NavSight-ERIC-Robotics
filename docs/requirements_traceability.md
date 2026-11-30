@@ -1,43 +1,30 @@
-# Requirements traceability
+# Phase 2 requirements traceability
 
-Status reflects executed evidence, not the existence of source files alone. Metrics are from a small
-prototype dataset; PASS does not imply field reliability or certification.
-
-| Requirement | Implementation | Verification / evidence | Status |
-|---|---|---|---|
-| Environment audit | scripts/audit_environment.py | results/system_info.json; actual CPU runtime and failed CUDA import recorded | PASS |
-| Genuine BDD100K contribution | download_datasets.py; prepare_dataset.py | manifest: 276 training BDD images; fresh reacquisition matches all 411 image hashes | PASS |
-| Three-class mapping/data | data/class_mapping.yaml; navsight/dataset.py | validated real Cone/Barrier/Barricade/COCO stop-sign boxes; all classes in every split | PASS |
-| Complete target annotations | Dataset strategy | Source vocabularies differ; full cross-vocabulary human audit outstanding | PARTIAL |
-| No leakage | Grouped split; SHA256 and dHash checks | No exact duplicates or dHash <=5 candidates; geographical overlap not ruled out | PARTIAL |
-| Actual transfer learning | scripts/train.py | 20 completed CPU epochs; results.csv, experiment.json, modified checkpoint SHA256 | PASS |
-| Cone detection | navsight/detector.py | Real held-out detections in results/predictions/bdd_cone; low cone recall explicitly reported | PASS |
-| Barrier detection | navsight/detector.py | Real held-out result in results/predictions/bdd_barrier | PASS |
-| Stop-sign detection | navsight/detector.py | Explicit class with real attributed sample predictions; one sample miss retained | PASS |
-| Held-out evaluation | scripts/evaluate.py | Same 45-image test split, square letterbox, per-class CSV/confusion matrices | PASS |
-| Geometry-based distance | distance_estimator.py | Unit tests; 32 deterministic synthetic cases; resized coordinate invariance | PASS |
-| Distance annotation | visualization.py; pipeline.py | Actual model predictions with approximate depth/status; source-matched intrinsics scaling | PASS |
-| Camera calibration workflow | calibration.py; calibrate_camera.py | Synthetic rendered multi-view chessboard test executes OpenCV workflow | PASS |
-| Physical distance accuracy | Candidate capture/CSV workflow | No measured physical camera/object distances supplied | NOT TESTED |
-| Image and structured output | main.py; pipeline.py | Real sample JPG + JSON with finite values, status, depth and range | PASS |
-| Video inference | demo.py; pipeline.py | Actual 451-frame Boston clip; MP4 and per-frame JSONL | PASS |
-| Webcam input | main.py; pipeline.py | Implemented elapsed capture timestamp / cleanup; no physical camera session executed | NOT TESTED |
-| ONNX export/inference | export_model.py; Detector | Actual model integration tests, raw tensor parity, held-out evaluation | PASS |
-| INT8 optimization | quantize_model.py | Training-only 96-image calibration; QDQ graph/INT8 initializer counts; executed integer CPU kernels | PASS |
-| CPU FPS | benchmark.py | Matched four-thread batch-one input; 20 warm-up, 3x100 measured samples per scope | PASS |
-| GPU FPS / FP16 | CUDA execution attempt | Windows application control blocked CUDA PyTorch (4551); no invented GPU numbers | BLOCKED |
-| Before/after accuracy and speed | summarize_results.py | comparison.json, raw sample distributions and held-out metrics | PASS |
-| Automated tests | tests/ | Real model integration and synthetic/unit test logs; final results/test_report.txt | PASS |
-| Clean-checkout reproduction | Documented review run | Separate source checkout/artifact inference; fresh-machine dependency isolation is not established | PARTIAL |
-| Candidate full name/contact | README; candidate_confirmation.md | Candidate explicitly confirmed name, username, email and phone; public contact inclusion approved | PASS |
-| Homography demo | Deferred | No actual transform demo claimed | OPTIONAL NOT IMPLEMENTED |
-| Optical flow/tracking/smoothing | Deferred | No actual tracker/flow output claimed | OPTIONAL NOT IMPLEMENTED |
-| Epipolar geometry | docs/geometry.md | Stereo derivation documented; no stereo execution | PARTIAL |
-| GitHub-ready local repository | Git, ignore rules, notices, package | Source, model manifest, clean archive and verification evidence | PASS |
-| Personal GitHub upload | Candidate publication workflow | No remote push/release verified; requested final publication confirmation remains | BLOCKED |
-| Recruiter submission | docs/submission_email.txt | Draft only; never sent automatically | NOT TESTED |
-
-The original assignment requires GitHub upload. Therefore the final submission verdict remains
-**NOT READY — MANDATORY REQUIREMENTS REMAIN INCOMPLETE** until publication is authorized/completed and
-its reviewer-accessible artifacts are verified. Low small-object recall and label quality also warrant
-candidate review before presenting this as the finished assessment.
+| Requirement | Status | Evidence / limitation |
+|---|---|---|
+| Optional pruning / OpenVINO | OPTIONAL NOT IMPLEMENTED | No pruned-model or OpenVINO execution claim; measured PT/ONNX/INT8/GPUFP16 routes supplied |
+| Baseline preservation | PASS | results/baseline_v1/snapshot_manifest.json; baseline-v1-verified tag; unchanged original ZIP |
+| Initial artifact audit | PASS | docs/phase2_initial_audit.md |
+| Safe GPU resolution | PASS | results/phase2/gpu/wsl_system_info.json; actual CUDA/training/inference; native Windows remains blocked |
+| Portable Colab fallback | PARTIAL | notebooks/NavSight_GPU_Training_and_Benchmarking.ipynb; code cells statically checked, not Colab-executed |
+| Versioned data expansion | PASS | 2125 total images; 1655 train, 245 validation, 180 new test, 45 historical; manifest_v2.json |
+| Annotation/negative quality | PARTIAL | 5 reviewed train/val corrections, 30 negative crops; full new-image completeness not established |
+| Leakage and test protection | PASS | integrity_audit.json; exact hashes, source groups, GPS buffers; COCO geography limitation documented |
+| Controlled model progression | PASS | B/C 30 epochs each; D configured40 with early stopping; inference-only640 ablation; actual experiment.json files |
+| Validation-only selection | PASS | results/phase2/selection.json, sealed before test; common AP50-95 + 0.15 macro recall |
+| Validation confidence sweep | PASS | results/phase2/operating_points/selected_val; fixed test thresholds; AP separate |
+| Small-object analysis | PASS | Source/effective-model <16,16–31,32–63,64+ fixed0.25 recall; model_improvement_report.md |
+| Physical camera/depth validation | PARTIAL | Candidate requested pending; real measurements0; procedure, board, emptyCSV prepared |
+| Homography | PASS | src/navsight/homography.py; tests and actual video; qualitative nonmetric BEV |
+| Sparse cone optical flow | PASS | src/navsight/optical_flow.py; known-motion tests and actual LK vector records; pixels/frame |
+| Epipolar/stereo exercise | PASS | results/phase2/demo/stereo; explicitly synthetic known-geometry demonstration, not real stereo validation |
+| Tracking and per-object EMA | PASS | Class-gated IoU, expiration, ambiguity, invalid/gap resets; video raw/EMA trace; ID-switch limitations |
+| ONNX parity | PASS | results/phase2/export/parity.json; eight real validation inputs |
+| INT8 calibration/verification | PASS | Train-only128 images with hashes; QDQ graph/weights and actual CPU integer-kernel profiling |
+| CPU/GPU benchmark | PASS | results/phase2/benchmarks/matched_wsl.json; rotated synchronized FP32/FP16/PT/ONNX/INT8 suite |
+| Feature demonstration | PASS | results/phase2/demo/boston_extras; decoded frame/JSON agreement; uniform-time frames retain failures |
+| Automated tests | PASS | 53 passed in 21.11s; original29 retained; Windows and isolated WSL |
+| Fresh isolated environment | PASS | WSL env created without system/user packages; official pinned dependencies; pip check and three-backend smoke |
+| Extracted submission smoke | PASS | results/phase2/extracted_smoke/verification.json |
+| Final ZIP | PASS | NavSight_ERIC_Robotics_Final_Submission.zip; adjacent archive_verification.json records final CRC/hash/smoke |
+| Licensing/publication preparation | PARTIAL | Notices and contact approved; repository remains local until separate publication authorization |

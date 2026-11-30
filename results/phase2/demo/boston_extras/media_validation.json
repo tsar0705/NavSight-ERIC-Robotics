@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "encoded_frame_size": [
+    1048,
+    406
+  ],
+  "frames": 451,
+  "padding_right_bottom": [
+    1,
+    0
+  ],
+  "note": "Explicit even-dimension output padding preserves the full odd-width visualization; source coordinates unchanged"
+}

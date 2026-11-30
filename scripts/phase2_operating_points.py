@@ -91,7 +91,12 @@ def main():
             continue
         width, height = item["width"], item["height"]
         targets = []
-        for cls, x, y, w, h in item["boxes"]:
+        # Match Ultralytics' float32 exact-label deduplication without changing source files.
+        normalized = np.array(
+            [line.split() for line in item["annotation_text"].splitlines() if line.strip()], dtype=np.float32
+        ).reshape(-1, 5)
+        normalized = np.unique(normalized, axis=0)
+        for cls, x, y, w, h in normalized.astype(float).tolist():
             targets.append(
                 [cls, (x - w / 2) * width, (y - h / 2) * height, (x + w / 2) * width, (y + h / 2) * height]
             )

@@ -53,7 +53,7 @@ class Pipeline:
             f"{getattr(self.detector, 'options', {}).get('device', 'test')} | "
             f"{len(detections)} objects | process {1 / max(elapsed, 1e-9):.1f} FPS"
         )
-        cv2.rectangle(visual, (0, 0), (visual.shape[1], 32), (22, 25, 30), -1)
+        cv2.rectangle(visual, (0, 0), (image.shape[1], 32), (22, 25, 30), -1)
         cv2.putText(visual, caption, (10, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (245, 245, 245), 1, cv2.LINE_AA)
         record = dict(
             frame_id=frame_id,
@@ -106,6 +106,14 @@ class Pipeline:
                         time.perf_counter() - started if live else cap.get(cv2.CAP_PROP_POS_MSEC) / 1000
                     )
                     visual, record = self.process(image, frame_id, timestamp)
+                    # MP4/YUV encoders may silently crop odd dimensions. Pad only the output canvas.
+                    bottom, right = visual.shape[0] % 2, visual.shape[1] % 2
+                    if bottom or right:
+                        visual = cv2.copyMakeBorder(
+                            visual, 0, bottom, 0, right, cv2.BORDER_CONSTANT, value=(22, 25, 30)
+                        )
+                    record["video_padding_right_bottom"] = [right, bottom]
+                    record["encoded_frame_size"] = [visual.shape[1], visual.shape[0]]
                     if writer is None:
                         writer = cv2.VideoWriter(
                             str(out / "prediction.mp4"),
