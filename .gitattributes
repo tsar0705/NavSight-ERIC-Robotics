@@ -9,3 +9,7 @@
 *.jpg -text
 *.png -text
 *.mp4 -text
+results/baseline_v1/** -text
+results/**/*.json -text
+models/**/model_manifest.json -text
+data/annotation_reviews.json -text
