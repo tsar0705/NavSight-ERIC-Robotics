@@ -1,0 +1,8 @@
+warmup_iterations: 20
+measured_iterations: 100
+repetitions: 3
+batch_size: 1
+image_size: 320
+cpu_threads: 4
+confidence: 0.25
+iou: 0.7

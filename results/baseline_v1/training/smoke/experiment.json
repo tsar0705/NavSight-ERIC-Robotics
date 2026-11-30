@@ -1,0 +1,18 @@
+{
+  "command_args": {
+    "data": "configs/dataset.yaml",
+    "model": "yolo11n.pt",
+    "epochs": 1,
+    "imgsz": 320,
+    "batch": 4,
+    "device": "cpu",
+    "name": "smoke"
+  },
+  "duration_seconds": 251.15242840000428,
+  "run": "C:\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\runs\\detect\\results\\training\\smoke",
+  "checkpoint": "C:\\Users\\Dell\\Downloads\\NavSight-ERIC-Robotics\\runs\\detect\\results\\training\\smoke\\weights\\best.pt",
+  "sha256": "a29b7ac73c4c1f6bf591d9e7b45a05a2c606c7428af00a42d791beae241c2e51",
+  "selection": "best validation fitness (Ultralytics)",
+  "seed": 42,
+  "dataset_manifest_sha256": "0cb93208aed568efb32543c379fb072bdad4e1a1a6b5acca9f297f90b6e98ed5"
+}

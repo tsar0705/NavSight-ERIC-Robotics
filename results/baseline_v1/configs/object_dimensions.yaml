@@ -1,0 +1,4 @@
+# EXAMPLE assumptions only. Measure the actual object; no universal class size exists.
+cone: {height_m: 0.5, method: height, measured: false, relative_size_uncertainty: 0.3}
+barrier: {height_m: 0.9, method: height, measured: false, relative_size_uncertainty: 0.4}
+stop_sign: {height_m: 0.75, method: height, measured: false, relative_size_uncertainty: 0.2}

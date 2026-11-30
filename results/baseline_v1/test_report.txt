@@ -1,0 +1,41 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.0, pytest-8.4.2, pluggy-1.6.0 -- C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\.venv-cpu\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Dell\Downloads\NavSight-ERIC-Robotics
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.12.1, langsmith-0.8.0, platformdirs-4.12.0
+collecting ... collected 29 items
+
+tests/test_backends.py::test_real_backend[models/best.pt] PASSED         [  3%]
+tests/test_backends.py::test_real_backend[models/best.onnx] PASSED       [  6%]
+tests/test_backends.py::test_missing_model PASSED                        [ 10%]
+tests/test_calibration.py::test_synthetic_chessboard_workflow PASSED     [ 13%]
+tests/test_dataset.py::test_conversion PASSED                            [ 17%]
+tests/test_dataset.py::test_invalid_conversion[box0] PASSED              [ 20%]
+tests/test_dataset.py::test_invalid_conversion[box1] PASSED              [ 24%]
+tests/test_dataset.py::test_invalid_conversion[box2] PASSED              [ 27%]
+tests/test_dataset.py::test_invalid_conversion[box3] PASSED              [ 31%]
+tests/test_dataset.py::test_leakage_and_missing_labels PASSED            [ 34%]
+tests/test_geometry.py::test_depth_and_range PASSED                      [ 37%]
+tests/test_geometry.py::test_resize_invariance PASSED                    [ 41%]
+tests/test_geometry.py::test_invalid[box0] PASSED                        [ 44%]
+tests/test_geometry.py::test_invalid[box1] PASSED                        [ 48%]
+tests/test_geometry.py::test_invalid[box2] PASSED                        [ 51%]
+tests/test_geometry.py::test_invalid[box3] PASSED                        [ 55%]
+tests/test_geometry.py::test_invalid[box4] PASSED                        [ 58%]
+tests/test_geometry.py::test_width_and_combined PASSED                   [ 62%]
+tests/test_geometry.py::test_monotonic_and_unknown PASSED                [ 65%]
+tests/test_geometry.py::test_assumptions_and_occlusion PASSED            [ 68%]
+tests/test_geometry.py::test_calibration_formulas PASSED                 [ 72%]
+tests/test_geometry.py::test_ground PASSED                               [ 75%]
+tests/test_geometry.py::test_uncertainty PASSED                          [ 79%]
+tests/test_geometry.py::test_bad_intrinsics[0] PASSED                    [ 82%]
+tests/test_geometry.py::test_bad_intrinsics[-1] PASSED                   [ 86%]
+tests/test_geometry.py::test_bad_intrinsics[nan] PASSED                  [ 89%]
+tests/test_geometry.py::test_bad_intrinsics[inf] PASSED                  [ 93%]
+tests/test_pipeline.py::test_pipeline_json PASSED                        [ 96%]
+tests/test_pipeline.py::test_calibration_rejects_no_views PASSED         [100%]
+
+- generated xml file: C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\results\tests.xml -
+============================= 29 passed in 5.77s ==============================

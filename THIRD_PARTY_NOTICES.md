@@ -30,3 +30,14 @@ are acquired for this local research experiment; raw images are not bundled. Pub
 of selected COCO example visuals requires checking the individual original image license and attribution.
 
 No raw Mapillary, Roboflow or nuScenes data were used. No dataset access restrictions were bypassed.
+
+Phase 2 also uses a bounded selection from the author's main ROADWork image release,
+with official GPS split metadata and ODC Attribution notice. Main ROADWork raw photos
+are not bundled. The 30 bundled reviewed negative crops derive only from BDD training
+images and retain the BDD research restrictions above. They are not independent scenes.
+COCO train2017 stop-sign selections carry individual original URLs, Flickr attribution
+and licenses in `results/phase2/dataset/selection_v2.json` and the v2 manifest. Downloads
+use the official COCO public image bucket. Full COCO source images and derived training
+mosaics are excluded from Git and the final submission archive, including ND images.
+The illustrative Boston video retains the author's ROADWork attribution; possible
+scene overlap with main ROADWork training means it is qualitative only.

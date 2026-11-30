@@ -1,0 +1,15 @@
+{
+  "path": "NavSight_ERIC_Robotics_Submission.zip",
+  "bytes": 38071622,
+  "sha256": "44e372feef125234f3650dfff766150287adb3a82a2ba20cc15d22013d0c8818",
+  "files": 241,
+  "crc_check": "PASS",
+  "model_hashes": "PASS",
+  "exclusions": [
+    "raw/processed datasets",
+    "virtual environments",
+    "secrets",
+    "unneeded checkpoints",
+    "ND-source training/validation mosaics"
+  ]
+}

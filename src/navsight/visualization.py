@@ -12,13 +12,16 @@ def annotate(image, detections):
     for d in detections:
         x1, y1, x2, y2 = map(int, d["bbox_xyxy"])
         color = COLORS[d["class_id"]]
-        z = d["depth_m"]
+        z = d.get("smoothed_depth_m") if d.get("smoothed_depth_m") is not None else d["depth_m"]
         value = (
             "distance unavailable"
             if z is None
             else f"{'~' if d['distance_status'] != 'valid' else ''}{z:.1f}m depth"
         )
         label = f"{d['class_name'].replace('_', ' ')}, {value}"
+        label += f" {d['confidence']:.2f}"
+        if d.get("track_id") is not None:
+            label += f" #{d['track_id']}"
         (w, h), _ = cv2.getTextSize(label, cv2.FONT_HERSHEY_SIMPLEX, 0.48, 1)
         x = max(0, min(x1, image.shape[1] - w - 8))
         label_height = h + 10

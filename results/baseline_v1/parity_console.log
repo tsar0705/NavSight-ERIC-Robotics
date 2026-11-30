@@ -1,0 +1,16 @@
+{
+  "image": "bdd100k_roadwork_0149d509-819eec9c.jpg",
+  "pytorch_shape": [
+    1,
+    7,
+    2100
+  ],
+  "onnx_shape": [
+    1,
+    7,
+    2100
+  ],
+  "max_abs_error": 0.0010833740234375,
+  "mean_abs_error": 1.9183216863893904e-05,
+  "allclose": true
+}

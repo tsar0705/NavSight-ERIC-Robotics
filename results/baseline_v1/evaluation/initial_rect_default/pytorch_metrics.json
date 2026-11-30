@@ -1,0 +1,16 @@
+{
+  "model": "models/best.pt",
+  "split": "test",
+  "precision": 0.7218503075057358,
+  "recall": 0.4298664234779615,
+  "f1": 0.5388464048949371,
+  "map50": 0.4486155036126702,
+  "map50_95": 0.3000906703309381,
+  "speed_ms": {
+    "preprocess": 1.7239799981729853,
+    "inference": 126.23331112424945,
+    "loss": 0.0019866610980696147,
+    "postprocess": 0.9257088932726119
+  },
+  "note": "P/R at Ultralytics validation-selected operating point; F1 is harmonic mean of macro P/R"
+}

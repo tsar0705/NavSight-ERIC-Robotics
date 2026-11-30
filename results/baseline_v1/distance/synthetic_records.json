@@ -1,0 +1,194 @@
+[
+  {
+    "actual_m": 1.5,
+    "predicted_m": 1.5,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 2,
+    "predicted_m": 2.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 3,
+    "predicted_m": 3.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 5,
+    "predicted_m": 5.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 8,
+    "predicted_m": 8.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 12,
+    "predicted_m": 12.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 20,
+    "predicted_m": 20.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 30,
+    "predicted_m": 30.0,
+    "class_name": "synthetic",
+    "height_m": 0.3
+  },
+  {
+    "actual_m": 1.5,
+    "predicted_m": 1.4999999999999996,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 2,
+    "predicted_m": 2.0,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 3,
+    "predicted_m": 2.999999999999999,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 5,
+    "predicted_m": 5.0,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 8,
+    "predicted_m": 8.0,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 12,
+    "predicted_m": 11.999999999999986,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 20,
+    "predicted_m": 20.0,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 30,
+    "predicted_m": 29.999999999999915,
+    "class_name": "synthetic",
+    "height_m": 0.5
+  },
+  {
+    "actual_m": 1.5,
+    "predicted_m": 1.5,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 2,
+    "predicted_m": 2.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 3,
+    "predicted_m": 3.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 5,
+    "predicted_m": 5.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 8,
+    "predicted_m": 8.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 12,
+    "predicted_m": 12.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 20,
+    "predicted_m": 20.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 30,
+    "predicted_m": 30.0,
+    "class_name": "synthetic",
+    "height_m": 0.75
+  },
+  {
+    "actual_m": 1.5,
+    "predicted_m": 1.5,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 2,
+    "predicted_m": 2.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 3,
+    "predicted_m": 3.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 5,
+    "predicted_m": 5.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 8,
+    "predicted_m": 8.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 12,
+    "predicted_m": 12.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 20,
+    "predicted_m": 20.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  },
+  {
+    "actual_m": 30,
+    "predicted_m": 30.0,
+    "class_name": "synthetic",
+    "height_m": 0.9
+  }
+]

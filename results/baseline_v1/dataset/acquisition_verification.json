@@ -1,0 +1,6 @@
+{
+  "method": "Fresh bounded HTTP-range acquisition and member CRC verification",
+  "images": 411,
+  "all_image_sha256_match": true,
+  "annotation_content_matches": true
+}

@@ -1,0 +1,76 @@
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.220  Python-3.14.0 torch-2.10.0+cpu CPU (13th Gen Intel Core i5-13450HX)
+Loading models/navsight_int8.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Setting batch=1 input of shape (1, 3, 320, 320)
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 489.1±236.8 MB/s, size: 108.9 KB)
+
+[K[34m[1mval: [0mScanning C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\data\processed\labels\test.cache... 45 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 45/45 7.9Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 1/45 4.1s/it 1.2s<2:59
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 2/45 2.0s/it 2.1s<1:25
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 3/45 1.5s/it 3.1s<1:04
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ━─────────── 4/45 1.0s/it 3.7s<42.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 5/45 1.0s/it 4.6s<40.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 6/45 1.1it/s 5.3s<35.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 7/45 1.3it/s 5.9s<29.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 8/45 1.3it/s 6.6s<27.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 9/45 1.3it/s 7.6s<28.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 10/45 1.3it/s 8.4s<27.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 11/45 1.1it/s 9.5s<29.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 12/45 1.1it/s 10.4s<29.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 13/45 1.1it/s 11.5s<30.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 14/45 1.2it/s 12.1s<25.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 15/45 1.4it/s 12.7s<21.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 16/45 1.5it/s 13.3s<19.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━╸─────── 17/45 2.0it/s 13.6s<14.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 18/45 2.1it/s 14.0s<12.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 19/45 2.5it/s 14.3s<10.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 20/45 2.7it/s 14.6s<9.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 21/45 2.9it/s 14.9s<8.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 22/45 2.8it/s 15.3s<8.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 23/45 2.8it/s 15.7s<7.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 24/45 2.9it/s 16.0s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 25/45 2.9it/s 16.3s<6.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 26/45 2.8it/s 16.7s<6.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 27/45 2.7it/s 17.1s<6.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 28/45 2.5it/s 17.6s<6.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 29/45 2.6it/s 18.0s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 30/45 2.6it/s 18.4s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 31/45 2.7it/s 18.7s<5.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 32/45 2.6it/s 19.1s<5.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 33/45 2.6it/s 19.5s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 34/45 2.6it/s 19.9s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 35/45 2.4it/s 20.4s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 36/45 2.3it/s 20.9s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 37/45 2.2it/s 21.4s<3.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 38/45 2.4it/s 21.8s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 39/45 2.3it/s 22.3s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 40/45 2.4it/s 22.6s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 41/45 2.4it/s 23.1s<1.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 42/45 2.3it/s 23.5s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 43/45 2.3it/s 23.9s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 44/45 2.3it/s 24.4s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 45/45 1.8it/s 24.8s
+                   all         45        122      0.733      0.382       0.44      0.298
+                  cone         16         51      0.633      0.196      0.242     0.0925
+               barrier         31         63       0.77       0.46      0.513      0.333
+             stop_sign          8          8      0.796      0.489      0.564       0.47
+Speed: 73.9ms preprocess, 324.3ms inference, 0.0ms loss, 7.1ms postprocess per image
+Results saved to [1mC:\Users\Dell\Downloads\NavSight-ERIC-Robotics\results\evaluation\int8_test[0m
+{
+  "model": "models/navsight_int8.onnx",
+  "split": "test",
+  "precision": 0.7327912908668136,
+  "recall": 0.38194509609316035,
+  "f1": 0.502156461887174,
+  "map50": 0.4396700758610936,
+  "map50_95": 0.2984965399640004,
+  "speed_ms": {
+    "preprocess": 73.93144890407308,
+    "inference": 324.25584888810084,
+    "loss": 0.0021022252945436374,
+    "postprocess": 7.111077773798671
+  },
+  "note": "P/R at Ultralytics evaluation's smoothed mean-F1 operating point on this split; F1 is harmonic mean of macro P/R. Fixed operating threshold is analyzed separately."
+}

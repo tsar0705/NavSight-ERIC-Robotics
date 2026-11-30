@@ -36,8 +36,12 @@ def main():
     p.add_argument("--output", default="models/navsight_int8.onnx")
     p.add_argument("--samples", type=int, default=96)
     p.add_argument("--imgsz", type=int, default=320)
+    p.add_argument("--train-images", type=Path, default=Path("data/processed/images/train"))
+    p.add_argument("--report", type=Path, default=Path("results/benchmarks/quantization.json"))
     a = p.parse_args()
-    images = sorted(Path("data/processed/images/train").glob("*.jpg"))
+    if a.train_images.name != "train":
+        raise ValueError("Quantization calibration directory must be a training split")
+    images = sorted(a.train_images.glob("*.jpg"))
     random.Random(42).shuffle(images)
     images = images[: a.samples]
     if not images:
@@ -70,8 +74,8 @@ def main():
         model_bytes=Path(a.output).stat().st_size,
         note="Mixed precision graph; QDQ/INT8 weights verified. Hardware INT8 kernel selection requires runtime profiling.",
     )
-    Path("results/benchmarks").mkdir(parents=True, exist_ok=True)
-    Path("results/benchmarks/quantization.json").write_text(json.dumps(report, indent=2))
+    a.report.parent.mkdir(parents=True, exist_ok=True)
+    a.report.write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))
 
 

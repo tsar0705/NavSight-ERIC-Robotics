@@ -1,0 +1,9 @@
+Executed CUDA-enabled PyTorch 2.10.0+cu128 import in .venv314 on the NVIDIA RTX 3050 6GB laptop.
+Import failed before CUDA tensor execution:
+OSError: [WinError 4551] An Application Control policy has blocked this file.
+Error loading torch/lib/shm.dll or one of its dependencies.
+
+Windows protections were not disabled or bypassed. NVIDIA driver visibility does not establish a usable
+PyTorch CUDA runtime. CPU PyTorch 2.10.0+cpu imports successfully in .venv-cpu; continue locally on CPU.
+GPU training, FP16 GPU comparisons and GPU FPS are BLOCKED / UNMEASURED. Colab notebook is prepared,
+not executed. Initial Python 3.11 download was also blocked by application control (os error 4551).

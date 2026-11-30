@@ -1,0 +1,31 @@
+Loading models/best.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+Loading models/navsight_int8.onnx for ONNX Runtime inference...
+Using ONNX Runtime 1.32.0 with CPUExecutionProvider
+predict pytorch_cpu 0 13.37
+predict onnx_cpu 0 27.51
+predict int8_cpu 0 27.05
+predict onnx_cpu 1 28.47
+predict int8_cpu 1 24.35
+predict pytorch_cpu 1 11.73
+predict int8_cpu 2 26.6
+predict pytorch_cpu 2 13.26
+predict onnx_cpu 2 27.96
+backend_forward pytorch_cpu 0 14.17
+backend_forward onnx_cpu 0 33.15
+backend_forward int8_cpu 0 31.94
+backend_forward onnx_cpu 1 28.99
+backend_forward int8_cpu 1 30.82
+backend_forward pytorch_cpu 1 14.43
+backend_forward int8_cpu 2 31.0
+backend_forward pytorch_cpu 2 13.41
+backend_forward onnx_cpu 2 30.54
+end_to_end pytorch_cpu 0 11.69
+end_to_end onnx_cpu 0 26.06
+end_to_end int8_cpu 0 21.3
+end_to_end onnx_cpu 1 22.66
+end_to_end int8_cpu 1 25.15
+end_to_end pytorch_cpu 1 12.95
+end_to_end int8_cpu 2 24.05
+end_to_end pytorch_cpu 2 15.45
+end_to_end onnx_cpu 2 35.22

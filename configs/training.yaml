@@ -2,7 +2,7 @@ model: yolo11n.pt
 epochs: 20
 imgsz: 320
 batch: 8
-device: '0'
+device: cpu
 seed: 42
 workers: 0
 patience: 8

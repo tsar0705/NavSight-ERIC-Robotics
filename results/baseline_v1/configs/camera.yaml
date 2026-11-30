@@ -1,0 +1,9 @@
+# Demonstration intrinsics; NOT physically calibrated. Must match source camera.
+fx: 800.0
+fy: 800.0
+cx: 640.0
+cy: 360.0
+width: 1280
+height: 720
+calibrated: false
+distortion: []

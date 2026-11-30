@@ -22,6 +22,14 @@ def main():
     p.add_argument("--iou", type=float, default=0.7)
     p.add_argument("--half", action="store_true")
     p.add_argument("--show", action="store_true")
+    p.add_argument("--tracking", action="store_true")
+    p.add_argument("--optical-flow", action="store_true")
+    p.add_argument("--birdseye", action="store_true")
+    p.add_argument("--homography-config", default="configs/homography.yaml")
+    p.add_argument("--smoothing-alpha", type=float, default=0.35)
+    p.add_argument(
+        "--class-thresholds", help="YAML mapping of class IDs/names to validation-selected thresholds"
+    )
     args = parser.parse_args()
     import yaml
 
@@ -36,8 +44,25 @@ def main():
         dimensions = yaml.safe_load(Path(args.dimensions).read_text())
         if not isinstance(dimensions, dict):
             raise ValueError("Object dimension configuration must be a class-to-profile mapping")
+        from navsight.homography import Homography
+        from navsight.optical_flow import SparseConeFlow
+        from navsight.tracking import IoUTracker
+
+        tracker = IoUTracker(alpha=args.smoothing_alpha) if args.tracking or args.optical_flow else None
+        flow = SparseConeFlow() if args.optical_flow else None
+        mapper = (
+            Homography(**yaml.safe_load(Path(args.homography_config).read_text())) if args.birdseye else None
+        )
+        thresholds = (
+            yaml.safe_load(Path(args.class_thresholds).read_text()) if args.class_thresholds else None
+        )
         Pipeline(
-            Detector(args.model, args.device, args.imgsz, args.conf, args.iou, args.half), camera, dimensions
+            Detector(args.model, args.device, args.imgsz, args.conf, args.iou, args.half, thresholds),
+            camera,
+            dimensions,
+            tracker=tracker,
+            optical_flow=flow,
+            homography=mapper,
         ).run(args.source, args.output, args.show)
     except (ValueError, OSError, TypeError, KeyError, yaml.YAMLError) as e:
         parser.exit(2, f"NavSight: {e}\n")

@@ -10,7 +10,8 @@ def dataset_path(config="configs/dataset.yaml"):
     data = yaml.safe_load(config.read_text())
     root = Path(data["path"])
     if not root.is_absolute():
-        root = config.parent.parent / root
+        project = next((p for p in config.parents if (p / "pyproject.toml").exists()), config.parent.parent)
+        root = project / root
     root = root.resolve()
     data["path"] = root.as_posix()
     local = root / "dataset.yaml"

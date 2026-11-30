@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "decoded_frames": 451,
+  "jsonl_frames": 451,
+  "source_frames": 451,
+  "fps": 30.0,
+  "duration_seconds": 15.033333333333333,
+  "output_sha256": "aa4cd73c1a78e2eeaafd6d402fc9ce50b2d4fb492fa554eec81924cdbf34e7f8",
+  "source_sha256": "b7f4b75d7a6d009c616298c009fc158bfdce11d63aa61e53cef69a774d056313",
+  "source_url": "https://www.cs.cmu.edu/~roadwork/static/videos/boston.mp4",
+  "finite_json": true,
+  "note": "Raw actual inference, including misses/false positives; no video ground-truth accuracy score claimed"
+}

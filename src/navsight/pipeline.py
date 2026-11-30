@@ -9,8 +9,11 @@ from navsight.visualization import annotate
 
 
 class Pipeline:
-    def __init__(self, detector, camera, dimensions):
+    def __init__(self, detector, camera, dimensions, *, tracker=None, optical_flow=None, homography=None):
         self.detector, self.camera, self.dimensions = detector, camera, dimensions
+        self.tracker, self.optical_flow, self.homography = tracker, optical_flow, homography
+        if optical_flow is not None and tracker is None:
+            raise ValueError("Cone optical flow requires tracking IDs")
 
     def process(self, image, frame_id=0, timestamp_seconds=0.0):
         start = time.perf_counter()
@@ -24,22 +27,55 @@ class Pipeline:
         for d in detections:
             d.update(estimate(d["bbox_xyxy"], camera, self.dimensions.get(d["class_name"], {})))
             d["track_id"] = None
+        if self.tracker is not None:
+            self.tracker.update(detections, frame_id)
+        vectors = self.optical_flow.update(image, detections) if self.optical_flow is not None else []
         visual = annotate(image, detections)
+        if self.optical_flow is not None:
+            self.optical_flow.draw(visual, vectors)
+            cv2.putText(
+                visual,
+                "LK: apparent pixel motion (includes camera motion)",
+                (10, max(50, image.shape[0] - 38)),
+                0,
+                0.4,
+                (0, 235, 235),
+                1,
+                cv2.LINE_AA,
+            )
+        mapping = None
+        if self.homography is not None:
+            mapper = self.homography.at_resolution(image.shape[1], image.shape[0])
+            visual, mapping = mapper.compose(visual, image, detections)
         elapsed = time.perf_counter() - start
         caption = (
             f"NavSight | {Path(getattr(self.detector, 'model_path', 'detector')).name} | "
+            f"{getattr(self.detector, 'options', {}).get('device', 'test')} | "
             f"{len(detections)} objects | process {1 / max(elapsed, 1e-9):.1f} FPS"
         )
         cv2.rectangle(visual, (0, 0), (visual.shape[1], 32), (22, 25, 30), -1)
         cv2.putText(visual, caption, (10, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (245, 245, 245), 1, cv2.LINE_AA)
-        return visual, dict(
+        record = dict(
             frame_id=frame_id,
             timestamp_seconds=timestamp_seconds,
             processing_seconds=elapsed,
             detections=detections,
         )
+        if self.optical_flow is not None:
+            record["optical_flow"] = dict(
+                units="source_pixels_per_frame",
+                interpretation="apparent motion including ego-motion",
+                vectors=vectors,
+            )
+        if mapping is not None:
+            record["homography"] = mapping
+        return visual, record
 
     def run(self, source, output, show=False):
+        if self.tracker is not None:
+            self.tracker.reset()
+        if self.optical_flow is not None:
+            self.optical_flow.reset()
         out = Path(output)
         out.mkdir(parents=True, exist_ok=True)
         image = None if str(source).isdigit() else cv2.imread(str(source))
@@ -75,7 +111,7 @@ class Pipeline:
                             str(out / "prediction.mp4"),
                             cv2.VideoWriter_fourcc(*"mp4v"),
                             fps,
-                            (image.shape[1], image.shape[0]),
+                            (visual.shape[1], visual.shape[0]),
                         )
                         if not writer.isOpened():
                             raise OSError("Could not open video writer")

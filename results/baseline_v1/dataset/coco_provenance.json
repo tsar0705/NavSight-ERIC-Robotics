@@ -1,0 +1,761 @@
+[
+  {
+    "file": "000000297343.jpg",
+    "sha256": "4a175dded2929c5a585b37c83a3d7f926f37df2d2a15bb54de019946ab477b04",
+    "original_url": "http://images.cocodataset.org/val2017/000000297343.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4045/4693556483_48778c7494_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000336587.jpg",
+    "sha256": "988576ed8d3fc19da5627c7674028f2fe0bd264952d328bf38eeb5043257e716",
+    "original_url": "http://images.cocodataset.org/val2017/000000336587.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3136/3036562391_57325b7c1a_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000122745.jpg",
+    "sha256": "aa3c48a0adbec4086965c1f00cc51400deccf197ec294bf6ad891f1dc4e47d82",
+    "original_url": "http://images.cocodataset.org/val2017/000000122745.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1028/1143164889_bf35e363ed_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000104782.jpg",
+    "sha256": "667a8bd3ea18c796687c73738455fdf1ab374a32576d3b0bf37ba71760902e4f",
+    "original_url": "http://images.cocodataset.org/val2017/000000104782.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1326/1444815814_d3c7cf0cc9_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000441586.jpg",
+    "sha256": "c440bd5d515fd7029461c718796ba133bfbffd3bbf267b0d02ec499378ca3d76",
+    "original_url": "http://images.cocodataset.org/val2017/000000441586.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4086/4969727396_448f592a54_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000000724.jpg",
+    "sha256": "5c0e559c75d3969c8e3e297b61f61063f78045c9d4802b526ba616361f3823fd",
+    "original_url": "http://images.cocodataset.org/val2017/000000000724.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3576/3383381911_9d6d5b63a1_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000379800.jpg",
+    "sha256": "3f4a4f14981c3bca97393ced16eadf72f295d9e05c3253e7da7e3a6f8dc8f3fc",
+    "original_url": "http://images.cocodataset.org/val2017/000000379800.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6002/5961981073_80aa5344c2_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000334006.jpg",
+    "sha256": "de98604a9ca39b461312d8073cb94eabc516bcbab21231404c96d4dea1419f68",
+    "original_url": "http://images.cocodataset.org/val2017/000000334006.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8526/8684868712_3122ac37d6_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000579893.jpg",
+    "sha256": "c67cb1fc926e3713dc7835b583132cec27fec09a42c77dfc7fd3d309a472cd2d",
+    "original_url": "http://images.cocodataset.org/val2017/000000579893.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2332/1827977832_550d6333f2_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000153568.jpg",
+    "sha256": "2572061c45d8a5928053f6fb64ab672f68967350ee07aaea7279fe0f02c51d33",
+    "original_url": "http://images.cocodataset.org/val2017/000000153568.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1363/1294349474_ff5cd66d3e_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000417779.jpg",
+    "sha256": "a7b3cb4fedaf10a1b16043a9ab11d562538dec26ef555cb3525ac763fda9b22b",
+    "original_url": "http://images.cocodataset.org/val2017/000000417779.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1350/1484121641_4876770b31_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000214200.jpg",
+    "sha256": "9e93bc93c96357bb1c7d5f6f784531aa1235933e2f844efae10860c024c601c3",
+    "original_url": "http://images.cocodataset.org/val2017/000000214200.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/1/2326501_80288821c9_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000369751.jpg",
+    "sha256": "57d5d8701f72bcd01989b9252ed1f2d92a54bda330be182e838071c70f7f06ba",
+    "original_url": "http://images.cocodataset.org/val2017/000000369751.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4132/5092877690_7f62303b95_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000100283.jpg",
+    "sha256": "6d8f00dd337db5c1422c9d8acfa515462b5b188f3287d04ad82bca23dc63f264",
+    "original_url": "http://images.cocodataset.org/val2017/000000100283.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6021/5939615776_833fd7f92e_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000191471.jpg",
+    "sha256": "9e0d6d66e9d3db64282d7f1a57fdc56cbe6723707fdca5428130c2bcb1ffc877",
+    "original_url": "http://images.cocodataset.org/val2017/000000191471.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3174/2588589960_23b82d1114_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000011122.jpg",
+    "sha256": "74e9d13ddccbc52d2fd9da5984279a6218b250668e1ae1c6450be9d1ca2bc41a",
+    "original_url": "http://images.cocodataset.org/val2017/000000011122.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3278/3105013044_2f108fed95_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000126592.jpg",
+    "sha256": "69e4bfc82b8c7c258b1eec413754609583c42488e47af994ba561c77ba5f6a0c",
+    "original_url": "http://images.cocodataset.org/val2017/000000126592.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3021/2959230829_f12773e057_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000127092.jpg",
+    "sha256": "9cbae776d4643672174a2b799df2f404e254f078ce0204e39e287de0e60751c0",
+    "original_url": "http://images.cocodataset.org/val2017/000000127092.jpg",
+    "flickr_url": "http://farm8.staticflickr.com/7283/9424705151_e1e48db969_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000427055.jpg",
+    "sha256": "7d16daf50ccdcbda18b01c0d1e9cf4bd58999550184c951420416c7e916ef9ef",
+    "original_url": "http://images.cocodataset.org/val2017/000000427055.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8182/7975274397_503eb498f4_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000480944.jpg",
+    "sha256": "d93e279fe681bff9f79cda02129731ce9abf2596a573aed2dbb3f2c237d9c7e2",
+    "original_url": "http://images.cocodataset.org/val2017/000000480944.jpg",
+    "flickr_url": "http://farm8.staticflickr.com/7062/6774987268_25b081373c_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000100723.jpg",
+    "sha256": "2d62e673b3735d226468d7d6b166acbc3da5e8d2a3bcdaebfad3cceb5e6ef92c",
+    "original_url": "http://images.cocodataset.org/val2017/000000100723.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2418/2403917915_414499f1a7_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000381971.jpg",
+    "sha256": "814f60fe27fc3ee024f5e350423feecd1d7b2daa1bcfcb266d83170919b4651d",
+    "original_url": "http://images.cocodataset.org/val2017/000000381971.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1189/1324949412_40e6f65020_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000369442.jpg",
+    "sha256": "bff8b39c4b5f76ae917e32062171db055c7e520e82e2ae7100c2328b95b38cc9",
+    "original_url": "http://images.cocodataset.org/val2017/000000369442.jpg",
+    "flickr_url": "http://farm8.staticflickr.com/7164/6758722887_d76840c31f_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000523194.jpg",
+    "sha256": "af1eedd94475fb353dc27c99aced5d2f7ffddfb5bcb258faeb12c2ae2d1e9526",
+    "original_url": "http://images.cocodataset.org/val2017/000000523194.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4094/4903015085_50b5cf1a37_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000213593.jpg",
+    "sha256": "9231977478728a738fd7b4f060b352d4c996083d3cccfb9daba85e7193ac60fe",
+    "original_url": "http://images.cocodataset.org/val2017/000000213593.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4053/4361110375_398d18c063_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000252332.jpg",
+    "sha256": "f2545620c6878bd0faf03dff4f32409a174c1f52bae525170f014abbaae4294b",
+    "original_url": "http://images.cocodataset.org/val2017/000000252332.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5261/5836914735_bef9249442_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000261888.jpg",
+    "sha256": "02df0f1cd1c0997aacb71636e96f06a033cb2c1adee465744802e7cd691ac4de",
+    "original_url": "http://images.cocodataset.org/val2017/000000261888.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4079/4918743472_0b684750c4_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000375493.jpg",
+    "sha256": "00d649a45082e0a1fada27c1c603f0ca4a70a63f34c5f1bc349ef9777bff6a70",
+    "original_url": "http://images.cocodataset.org/val2017/000000375493.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/33/38514047_b57c0ced5e_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000196754.jpg",
+    "sha256": "15234c0a7d167f219c517b09cd91f86fc30542f68772d953aabf9908637644d0",
+    "original_url": "http://images.cocodataset.org/val2017/000000196754.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3245/2612355525_fe47109fe5_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000091619.jpg",
+    "sha256": "f8a2b4e4e006715d5d5cd17256e82c787d3bdc732d708bcf74645a7ed43ee7dd",
+    "original_url": "http://images.cocodataset.org/val2017/000000091619.jpg",
+    "flickr_url": "http://farm2.staticflickr.com/1192/1343960723_453991a044_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000232646.jpg",
+    "sha256": "e82812a1a81ba1d7fbd196cdc5588a7a5ff45850b03368f973a17371cc9e31a7",
+    "original_url": "http://images.cocodataset.org/val2017/000000232646.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5083/5344351587_b179677c94_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nd/2.0/",
+      "id": 6,
+      "name": "Attribution-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000192716.jpg",
+    "sha256": "9a3223f94d7aaf079d3831b10c07ee5a84f36071c55c633394dd5c93a67c9c07",
+    "original_url": "http://images.cocodataset.org/val2017/000000192716.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3674/9012908466_2b84e6d18e_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000580418.jpg",
+    "sha256": "2387868faabda108661e76843ac40a74a72f9d4e370a7e52dd31430647e41c7a",
+    "original_url": "http://images.cocodataset.org/val2017/000000580418.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2104/1809331550_7750b413ba_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000335177.jpg",
+    "sha256": "2d9e08ded8ec4972f4653a4ff6956a03e99e06f717964f2176a5e66a950155a6",
+    "original_url": "http://images.cocodataset.org/val2017/000000335177.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3444/3821042011_c741061caa_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000307074.jpg",
+    "sha256": "59fca33672badaf0c9f0006ba0d1bcff367ea3cc25d2ba97af8eaaed3261c282",
+    "original_url": "http://images.cocodataset.org/val2017/000000307074.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3482/3753332466_b299b79328_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000571008.jpg",
+    "sha256": "331d53040108d187e891656fb85ec6fbc4d8dbbc53b45cee7f45cc21074ea0a5",
+    "original_url": "http://images.cocodataset.org/val2017/000000571008.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2118/2191889756_821d8713f4_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000283038.jpg",
+    "sha256": "d2bd4dd1e335f37cb7765906adf646e8eb24b1fee3a61e1868e17e7bb2746a84",
+    "original_url": "http://images.cocodataset.org/val2017/000000283038.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/68/218713640_05adea9bc3_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000343496.jpg",
+    "sha256": "3e0a2faab9577bfb047aa66947f160ca681737e8b3ad8ef392e0ceeb96ae96bf",
+    "original_url": "http://images.cocodataset.org/val2017/000000343496.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2466/3637579838_469e071af2_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000082846.jpg",
+    "sha256": "2466395940f413b9b526ad6874a9db7a11722ac83a8ca9cf811878ff4f5efac5",
+    "original_url": "http://images.cocodataset.org/val2017/000000082846.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8481/8187720838_8ff0c02dbd_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000333697.jpg",
+    "sha256": "c3b59a4b93355af41557fb88b4899d704bd6df4958048143a04a180af56167f0",
+    "original_url": "http://images.cocodataset.org/val2017/000000333697.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8004/7662396500_1405081e36_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000413689.jpg",
+    "sha256": "c7953700dc8004aacbff68cb8b2c33e88a29b0ee21110bc66b06bcefae8ca636",
+    "original_url": "http://images.cocodataset.org/val2017/000000413689.jpg",
+    "flickr_url": "http://farm8.staticflickr.com/7154/6506781427_965a5f2bc6_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000361506.jpg",
+    "sha256": "aed52f9761107cd7f1b886038d87d708652ca7b6871c27e417ff13fe4a0f2b53",
+    "original_url": "http://images.cocodataset.org/val2017/000000361506.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2459/3786797523_9b2747fff6_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000172856.jpg",
+    "sha256": "672c6731fe24b8ed25bea74b97eebc376a34fb70f6c2ea7eddf7e301534e2c99",
+    "original_url": "http://images.cocodataset.org/val2017/000000172856.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3639/3326388550_b9f8e8893c_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000528980.jpg",
+    "sha256": "980e7576d00d09f07ead713cc8e8ad8791025e5779fbde9f4c663733a9f9f5a2",
+    "original_url": "http://images.cocodataset.org/val2017/000000528980.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6020/5948647455_15a633da61_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000184324.jpg",
+    "sha256": "5bfec85c40197744fc7fa8262a0a0e14ad1a6fc0e11cee4b7b0c5df97a146107",
+    "original_url": "http://images.cocodataset.org/val2017/000000184324.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3568/3364389746_361655c747_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000522940.jpg",
+    "sha256": "aa5f5a572998b2b8e100c7da7b8846df5e1d7b264212216792cf3cb30e28fd41",
+    "original_url": "http://images.cocodataset.org/val2017/000000522940.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8382/8560913618_01d706312f_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000460229.jpg",
+    "sha256": "af84abd8715c5acb599da83f03174ca57bd0974ce00b6aa581c45bf7f92b6c8c",
+    "original_url": "http://images.cocodataset.org/val2017/000000460229.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3572/5744200926_082c11c43c_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000212072.jpg",
+    "sha256": "8ad61b6d3be9738e2f08d8ea69967849f78ffc3d42950cdaf4e485c1ca314f84",
+    "original_url": "http://images.cocodataset.org/val2017/000000212072.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3278/2832857666_58227c2533_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000246963.jpg",
+    "sha256": "3474d845a59fc538e5847ebc975c0a03585df38aeb3592f704163ec2e3f1256d",
+    "original_url": "http://images.cocodataset.org/val2017/000000246963.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6038/5878125821_37e6cc59e9_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000484029.jpg",
+    "sha256": "dd975fde5daf4fbe027ff31bac7a0c9d05c37f655bd8e9eb0baca0a74aa2885e",
+    "original_url": "http://images.cocodataset.org/val2017/000000484029.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3341/3176549785_31fcb689d7_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000424975.jpg",
+    "sha256": "c7e309a8b5fa02515556afacf38c9080013a0aed5370acfa1fcd239357bd0965",
+    "original_url": "http://images.cocodataset.org/val2017/000000424975.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5141/5658549871_b6b2bae260_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000501023.jpg",
+    "sha256": "1cd7677ee57b0afb24b74c2c75d63025a2ca36907a11653a2ce7139ac4b4b852",
+    "original_url": "http://images.cocodataset.org/val2017/000000501023.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2121/2450552356_9579f1f550_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000225946.jpg",
+    "sha256": "f35e9b39cf2db8ca36915b4cce2ef17dc3feeff36277f58f95e17076feaf9e92",
+    "original_url": "http://images.cocodataset.org/val2017/000000225946.jpg",
+    "flickr_url": "http://farm7.staticflickr.com/6177/6145187089_cab183aab3_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000414133.jpg",
+    "sha256": "e0f6ceccdafeb5578deb7876cbfaa0a19f44a19f580b7123c865a941b6e9dcee",
+    "original_url": "http://images.cocodataset.org/val2017/000000414133.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5264/5645800004_8431283a85_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000193884.jpg",
+    "sha256": "5bf3fdaa9217e54e8ed899568f40cdc88ec7dd99086329d6727c2abf7a3c3c52",
+    "original_url": "http://images.cocodataset.org/val2017/000000193884.jpg",
+    "flickr_url": "http://farm5.staticflickr.com/4048/4500839547_26a236aa5d_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000273617.jpg",
+    "sha256": "18aa7679ef4aa6919c278e7028a381f9a8b6824f77a79c2ffef32da2deaa8795",
+    "original_url": "http://images.cocodataset.org/val2017/000000273617.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5297/5423117552_03ec730998_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-sa/2.0/",
+      "id": 5,
+      "name": "Attribution-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000309173.jpg",
+    "sha256": "80967e2d599426ebdeac2df026d901e750e89c7233bdb333d1a82ee58a5d181e",
+    "original_url": "http://images.cocodataset.org/val2017/000000309173.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3121/2718413687_abbbf4987e_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000565153.jpg",
+    "sha256": "9d9e970324e45224cf232bd56bc15f8dd2420e14dd97073ea52543709a93d65d",
+    "original_url": "http://images.cocodataset.org/val2017/000000565153.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/214/463580539_86dd113d6b_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000088462.jpg",
+    "sha256": "fa00ce9c6cc6e2f87d98b48ce5b63e6f1ab54d954f0b062ee5eb38106d3b4d21",
+    "original_url": "http://images.cocodataset.org/val2017/000000088462.jpg",
+    "flickr_url": "http://farm9.staticflickr.com/8530/8617202676_a76a770ca9_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000449198.jpg",
+    "sha256": "ffae505c90ebcd1948421ecb7864d76f65ad9f3880e297fed85a8e4b39493b46",
+    "original_url": "http://images.cocodataset.org/val2017/000000449198.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/110/306422461_046c85929f_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000222094.jpg",
+    "sha256": "1d9bcba769c81d9703d4d5cf3502e8997916347c91648104f888866634b2de8b",
+    "original_url": "http://images.cocodataset.org/val2017/000000222094.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/120/270252770_cd5defa74d_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000347163.jpg",
+    "sha256": "327141f584232821dc46e28c0b85f30d206a449af1f9ca99d270910dcd7c73c3",
+    "original_url": "http://images.cocodataset.org/val2017/000000347163.jpg",
+    "flickr_url": "http://farm3.staticflickr.com/2409/2289443305_bfae1e9d01_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000239843.jpg",
+    "sha256": "1b84c6eb650f77532334b4cde867fe0bdeeaa6d4cb580f60b6e3601e09f94e93",
+    "original_url": "http://images.cocodataset.org/val2017/000000239843.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/75/161456406_0d185b803f_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  },
+  {
+    "file": "000000104198.jpg",
+    "sha256": "a1886d3f68fef35f0f32da3f93e44fa774a790e37c98b75daf7ee88303c90df2",
+    "original_url": "http://images.cocodataset.org/val2017/000000104198.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3348/3196028603_9c3dce2341_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+      "id": 1,
+      "name": "Attribution-NonCommercial-ShareAlike License"
+    }
+  },
+  {
+    "file": "000000079408.jpg",
+    "sha256": "a14024d3cd0bc265333e329fd2e71adc3177e727c34293293aebf560135e67ce",
+    "original_url": "http://images.cocodataset.org/val2017/000000079408.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5324/9734800916_1a66b88f77_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000095899.jpg",
+    "sha256": "b4e8f6fc5440abc790184973e0ec44428be8a682be6be0894311477727a19251",
+    "original_url": "http://images.cocodataset.org/val2017/000000095899.jpg",
+    "flickr_url": "http://farm6.staticflickr.com/5215/5530636215_4fd0c715ba_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by/2.0/",
+      "id": 4,
+      "name": "Attribution License"
+    }
+  },
+  {
+    "file": "000000499181.jpg",
+    "sha256": "2b4d8a5404d27eca2b0e3a3d79e2a7129485ba5af33b0f209dcfac06458dfb26",
+    "original_url": "http://images.cocodataset.org/val2017/000000499181.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/117/307382050_53dc21e48a_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000015440.jpg",
+    "sha256": "477f0dd9751336fc5e5ef0f7c406506998049de4edae936311a4400c934c8419",
+    "original_url": "http://images.cocodataset.org/val2017/000000015440.jpg",
+    "flickr_url": "http://farm4.staticflickr.com/3261/2870016347_39ffc0ca45_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc/2.0/",
+      "id": 2,
+      "name": "Attribution-NonCommercial License"
+    }
+  },
+  {
+    "file": "000000245513.jpg",
+    "sha256": "2fd09b0c7ee57e18458b21999fea4c9e2e0b9fb8fad467be286f9b53b2b3fb50",
+    "original_url": "http://images.cocodataset.org/val2017/000000245513.jpg",
+    "flickr_url": "http://farm1.staticflickr.com/93/219148625_01aac7c475_z.jpg",
+    "license": {
+      "url": "http://creativecommons.org/licenses/by-nc-nd/2.0/",
+      "id": 3,
+      "name": "Attribution-NonCommercial-NoDerivs License"
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "source_commit": "34bcafcc549da59ef6e9ac4d31a304fac317e71b",
+  "models": [
+    {
+      "path": "models/baseline_v1/best.onnx",
+      "sha256": "6ccab50e89c60771269e52df5cdb689aa65bb36d8b796e5077a24d1eb7d9eaa3",
+      "bytes": 10500001
+    },
+    {
+      "path": "models/baseline_v1/best.pt",
+      "sha256": "32708b1aa7a92d2f5dd14ff94ff74b5da9477db45be729c5aa425a1344058030",
+      "bytes": 5457370
+    },
+    {
+      "path": "models/baseline_v1/model_manifest.json",
+      "sha256": "da2c7d40d19f23a41fb1ea8f6acfc80128c8579d5514ede1e6a1b15fb33aa735",
+      "bytes": 3309
+    },
+    {
+      "path": "models/baseline_v1/navsight_int8.onnx",
+      "sha256": "de86ce7ed025074e0331c95c21c9a5a9850246770032d44cea9455e141c7579b",
+      "bytes": 3043352
+    }
+  ],
+  "metrics": {
+    "model": "models/best.pt",
+    "split": "test",
+    "precision": 0.7770935746811117,
+    "recall": 0.3755099104576633,
+    "f1": 0.5063429746797892,
+    "map50": 0.441668673867154,
+    "map50_95": 0.2986792268798776,
+    "speed_ms": {
+      "preprocess": 2.422402217052877,
+      "inference": 156.52901555359776,
+      "loss": 0.0023622195132904584,
+      "postprocess": 0.9525866687504781
+    },
+    "note": "P/R at Ultralytics evaluation's smoothed mean-F1 operating point on this split; F1 is harmonic mean of macro P/R. Fixed operating threshold is analyzed separately."
+  },
+  "dataset_manifest_sha256": "0cb93208aed568efb32543c379fb072bdad4e1a1a6b5acca9f297f90b6e98ed5",
+  "archive_sha256": "44e372feef125234f3650dfff766150287adb3a82a2ba20cc15d22013d0c8818"
+}

@@ -1,0 +1,8 @@
+# Cyclic point correspondences for an illustrative forward road camera only.
+# This is NOT a metric calibration. Adapt to the actual scene/ground plane.
+source_width: 1280
+source_height: 720
+source_points: [[535, 385], [775, 385], [1240, 700], [40, 700]]
+destination_points: [[0, 0], [480, 0], [480, 600], [0, 600]]
+output_width: 480
+output_height: 600
