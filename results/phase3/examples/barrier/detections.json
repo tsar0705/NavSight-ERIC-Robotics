@@ -1,0 +1,105 @@
+{
+  "frame_id": 0,
+  "timestamp_seconds": 0.0,
+  "processing_seconds": 0.11916205899979104,
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "barrier",
+      "confidence": 0.8678820133209229,
+      "bbox_xyxy": [
+        1096.361083984375,
+        432.8072509765625,
+        1280.0,
+        677.7601318359375
+      ],
+      "depth_m": 2.939340813114767,
+      "range_m": 3.6347195984271083,
+      "distance_status": "unreliable",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        1.5872440390819742,
+        4.526584852196741
+      ],
+      "warnings": [
+        "possibly_truncated",
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    },
+    {
+      "class_id": 1,
+      "class_name": "barrier",
+      "confidence": 0.8065654635429382,
+      "bbox_xyxy": [
+        1075.34912109375,
+        380.12628173828125,
+        1280.0,
+        435.08782958984375
+      ],
+      "depth_m": 13.100067740896623,
+      "range_m": 15.803105173415503,
+      "distance_status": "unreliable",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        7.074036580084177,
+        20.1741043209808
+      ],
+      "warnings": [
+        "possibly_truncated",
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    },
+    {
+      "class_id": 1,
+      "class_name": "barrier",
+      "confidence": 0.7878113389015198,
+      "bbox_xyxy": [
+        819.3270263671875,
+        461.05548095703125,
+        1161.575439453125,
+        717.3407592773438
+      ],
+      "depth_m": 2.8093693274887364,
+      "range_m": 3.170956711981466,
+      "distance_status": "approximate",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        1.5170594368439176,
+        4.326428764332654
+      ],
+      "warnings": [
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    },
+    {
+      "class_id": 1,
+      "class_name": "barrier",
+      "confidence": 0.3693295121192932,
+      "bbox_xyxy": [
+        824.73291015625,
+        422.32110595703125,
+        1149.0894775390625,
+        544.9694213867188
+      ],
+      "depth_m": 5.8704434502630045,
+      "range_m": 6.4626370882329605,
+      "distance_status": "approximate",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        3.1700394631420226,
+        9.040482913405027
+      ],
+      "warnings": [
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 """Check current documentation links and common credential patterns before packaging."""
 
+import argparse
 import json
 import re
 import subprocess
@@ -8,6 +9,9 @@ from urllib.parse import unquote
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=Path("results/phase2/source_review.json"))
+    args = parser.parse_args()
     candidates = subprocess.check_output(
         ["git", "ls-files", "--cached", "--others", "--exclude-standard"], text=True
     ).splitlines()
@@ -53,7 +57,8 @@ def main():
         broken_current_document_links=broken,
         scope="Common credential patterns in nonignored source/evidence; local links in current README/docs/model card. Archival baseline links intentionally unchanged. Not a guarantee against all secret formats.",
     )
-    Path("results/phase2/source_review.json").write_text(json.dumps(report, indent=2))
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))
     if report["status"] != "PASS":
         raise RuntimeError("Source review requires fixes")

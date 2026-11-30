@@ -1,0 +1,26 @@
+No broken requirements found.
+.....................................................                    [100%]
+53 passed in 14.59s
+E741 Ambiguous variable name: `l`
+  --> scripts/phase3_audit.py:34:42
+   |
+32 |     unique, duplicates = defaultdict(Counter), Counter()
+33 |     for row in data["records"]:
+34 |         labels = np.array([l.split() for l in row["annotation_text"].splitlines()], dtype=np.float32).reshape(
+   |                                          ^
+35 |             -1, 5
+36 |         )
+   |
+
+E741 Ambiguous variable name: `l`
+   --> scripts/phase3_audit.py:110:13
+    |
+108 |     rows = [
+109 |         json.loads(l)
+110 |         for l in Path("results/phase2/demo/boston_extras/detections.jsonl").read_text().splitlines()
+    |             ^
+111 |     ]
+112 |     assert [r["frame_id"] for r in rows] == list(range(451))
+    |
+
+Found 2 errors.

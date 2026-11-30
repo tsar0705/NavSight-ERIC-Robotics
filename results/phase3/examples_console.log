@@ -1,0 +1,71 @@
+[
+  {
+    "name": "cone",
+    "source": "data/samples/bdd_cone.jpg",
+    "output": "docs/assets/cone.jpg",
+    "detected_classes": [
+      "cone",
+      "cone"
+    ],
+    "estimates": [
+      {
+        "class_name": "cone",
+        "depth_m": 1.782896641181169,
+        "status": "approximate"
+      },
+      {
+        "class_name": "cone",
+        "depth_m": 2.589741563265629,
+        "status": "approximate"
+      }
+    ]
+  },
+  {
+    "name": "barrier",
+    "source": "data/v2/images/train/bdd100k_roadwork_1a02dda3-53bd53b3.jpg",
+    "output": "docs/assets/barrier.jpg",
+    "detected_classes": [
+      "barrier",
+      "barrier",
+      "barrier",
+      "barrier"
+    ],
+    "estimates": [
+      {
+        "class_name": "barrier",
+        "depth_m": 2.939340813114767,
+        "status": "unreliable"
+      },
+      {
+        "class_name": "barrier",
+        "depth_m": 13.100067740896623,
+        "status": "unreliable"
+      },
+      {
+        "class_name": "barrier",
+        "depth_m": 2.8093693274887364,
+        "status": "approximate"
+      },
+      {
+        "class_name": "barrier",
+        "depth_m": 5.8704434502630045,
+        "status": "approximate"
+      }
+    ]
+  },
+  {
+    "name": "stop_sign",
+    "source": "data/samples/stop_000000252332.jpg",
+    "output": "docs/assets/stop_sign.jpg",
+    "detected_classes": [
+      "stop_sign"
+    ],
+    "estimates": [
+      {
+        "class_name": "stop_sign",
+        "depth_m": 0.861423649270604,
+        "status": "approximate"
+      }
+    ]
+  }
+]

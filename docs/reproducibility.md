@@ -1,5 +1,7 @@
 # Reproduction
 
+For the exact verified Linux x86_64 CPU dependency profile, first install official `torch==2.10.0` and `torchvision==0.25.0` from `https://download.pytorch.org/whl/cpu`, then run `python -m pip install -r requirements-cpu-lock.txt` and `python -m pip install -e . --no-deps`. The portable lock removes the machine-specific editable-source entry from the preserved historical pip-freeze transcript. Raw historical locks retain their original absolute paths as evidence; do not use those editable-path lines as installation instructions on another machine. GitHub CI uses the portable CPU lock.
+
 Use the README installation commands in a new Python3.12 Linux/WSL environment. Install official CPU or CUDA Torch first, pinned requirements/dev dependencies and editable source; run pip check and pytest. The local WSL environment was created without inherited system packages; exact installed versions are locked under results/phase2/gpu.
 
 The final ZIP contains selected/candidate/baseline weights, source, evidence, versioned annotation metadata, samples and30 reviewed BDD negative crops. Full datasets and source mosaics are excluded. Accept source terms and run `python scripts/restore_phase2_dataset.py --download` to restore v2 with exact image/label hashes. Exact annotation text preserves Windows/Linux newline bytes. Conflicting files or changed source hashes are refused. `python scripts/audit_phase2_data.py` checks the restored manifest dataset.

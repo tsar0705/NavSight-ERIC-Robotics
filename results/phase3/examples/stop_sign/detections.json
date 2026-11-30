@@ -1,0 +1,31 @@
+{
+  "frame_id": 0,
+  "timestamp_seconds": 0.0,
+  "processing_seconds": 0.1075487800007977,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "stop_sign",
+      "confidence": 0.9005675315856934,
+      "bbox_xyxy": [
+        73.7490234375,
+        1.10748291015625,
+        543.9864501953125,
+        465.455078125
+      ],
+      "depth_m": 0.861423649270604,
+      "range_m": 0.8618255151996309,
+      "distance_status": "approximate",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        0.6202250274748349,
+        1.1370792170371973
+      ],
+      "warnings": [
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    }
+  ]
+}

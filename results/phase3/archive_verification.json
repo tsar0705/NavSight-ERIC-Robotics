@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "archive": "NavSight_ERIC_Robotics_Final_Submission.zip",
+  "bytes": 150788550,
+  "sha256": "3c5ca11c1a212afbc6b0183b2febcbcafe6fa06def342ed89067c592c24e581d",
+  "files": 849,
+  "crc_check": "PASS",
+  "selected_model_hashes": "PASS",
+  "baseline_hashes": "PASS",
+  "previous_archives_preserved": true,
+  "exact_extracted_smoke": "PASS",
+  "detached_checksums": "release/SHA256SUMS.txt",
+  "exclusions": "ZIPs, environments, full raw datasets/caches, training mosaics, unused weights, machine runtime files, recursive archive-verification/checksum files",
+  "tests": "53 passed in 30.09s",
+  "pip_check": "No broken requirements found.",
+  "imported_source": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_verified_archive/src/navsight/__init__.py",
+  "python": "/home/dell/.venvs/navsight-phase2-clean/bin/python",
+  "backend_detection_counts": {
+    "best_pt": 2,
+    "best_onnx": 2,
+    "navsight_int8_onnx": 2
+  },
+  "video_smoke_frames": 3,
+  "critical_packaged_files_match_workspace": true,
+  "evidence": "results/phase3/extracted_smoke/verification.json"
+}

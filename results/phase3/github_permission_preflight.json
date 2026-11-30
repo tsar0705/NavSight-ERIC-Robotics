@@ -1,0 +1,12 @@
+{
+  "authenticated_username": "tsar0705",
+  "oauth_scopes": "gist, repo, workflow",
+  "repository_permissions": {
+    "admin": true,
+    "maintain": true,
+    "push": true,
+    "triage": true,
+    "pull": true
+  },
+  "repository": "tsar0705/NavSight-ERIC-Robotics"
+}

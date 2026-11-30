@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\extract_phase2_archive.py", line 40, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Dell\Downloads\NavSight-ERIC-Robotics\scripts\extract_phase2_archive.py", line 19, in main
+    with zipfile.ZipFile(args.archive) as z:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\zipfile\__init__.py", line 1458, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\zipfile\__init__.py", line 1525, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file

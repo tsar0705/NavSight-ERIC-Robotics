@@ -1,0 +1,22 @@
+STATUS: DO NOT SEND — verified repository/release links still pending publication
+To: info@ericrobotics.com
+Cc: Parmeet.khatat@ericrobotics.com, shubham.petkar@ericrobotics.com, abhishek.singh@ericrobotics.com, muskan.sohaney@ericrobotics.com
+Subject: Re: Machine Learning Technical Assignment – ERIC Robotics
+
+Dear ERIC Robotics Team,
+
+I have completed the machine learning technical assignment. The project includes the implementation, documentation, experimental results and demonstrations for object detection, geometric distance estimation and optimized inference.
+
+Full name: Anantharaman T S
+GitHub username: tsar0705
+Repository: {{VERIFIED_REPOSITORY_URL_PENDING_PUBLICATION}}
+Submission release: {{VERIFIED_RELEASE_URL_PENDING_PUBLICATION}}
+
+The README and technical report describe the measured results and remaining limitations, including pending physical distance validation.
+
+Thank you for reviewing my submission.
+
+Regards,
+Anantharaman T S
+anantharaaman.ts@gmail.com
+8778921236

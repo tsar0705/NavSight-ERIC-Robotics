@@ -1,0 +1,911 @@
+{
+  "status": "PASS",
+  "dataset_counts": {
+    "train": 1655,
+    "val": 245,
+    "historical_test": 45,
+    "test": 180
+  },
+  "derived_crops": 30,
+  "distinct_non_crop_images": 2095,
+  "source_counts": {
+    "bdd100k_roadwork": 368,
+    "coco2017_val": 69,
+    "roadwork_main": 999,
+    "coco2017_train": 659,
+    "bdd_reviewed_negative_crop": 30
+  },
+  "duplicate_rows": {
+    "train": 92,
+    "val": 3,
+    "historical_test": 0,
+    "test": 24
+  },
+  "unique_boxes": {
+    "train": {
+      "0": 2406,
+      "1": 1852,
+      "2": 615
+    },
+    "val": {
+      "0": 388,
+      "1": 194,
+      "2": 99
+    },
+    "historical_test": {
+      "0": 51,
+      "1": 63,
+      "2": 8
+    },
+    "test": {
+      "1": 179,
+      "0": 359,
+      "2": 91
+    }
+  },
+  "protected_sources": {
+    "roadwork_main": 22,
+    "coco2017_train": 80
+  },
+  "cross_split_dhash_le5": 0,
+  "minimum_roadwork_cross_split_gps_metres": {
+    "train_val": 151.89765107302568,
+    "train_test": 156.362616936095,
+    "val_test": 171.12644544913604
+  },
+  "selected_candidate": "d_expanded",
+  "metrics": {
+    "baseline320_strict102": {
+      "precision": 0.49166161442768025,
+      "recall": 0.2966458378223084,
+      "f1": 0.37003169542716974,
+      "map50": 0.33426609015784403,
+      "map50_95": 0.23888338305244852,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.5150153825763844,
+          "recall": 0.12307692307692308,
+          "map50": 0.14396136405402005,
+          "map50_95": 0.05832230369262885
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.0890888374944611,
+          "recall": 0.0196078431372549,
+          "map50": 0.042236059694851495,
+          "map50_95": 0.024640433691119852
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.8708806232121953,
+          "recall": 0.7472527472527473,
+          "map50": 0.8166008467246605,
+          "map50_95": 0.6336874117735969
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/baseline_v1/best.pt",
+        "name": "baseline320_strict102",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 320,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+      },
+      "speed_ms": {
+        "preprocess": 0.6573469901798258,
+        "inference": 9.941535617639708,
+        "loss": 0.0037725098099697643,
+        "postprocess": 1.3733468431293623
+      },
+      "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+    },
+    "baseline640_strict102": {
+      "precision": 0.5286131209756547,
+      "recall": 0.353186142871013,
+      "f1": 0.42344972812511655,
+      "map50": 0.37345910762263496,
+      "map50_95": 0.24246915901269903,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.6025185603700536,
+          "recall": 0.3230769230769231,
+          "map50": 0.3064385653605044,
+          "map50_95": 0.1444766787763742
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.2563907143431794,
+          "recall": 0.03438592157809229,
+          "map50": 0.0691072943432782,
+          "map50_95": 0.03802716322823879
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.726930088213731,
+          "recall": 0.7020955839580237,
+          "map50": 0.7448314631641223,
+          "map50_95": 0.544903635033484
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/baseline_v1/best.pt",
+        "name": "baseline640_strict102",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+      },
+      "speed_ms": {
+        "preprocess": 1.0257469706157636,
+        "inference": 9.966729872566443,
+        "loss": 0.004692009773790749,
+        "postprocess": 1.5208364313776639
+      },
+      "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+    },
+    "selected_strict102": {
+      "precision": 0.7632882385400461,
+      "recall": 0.5048624578036343,
+      "f1": 0.6077441383472608,
+      "map50": 0.5574589653924239,
+      "map50_95": 0.39401212303637306,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.7880227123267646,
+          "recall": 0.4307692307692308,
+          "map50": 0.4812204172268956,
+          "map50_95": 0.25717592165681374
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.6186265527997137,
+          "recall": 0.21568627450980393,
+          "map50": 0.30254590727150393,
+          "map50_95": 0.16241803615039513
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.88321545049366,
+          "recall": 0.8681318681318682,
+          "map50": 0.8886105716788723,
+          "map50_95": 0.7624424113019106
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/phase2/best.pt",
+        "name": "selected_strict102",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+      },
+      "speed_ms": {
+        "preprocess": 1.0657555490248412,
+        "inference": 9.766876411753865,
+        "loss": 0.004085245095933822,
+        "postprocess": 1.502804411770472
+      },
+      "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+    },
+    "baseline_320_historical": {
+      "precision": 0.7769605555879484,
+      "recall": 0.375303681486234,
+      "f1": 0.5061272362703276,
+      "map50": 0.44163259200443394,
+      "map50_95": 0.29858530121385346,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.7491658018417371,
+          "recall": 0.17575088786345944,
+          "map50": 0.21716112978218496,
+          "map50_95": 0.0816495556606619
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.8253449909184888,
+          "recall": 0.45016015659524244,
+          "map50": 0.5179205217615271,
+          "map50_95": 0.3346509024363441
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.7563708740036192,
+          "recall": 0.5,
+          "map50": 0.5898161244695898,
+          "map50_95": 0.4794554455445543
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/baseline_v1/best.pt",
+        "name": "baseline_320_historical",
+        "data": "configs/phase2/dataset_v2_historical.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 320,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": null
+      },
+      "speed_ms": {
+        "preprocess": 0.6797585555634417,
+        "inference": 9.819257200009208,
+        "loss": 0.005364555606017045,
+        "postprocess": 1.5097794221825702
+      },
+      "test_list_sha256": null
+    },
+    "selected_historical": {
+      "precision": 0.7901055387972603,
+      "recall": 0.5337984120875138,
+      "f1": 0.6371415112246835,
+      "map50": 0.6400440968103709,
+      "map50_95": 0.3993756746172323,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.9500815530654401,
+          "recall": 0.37322063308793824,
+          "map50": 0.5361745647684527,
+          "map50_95": 0.21523734694814795
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.751461526145444,
+          "recall": 0.6031746031746031,
+          "map50": 0.6244351568644271,
+          "map50_95": 0.38325850133626355
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.668773537180897,
+          "recall": 0.625,
+          "map50": 0.7595225687982331,
+          "map50_95": 0.5996311755672857
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/phase2/best.pt",
+        "name": "selected_historical",
+        "data": "configs/phase2/dataset_v2_historical.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": null
+      },
+      "speed_ms": {
+        "preprocess": 1.1309807555941611,
+        "inference": 9.867715933402602,
+        "loss": 0.003872866687339006,
+        "postprocess": 1.4614780444389908
+      },
+      "test_list_sha256": null
+    },
+    "baseline_320_newtest": {
+      "precision": 0.45085786265052574,
+      "recall": 0.340943251436911,
+      "f1": 0.3882716073344445,
+      "map50": 0.3548288353903246,
+      "map50_95": 0.24555569766281388,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.479367726669745,
+          "recall": 0.22841225626740946,
+          "map50": 0.21877359206572136,
+          "map50_95": 0.08484642022302441
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.09732143433468224,
+          "recall": 0.0335195530726257,
+          "map50": 0.04066966526321808,
+          "map50_95": 0.02480493682737995
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.7758844269471499,
+          "recall": 0.7608979449706978,
+          "map50": 0.8050432488420344,
+          "map50_95": 0.6270157359380374
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/baseline_v1/best.pt",
+        "name": "baseline_320_newtest",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 320,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": null
+      },
+      "speed_ms": {
+        "preprocess": 0.6043228000028951,
+        "inference": 9.528302161121852,
+        "loss": 0.004043416690061956,
+        "postprocess": 1.4774307666685775
+      },
+      "test_list_sha256": null
+    },
+    "selected_newtest": {
+      "precision": 0.6838794864304655,
+      "recall": 0.5349051220344656,
+      "f1": 0.6002875940592935,
+      "map50": 0.5565496599002094,
+      "map50_95": 0.39587857818639605,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.6475575543435905,
+          "recall": 0.49303621169916434,
+          "map50": 0.49680953350427937,
+          "map50_95": 0.2800483573873193
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.5476928342941639,
+          "recall": 0.24354728627236438,
+          "map50": 0.28483596205629674,
+          "map50_95": 0.14575635910130474
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.8563880706536421,
+          "recall": 0.8681318681318682,
+          "map50": 0.888003484140052,
+          "map50_95": 0.7618310180705643
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/phase2/best.pt",
+        "name": "selected_newtest",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "0",
+        "half": false,
+        "native_cache": true,
+        "test_list": null
+      },
+      "speed_ms": {
+        "preprocess": 0.976140450021982,
+        "inference": 9.429549683336012,
+        "loss": 0.004182611115134529,
+        "postprocess": 1.470241972232442
+      },
+      "test_list_sha256": null
+    },
+    "best_onnx_strict102": {
+      "precision": 0.7633386880484377,
+      "recall": 0.5048624578036343,
+      "f1": 0.6077601292905445,
+      "map50": 0.5575145134352041,
+      "map50_95": 0.39452653759937284,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.7881822512004194,
+          "recall": 0.4307692307692308,
+          "map50": 0.48121401457568536,
+          "map50_95": 0.257173908768495
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.6190544807595487,
+          "recall": 0.21568627450980393,
+          "map50": 0.3025608920370807,
+          "map50_95": 0.1624618023318057
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.882779332185345,
+          "recall": 0.8681318681318682,
+          "map50": 0.8887686336928462,
+          "map50_95": 0.7639439016978178
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/phase2/best.onnx",
+        "name": "best_onnx_strict102",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "cpu",
+        "half": false,
+        "native_cache": true,
+        "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+      },
+      "speed_ms": {
+        "preprocess": 2.1417269019509027,
+        "inference": 37.72319100001226,
+        "loss": 0.001678980384788113,
+        "postprocess": 0.7680734019561665
+      },
+      "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+    },
+    "navsight_int8_onnx_strict102": {
+      "precision": 0.7926544136155309,
+      "recall": 0.4704876822523881,
+      "f1": 0.5904864371301785,
+      "map50": 0.5423562211737329,
+      "map50_95": 0.38575236395025436,
+      "per_class": {
+        "0": {
+          "class_name": "cone",
+          "precision": 0.7967159429575028,
+          "recall": 0.36923076923076925,
+          "map50": 0.45906407525264914,
+          "map50_95": 0.23325602599554346
+        },
+        "1": {
+          "class_name": "barrier",
+          "precision": 0.7119021097558461,
+          "recall": 0.19607843137254902,
+          "map50": 0.285848963953035,
+          "map50_95": 0.1598509237113815
+        },
+        "2": {
+          "class_name": "stop_sign",
+          "precision": 0.8693451881332439,
+          "recall": 0.8461538461538461,
+          "map50": 0.8821556243155146,
+          "map50_95": 0.7641501421438381
+        }
+      },
+      "metric_note": "P/R at evaluated split's smoothed mean-F1 point; AP is a confidence sweep; fixed operating thresholds evaluated separately",
+      "arguments": {
+        "model": "models/phase2/navsight_int8.onnx",
+        "name": "navsight_int8_onnx_strict102",
+        "data": "configs/phase2/dataset_v2.yaml",
+        "manifest": "results/phase2/dataset/manifest_v2.json",
+        "split": "test",
+        "imgsz": 640,
+        "device": "cpu",
+        "half": false,
+        "native_cache": true,
+        "test_list": "results/phase2/dataset/strict_recording_holdout.json"
+      },
+      "speed_ms": {
+        "preprocess": 2.4765665294161607,
+        "inference": 36.47653599999584,
+        "loss": 0.0016390882218034035,
+        "postprocess": 0.7677890195879502
+      },
+      "test_list_sha256": "0c412136e41ddbb7580a7fb0b1290a305e6bcb73c6349987ecdf01cb72310172"
+    }
+  },
+  "benchmarks": {
+    "baseline320_cpu_fp32": {
+      "predict": {
+        "fps": 26.182284260752827,
+        "mean_ms": 38.193764533333606,
+        "median_ms": 34.678149499995925,
+        "p95_ms": 60.281736850174624,
+        "trial_fps": [
+          21.21786248173491,
+          28.330570599818568,
+          31.100684415459323
+        ]
+      },
+      "backend_forward": {
+        "fps": 25.158558614940166,
+        "mean_ms": 39.747905088893276,
+        "median_ms": 36.66861250007969,
+        "p95_ms": 56.27837399977124,
+        "trial_fps": [
+          19.929732069542382,
+          27.65166879614363,
+          30.392140565721014
+        ]
+      },
+      "end_to_end": {
+        "fps": 27.210670127812666,
+        "mean_ms": 36.750289327783825,
+        "median_ms": 35.29046399989966,
+        "p95_ms": 47.31375989970274,
+        "trial_fps": [
+          27.75325645229866,
+          26.349775934750888,
+          27.572459901859933
+        ]
+      }
+    },
+    "baseline640_cpu_fp32": {
+      "predict": {
+        "fps": 10.795628820094992,
+        "mean_ms": 92.63008358888732,
+        "median_ms": 91.16517650022615,
+        "p95_ms": 118.98613995006143,
+        "trial_fps": [
+          9.718040442563671,
+          12.085259991332402,
+          10.840881633089209
+        ]
+      },
+      "backend_forward": {
+        "fps": 15.588923771595292,
+        "mean_ms": 64.1481102000196,
+        "median_ms": 56.6026275000695,
+        "p95_ms": 92.48938405012268,
+        "trial_fps": [
+          12.303150310149483,
+          18.312429610490117,
+          17.68139708995801
+        ]
+      },
+      "end_to_end": {
+        "fps": 13.780345293095152,
+        "mean_ms": 72.56712213888174,
+        "median_ms": 69.36950950012033,
+        "p95_ms": 96.59808360013356,
+        "trial_fps": [
+          12.862510081247036,
+          13.532852954015137,
+          15.137342260558267
+        ]
+      }
+    },
+    "pt_cpu_fp32": {
+      "predict": {
+        "fps": 13.354181451110458,
+        "mean_ms": 74.88291241668321,
+        "median_ms": 66.61020249998728,
+        "p95_ms": 110.94352935015195,
+        "trial_fps": [
+          10.202589028575929,
+          15.074255242419412,
+          16.584812013703896
+        ]
+      },
+      "backend_forward": {
+        "fps": 16.767791917112138,
+        "mean_ms": 59.638144661102565,
+        "median_ms": 57.98159599999053,
+        "p95_ms": 72.8715488500711,
+        "trial_fps": [
+          17.66883962306857,
+          16.161203214029918,
+          16.545049344722116
+        ]
+      },
+      "end_to_end": {
+        "fps": 15.211212597602936,
+        "mean_ms": 65.74097847778324,
+        "median_ms": 63.46332099974461,
+        "p95_ms": 79.36678744999881,
+        "trial_fps": [
+          13.99045422680302,
+          15.553745162407866,
+          16.27274925124731
+        ]
+      }
+    },
+    "onnx_cpu_fp32": {
+      "predict": {
+        "fps": 23.200933482247418,
+        "mean_ms": 43.10171402220375,
+        "median_ms": 42.292630000019926,
+        "p95_ms": 51.853348699978596,
+        "trial_fps": [
+          24.566961003598728,
+          22.41608223827731,
+          22.732832876831573
+        ]
+      },
+      "backend_forward": {
+        "fps": 25.528224146084717,
+        "mean_ms": 39.1723291944446,
+        "median_ms": 38.09767100005956,
+        "p95_ms": 44.93475540014059,
+        "trial_fps": [
+          25.74556946468959,
+          24.738053982591712,
+          26.142559574994106
+        ]
+      },
+      "end_to_end": {
+        "fps": 20.15871145258512,
+        "mean_ms": 49.606345244440796,
+        "median_ms": 47.983868000073926,
+        "p95_ms": 67.12270174996318,
+        "trial_fps": [
+          20.96989708678468,
+          19.927342385535518,
+          19.62734609343638
+        ]
+      }
+    },
+    "onnx_cpu_int8": {
+      "predict": {
+        "fps": 15.926534619068104,
+        "mean_ms": 62.78829788890461,
+        "median_ms": 62.5458530000742,
+        "p95_ms": 76.5923226997529,
+        "trial_fps": [
+          15.722678462448402,
+          16.5345569847556,
+          15.556187149428121
+        ]
+      },
+      "backend_forward": {
+        "fps": 18.068648031972195,
+        "mean_ms": 55.34448389445161,
+        "median_ms": 54.919959000017116,
+        "p95_ms": 71.85119519983799,
+        "trial_fps": [
+          18.105915779707825,
+          18.57351581095156,
+          17.555322468799233
+        ]
+      },
+      "end_to_end": {
+        "fps": 15.778858338229215,
+        "mean_ms": 63.375941311114225,
+        "median_ms": 62.31173450009919,
+        "p95_ms": 85.88929669990648,
+        "trial_fps": [
+          15.33243622243434,
+          16.064676580692435,
+          15.959592236120905
+        ]
+      }
+    },
+    "pt_gpu_fp32": {
+      "predict": {
+        "fps": 67.78709955004285,
+        "mean_ms": 14.752069444448857,
+        "median_ms": 13.613580499850286,
+        "p95_ms": 24.29527044985206,
+        "trial_fps": [
+          65.24628377709283,
+          70.83768854762212,
+          67.50878999044723
+        ]
+      },
+      "backend_forward": {
+        "fps": 115.42309108017473,
+        "mean_ms": 8.663777677773194,
+        "median_ms": 7.42060900006436,
+        "p95_ms": 16.102935499975498,
+        "trial_fps": [
+          119.93898272195521,
+          115.54791169284726,
+          111.11924010107751
+        ]
+      },
+      "end_to_end": {
+        "fps": 67.65720182990007,
+        "mean_ms": 14.780392522205451,
+        "median_ms": 13.457198499736478,
+        "p95_ms": 24.579587450216405,
+        "trial_fps": [
+          70.28923456550385,
+          58.46496817542657,
+          76.8640209164352
+        ]
+      }
+    },
+    "pt_gpu_fp16": {
+      "predict": {
+        "fps": 70.15112736095087,
+        "mean_ms": 14.254938411105892,
+        "median_ms": 13.145173499879093,
+        "p95_ms": 22.8320915998438,
+        "trial_fps": [
+          74.8247070368584,
+          66.65253581053562,
+          69.45859864358532
+        ]
+      },
+      "backend_forward": {
+        "fps": 103.29725402972468,
+        "mean_ms": 9.680799450024502,
+        "median_ms": 8.228313000017806,
+        "p95_ms": 16.8231879499217,
+        "trial_fps": [
+          112.7480253606475,
+          97.39542350186453,
+          100.9525831910296
+        ]
+      },
+      "end_to_end": {
+        "fps": 71.37947087850868,
+        "mean_ms": 14.00963032777377,
+        "median_ms": 12.625724999907106,
+        "p95_ms": 21.979523649883955,
+        "trial_fps": [
+          71.9267171190422,
+          65.99156917438553,
+          77.0867351256338
+        ]
+      }
+    }
+  },
+  "additional_epochs": {
+    "b_highres_frozen": 30,
+    "c_highres_unfrozen": 30,
+    "d_expanded": 40
+  },
+  "decoded_video_frames": 451,
+  "canvas": [
+    1048,
+    406
+  ],
+  "lk_vectors": 11262,
+  "original_archive_bytes": 149687380,
+  "original_archive_sha256": "95d21fa371b04d71cbddce37ce33252b7e99b31f39f64817424a580e33b671a0",
+  "model_hashes": "PASS",
+  "baseline_hashes": "PASS",
+  "tracked_largest": [
+    {
+      "path": "results/phase2/demo/boston_extras/prediction.mp4",
+      "bytes": 20412019
+    },
+    {
+      "path": "results/baseline_v1/demo/boston/prediction.mp4",
+      "bytes": 13027127
+    },
+    {
+      "path": "results/demo/boston/prediction.mp4",
+      "bytes": 13027127
+    },
+    {
+      "path": "results/phase2/dataset/manifest_v2.json",
+      "bytes": 5307596
+    },
+    {
+      "path": "results/phase2/demo/boston_extras/detections.jsonl",
+      "bytes": 3994621
+    },
+    {
+      "path": "results/phase2/dataset/selection_v2.json",
+      "bytes": 3416544
+    },
+    {
+      "path": "results/phase2/gpu/stage2_console.log",
+      "bytes": 1042967
+    },
+    {
+      "path": "results/phase2/export/int8_runtime_2026-11-30_11-35-32_099.json",
+      "bytes": 637950
+    },
+    {
+      "path": "results/baseline_v1/benchmarks/int8_runtime_2026-11-30_00-19-53_153.json",
+      "bytes": 612136
+    },
+    {
+      "path": "results/benchmarks/int8_runtime_2026-11-30_00-19-53_153.json",
+      "bytes": 612136
+    },
+    {
+      "path": "results/phase2/demo/boston_extras/uniform_timestamps.jpg",
+      "bytes": 530346
+    },
+    {
+      "path": "results/baseline_v1/demo/boston/detections.jsonl",
+      "bytes": 505677
+    },
+    {
+      "path": "results/demo/boston/detections.jsonl",
+      "bytes": 505677
+    },
+    {
+      "path": "results/phase2/operating_points/selected_val/predictions.json",
+      "bytes": 474598
+    },
+    {
+      "path": "results/phase2/operating_points/baseline_newtest_320/predictions.json",
+      "bytes": 421467
+    }
+  ],
+  "history_largest": [
+    {
+      "oid": "2a1c59e13db6b55527cb03fe98130147cfc0c6a8",
+      "bytes": 20412019,
+      "path": "results/phase2/demo/boston_extras/prediction.mp4"
+    },
+    {
+      "oid": "0cbc957580964fbab7b12f3520dbad673c7f9971",
+      "bytes": 13027127,
+      "path": "results/baseline_v1/demo/boston/prediction.mp4"
+    },
+    {
+      "oid": "9c4c4f106a219f272e4a1476a77893ee9d993b46",
+      "bytes": 5307596,
+      "path": "results/phase2/dataset/manifest_v2.json"
+    },
+    {
+      "oid": "c6f3aa2b793e55d7cce094db939b197949ce025e",
+      "bytes": 3994621,
+      "path": "results/phase2/demo/boston_extras/detections.jsonl"
+    },
+    {
+      "oid": "4c15af4ec82186b23daa37c0a969a370ea3cf622",
+      "bytes": 3416544,
+      "path": "results/phase2/dataset/selection_v2.json"
+    },
+    {
+      "oid": "10113ebba6569fd0ea1c22a7d149c793b6272203",
+      "bytes": 1035539,
+      "path": "results/phase2/gpu/stage2_console.log"
+    },
+    {
+      "oid": "a589cd964d9a762032fac78c293aba90b6a4e602",
+      "bytes": 637950,
+      "path": "results/phase2/export/int8_runtime_2026-11-30_11-35-32_099.json"
+    },
+    {
+      "oid": "6f975fe25d9f0c455670415b7172e8d15cbf5ef1",
+      "bytes": 612136,
+      "path": "results/baseline_v1/benchmarks/int8_runtime_2026-11-30_00-19-53_153.json"
+    },
+    {
+      "oid": "2e5641329beda104b5b76e11529c687d21c3534f",
+      "bytes": 611527,
+      "path": "results/benchmarks/int8_runtime_2026-11-30_00-19-53_153.json"
+    },
+    {
+      "oid": "05966538c7997ce5362ee5c6ed52cc2a004903fc",
+      "bytes": 530346,
+      "path": "results/phase2/demo/boston_extras/uniform_timestamps.jpg"
+    },
+    {
+      "oid": "06f6ccc1f5a262b6d032da5775b1103069f68f13",
+      "bytes": 505677,
+      "path": "results/baseline_v1/demo/boston/detections.jsonl"
+    },
+    {
+      "oid": "368a4dcfd8e06a0875873ddebe890415981f8076",
+      "bytes": 505226,
+      "path": "results/demo/boston/detections.jsonl"
+    },
+    {
+      "oid": "36e037a168375a24fe116e60bd77e0922a466dac",
+      "bytes": 474598,
+      "path": "results/phase2/operating_points/selected_val/predictions.json"
+    },
+    {
+      "oid": "45ae84b79439c16a383ef566f17c441ff6063397",
+      "bytes": 421467,
+      "path": "results/phase2/operating_points/baseline_newtest_320/predictions.json"
+    },
+    {
+      "oid": "44dc265eb98a198c0299703633614ca7d2f2ce7e",
+      "bytes": 385073,
+      "path": "results/phase2/operating_points/selected_newtest/predictions.json"
+    }
+  ],
+  "oversized_history_blobs": []
+}

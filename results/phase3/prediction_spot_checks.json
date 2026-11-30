@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "frame": 30,
+      "detections": 1,
+      "maximum_cpu_gpu_box_difference_px": 0.001495361328125,
+      "status": "PASS"
+    },
+    {
+      "frame": 180,
+      "detections": 0,
+      "maximum_cpu_gpu_box_difference_px": 0.0,
+      "status": "PASS"
+    },
+    {
+      "frame": 300,
+      "detections": 9,
+      "maximum_cpu_gpu_box_difference_px": 0.006195068359375,
+      "status": "PASS"
+    }
+  ],
+  "policy": "CPU rerun of selected PT checkpoint; exact class/count, box tolerance0.5px and confidence0.01 vs stored GPU predictions; raw pinhole depth independently recomputed"
+}
