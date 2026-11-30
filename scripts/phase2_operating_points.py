@@ -72,6 +72,7 @@ def main():
     p.add_argument("--device", default="0")
     p.add_argument("--name", required=True)
     p.add_argument("--thresholds", type=Path)
+    p.add_argument("--filenames-json", type=Path)
     a = p.parse_args()
     if a.split != "val" and not a.thresholds:
         p.error("Test thresholds must be fixed from validation")
@@ -80,10 +81,13 @@ def main():
     if (output / "metrics.json").exists():
         raise ValueError("Refuse to overwrite recorded result")
     manifest = json.loads(Path(a.manifest).read_text())
+    allowed = set(json.loads(a.filenames_json.read_text())["filenames"]) if a.filenames_json else None
     rows = []
     model = YOLO(a.model)
     for item in manifest["records"]:
         if item["split"] != a.split:
+            continue
+        if allowed is not None and item["filename"] not in allowed:
             continue
         width, height = item["width"], item["height"]
         targets = []
@@ -125,7 +129,11 @@ def main():
             thresholds[str(c)] = float(max(sweep, key=lambda t: (sweep[t][str(c)]["f1"], float(t))))
         (output / "thresholds.yaml").write_text(yaml.safe_dump(thresholds))
     report = dict(
-        arguments=vars(a) | {"thresholds": str(a.thresholds) if a.thresholds else None},
+        arguments=vars(a)
+        | {
+            "thresholds": str(a.thresholds) if a.thresholds else None,
+            "filenames_json": str(a.filenames_json) if a.filenames_json else None,
+        },
         model_sha256=sha(a.model),
         manifest_sha256=sha(a.manifest),
         thresholds=thresholds,
