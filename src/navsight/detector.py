@@ -7,10 +7,10 @@ from navsight import NAMES
 
 class Detector:
     def __init__(self, model, device="cpu", imgsz=320, conf=0.25, iou=0.7, half=False, class_thresholds=None):
-        from ultralytics import YOLO
-
         if not Path(model).exists():
             raise FileNotFoundError(f"Model not found: {model}. Train or obtain the documented checkpoint.")
+        from ultralytics import YOLO
+
         self.model = YOLO(str(model), task="detect")
         self.model_path = str(model)
         self.conf = conf
