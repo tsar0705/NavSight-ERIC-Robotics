@@ -1,0 +1,7 @@
+{
+  "authorized": true,
+  "source": "Explicit candidate reply: Authorize public source and release",
+  "reviewed_commit": "7b7fb34",
+  "scope": "Public source, v1.0.0 release, verified ZIP/checksum/three selected models and documented demo media",
+  "email_sending_authorized": false
+}

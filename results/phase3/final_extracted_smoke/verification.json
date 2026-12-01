@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "source": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/src/navsight/__init__.py",
+  "root": "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive",
+  "executable": "/home/dell/.venvs/navsight-phase2-clean/bin/python",
+  "isolated_environment": true,
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "steps": [
+    {
+      "arguments": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": "step_0.log"
+    },
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log": "step_1.log"
+    },
+    {
+      "arguments": [
+        "main.py",
+        "infer",
+        "--source",
+        "data/samples/bdd_cone.jpg",
+        "--model",
+        "models/phase2/best.pt",
+        "--imgsz",
+        "640",
+        "--output",
+        "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/results/phase2/smoke/best_pt"
+      ],
+      "exit_code": 0,
+      "log": "step_2.log"
+    },
+    {
+      "arguments": [
+        "main.py",
+        "infer",
+        "--source",
+        "data/samples/bdd_cone.jpg",
+        "--model",
+        "models/phase2/best.onnx",
+        "--imgsz",
+        "640",
+        "--output",
+        "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/results/phase2/smoke/best_onnx"
+      ],
+      "exit_code": 0,
+      "log": "step_3.log"
+    },
+    {
+      "arguments": [
+        "main.py",
+        "infer",
+        "--source",
+        "data/samples/bdd_cone.jpg",
+        "--model",
+        "models/phase2/navsight_int8.onnx",
+        "--imgsz",
+        "640",
+        "--output",
+        "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/results/phase2/smoke/navsight_int8_onnx"
+      ],
+      "exit_code": 0,
+      "log": "step_4.log"
+    },
+    {
+      "arguments": [
+        "main.py",
+        "infer",
+        "--source",
+        "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/results/phase2/smoke/synthetic_repeated_frame_smoke.mp4",
+        "--model",
+        "models/phase2/best.onnx",
+        "--imgsz",
+        "640",
+        "--tracking",
+        "--optical-flow",
+        "--birdseye",
+        "--output",
+        "/mnt/c/Users/Dell/Downloads/NavSight-ERIC-Robotics/data/raw/phase3_final_public_archive/results/phase2/smoke/video"
+      ],
+      "exit_code": 0,
+      "log": "step_5.log"
+    }
+  ],
+  "video_frames": 3,
+  "video_note": "Repeated real sample frame; IO smoke only, no motion accuracy claim"
+}

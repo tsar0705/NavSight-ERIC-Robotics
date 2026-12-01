@@ -1,8 +1,8 @@
-# Reviewed publication plan — authorization pending
+# Publication execution and verification
 
-Target: `tsar0705/NavSight-ERIC-Robotics`. Read-only GitHub API checks found a public, empty repository with default branch `main`; authentication resolves to `tsar0705`. Neither fact is authorization to push. No source, tag or release has been published by this task.
+Target: [tsar0705/NavSight-ERIC-Robotics](https://github.com/tsar0705/NavSight-ERIC-Robotics). The candidate explicitly authorized public source and release publication. The existing history was pushed without force. Tag `v1.0.0` preserves reviewed source commit `7b7fb34`; later documentation and verification updates may put `main` ahead of this tag. Models and perception behavior remain frozen.
 
-After explicit candidate authorization, push the reviewed existing commit history to `main` without force and without rewriting history, set the project description/topics, create tag `v1.0.0` at the reviewed final source commit, and publish a release containing:
+The authorized publication set the project description/topics and published [v1.0.0](https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0) with:
 
 - `NavSight_ERIC_Robotics_Final_Submission.zip`.
 - `SHA256SUMS.txt`, containing the ZIP and three selected model hashes.

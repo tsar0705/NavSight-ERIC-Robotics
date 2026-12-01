@@ -11,3 +11,6 @@ of the email and phone number:
 This contact approval does not constitute the final repository-publication confirmation requested in
 the original specification. The repository is local until a remote push and visibility are explicitly
 authorized and verified. No recruiter email has been sent.
+
+
+Public source commit 7b7fb34 and release v1.0.0 were explicitly authorized by the candidate, including documented research/share-alike demonstration media. No email sending was authorized or performed.

@@ -1,6 +1,6 @@
-# NavSight v1.0.0 — proposed release
+# NavSight v1.0.0 — verified release
 
-**Publication pending explicit candidate authorization. No tag/release has been published by this task.**
+Published with explicit candidate authorization. Tag `v1.0.0` preserves reviewed perception source `7b7fb34`; subsequent documentation updates record verification. Models remain unchanged.
 
 YOLO11n object detection for cones, temporary barriers and stop-sign faces, monocular geometric depth/range, and CPU/GPU deployment experiments. Protected102 AP50–95 improves0.2389→0.3940; descriptive recall0.2966→0.5049. The protected subset contains only22 ROADWork images with source-video exclusion plus80 COCO images with unknown scene independence. Full180/common validation retain longer-video overlap; historical failures informed development.
 
@@ -10,4 +10,4 @@ At640, matched predict throughput is23.20 FPS for CPU ONNX FP32,15.93 for mixed 
 
 Includes genuine homography/LK/tracking/EMA demonstrations and an explicitly synthetic stereo exercise. The451-frame video/JSONL uses a complete1048×406 canvas. 53 unit/integration tests, independent CPU installation, real three-backend inference and exact archive smoke evidence are supplied. Hosted GitHub Actions status is not claimed before execution.
 
-Assets proposed: final submission ZIP, detached SHA256SUMS.txt, best.pt, best.onnx and navsight_int8.onnx. Code/models follow AGPL/upstream terms with corresponding complete source. BDD media retain Regents research/not-for-profit notices; COCO examples retain photographer CC BY attribution; website-derived Boston overlays retain ROADWork CMU CC BY-SA4.0 attribution. See THIRD_PARTY_NOTICES.md. No full raw dataset or environment is bundled. No production safety certification or autonomous-control readiness is claimed.
+Release assets: final submission ZIP, detached SHA256SUMS.txt, best.pt, best.onnx and navsight_int8.onnx. Code/models follow AGPL/upstream terms with corresponding complete source. BDD media retain Regents research/not-for-profit notices; COCO examples retain photographer CC BY attribution; website-derived Boston overlays retain ROADWork CMU CC BY-SA4.0 attribution. See THIRD_PARTY_NOTICES.md. No full raw dataset or environment is bundled. No production safety certification or autonomous-control readiness is claimed.

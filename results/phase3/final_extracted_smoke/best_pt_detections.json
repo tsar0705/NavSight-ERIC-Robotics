@@ -1,0 +1,55 @@
+{
+  "frame_id": 0,
+  "timestamp_seconds": 0.0,
+  "processing_seconds": 2.910074767001788,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "cone",
+      "confidence": 0.8986815214157104,
+      "bbox_xyxy": [
+        31.547622680664062,
+        493.6961669921875,
+        157.8994140625,
+        718.0501708984375
+      ],
+      "depth_m": 1.782896641181169,
+      "range_m": 2.2261457210860685,
+      "distance_status": "approximate",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        1.1232248839441366,
+        2.549542196889072
+      ],
+      "warnings": [
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "cone",
+      "confidence": 0.7952350974082947,
+      "bbox_xyxy": [
+        154.06280517578125,
+        459.072509765625,
+        240.1611328125,
+        613.528076171875
+      ],
+      "depth_m": 2.589741563265629,
+      "range_m": 3.0146297963375117,
+      "distance_status": "approximate",
+      "distance_method": "pinhole_height",
+      "sensitivity_interval_m": [
+        1.6315371848573461,
+        3.7033304354698497
+      ],
+      "warnings": [
+        "assumed_intrinsics",
+        "assumed_object_dimensions"
+      ],
+      "track_id": null
+    }
+  ]
+}

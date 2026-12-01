@@ -1,7 +1,7 @@
 {
   "local_technical_readiness": "READY WITH DOCUMENTED LIMITATIONS",
-  "overall_verdict": "NOT READY \u2014 MANDATORY REQUIREMENTS REMAIN INCOMPLETE",
-  "publication_verified": false,
+  "overall_verdict": "READY WITH DOCUMENTED LIMITATIONS",
+  "publication_verified": true,
   "email_sent": false,
   "physical_validation": "PENDING BY CANDIDATE REQUEST"
 }

@@ -13,7 +13,7 @@ Authority: §2 of the original supplied NavSight attachment quotes the ERIC Robo
 | Mandatory | Edge optimization: one or more of quantization/pruning/lightweight backbone | PASS | YOLO11n; FP32 ONNX + mixed INT8; results/phase2/export/quantization.json and int8_profile_summary.json; pruning not required |
 | Mandatory | CPU/GPU FPS and before/after optimization | PASS | results/phase2/benchmarks/matched_wsl.json; matched backend AP; integer kernels genuinely executed |
 | Mandatory | Candidate name and contact in README | PASS | Anantharaman T S; tsar0705; anantharaaman.ts@gmail.com; 8778921236; approval already recorded |
-| Mandatory | Personal GitHub submission accessible/executable | PENDING | Target is public but empty; authentication tsar0705 verified; explicit publication authorization pending |
+| Mandatory | Personal GitHub submission accessible/executable | PASS | Verified remote/release evidence |
 | Optional company extra credit | Epipolar geometry/disparity derivation | PASS | docs/geometry.md; scripts/demo_stereo_geometry.py; synthetic essential/F matrices and epipolar residual |
 | Optional company extra credit | Homography/BEV | PASS | src/navsight/homography.py; results/demo/homography/qualitative_birdseye.jpg; nonmetric warning |
 | Optional company extra credit | Optical flow | PASS | src/navsight/optical_flow.py; real video 11262 accepted LK vectors across336 frames; apparent motion only |

@@ -85,7 +85,7 @@ For the exact verified Linux CPU transitive versions, use `requirements-cpu-lock
 python main.py infer --source your_video.mp4 --model models/phase2/best.pt --device 0 --imgsz 640 --tracking --optical-flow --birdseye --class-thresholds configs/phase2/class_thresholds.yaml --output results/my_video
 ```
 
-**Model availability:** weights are excluded from ordinary Git. The verified local submission ZIP contains `models/phase2/best.pt`, `best.onnx`, `navsight_int8.onnx` and preserved baseline/candidate artifacts. [Hashes](models/phase2/model_manifest.json). The intended public repository is currently empty; source/release publication awaits explicit authorization. A clone alone needs model downloads before inference. [Release plan](docs/release_plan.md).
+**Model availability:** weights are excluded from ordinary Git. The verified local submission ZIP contains `models/phase2/best.pt`, `best.onnx`, `navsight_int8.onnx` and preserved baseline/candidate artifacts. [Hashes](models/phase2/model_manifest.json). [Public source](https://github.com/tsar0705/NavSight-ERIC-Robotics) and [v1.0.0 release](https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0) are published. After cloning, run `python scripts/download_release_models.py` to download and SHA-256 verify the three selected models before inference. [Release plan](docs/release_plan.md).
 
 ## Verification and limits
 

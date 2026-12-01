@@ -1,0 +1,63 @@
+7b7fb34ddf42e8c24b60c146d6192c605e598a8a
+branch 'phase2-performance' set up to track 'origin/main'.
+Everything up-to-date
+To https://github.com/tsar0705/NavSight-ERIC-Robotics.git
+ * [new tag]         v1.0.0 -> v1.0.0
+Uploading NavSight_ERIC_Robotics_Final_Submission.zip (150788550 bytes)
+Uploaded NavSight_ERIC_Robotics_Final_Submission.zip
+Uploading SHA256SUMS.txt (349 bytes)
+Uploaded SHA256SUMS.txt
+Uploading best.pt (5490586 bytes)
+Uploaded best.pt
+Uploading best.onnx (10626028 bytes)
+Uploaded best.onnx
+Uploading navsight_int8.onnx (3169429 bytes)
+Uploaded navsight_int8.onnx
+{
+  "stage": "published_pending_independent_remote_verification",
+  "authorized_commit": "7b7fb34ddf42e8c24b60c146d6192c605e598a8a",
+  "repository_url": "https://github.com/tsar0705/NavSight-ERIC-Robotics",
+  "release_id": 464249094,
+  "release_url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0",
+  "tag": "v1.0.0",
+  "source_commit": "7b7fb34ddf42e8c24b60c146d6192c605e598a8a",
+  "assets": [
+    {
+      "id": 815629536,
+      "name": "NavSight_ERIC_Robotics_Final_Submission.zip",
+      "bytes": 150788550,
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/untagged-9b9051c020bc3acecbea/NavSight_ERIC_Robotics_Final_Submission.zip",
+      "sha256": "3c5ca11c1a212afbc6b0183b2febcbcafe6fa06def342ed89067c592c24e581d"
+    },
+    {
+      "id": 815636499,
+      "name": "SHA256SUMS.txt",
+      "bytes": 349,
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/untagged-9b9051c020bc3acecbea/SHA256SUMS.txt",
+      "sha256": "fc44d603b9845e50aeeab38cf91b7a7d2921616409f1c9bdad83eeb6581f200e"
+    },
+    {
+      "id": 815636538,
+      "name": "best.pt",
+      "bytes": 5490586,
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/untagged-9b9051c020bc3acecbea/best.pt",
+      "sha256": "4b29a439749cd072a9ccd7cb91624779fcb18b1906188965129f7b2430e59b13"
+    },
+    {
+      "id": 815636825,
+      "name": "best.onnx",
+      "bytes": 10626028,
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/untagged-9b9051c020bc3acecbea/best.onnx",
+      "sha256": "95bb8dd1132803b1c0ece24b03fe7cbcdba7eeb2c6471ea0544942f4b28305ce"
+    },
+    {
+      "id": 815637346,
+      "name": "navsight_int8.onnx",
+      "bytes": 3169429,
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/untagged-9b9051c020bc3acecbea/navsight_int8.onnx",
+      "sha256": "5e34854eb0a4169b67ba6b6ac46a8a951e0f669e3290f01b333a1fcbb5a18ea2"
+    }
+  ],
+  "uploading": null,
+  "upload_bytes": 3169429
+}

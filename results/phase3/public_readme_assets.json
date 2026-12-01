@@ -1,0 +1,27 @@
+[
+  {
+    "path": "docs/assets/cone.jpg",
+    "status": 200,
+    "bytes": 179527
+  },
+  {
+    "path": "docs/assets/barrier.jpg",
+    "status": 200,
+    "bytes": 199092
+  },
+  {
+    "path": "docs/assets/stop_sign.jpg",
+    "status": 200,
+    "bytes": 171481
+  },
+  {
+    "path": "results/demo/optical_flow/apparent_motion.jpg",
+    "status": 200,
+    "bytes": 155035
+  },
+  {
+    "path": "results/phase2/figures/accuracy_speed_size.png",
+    "status": 200,
+    "bytes": 65855
+  }
+]

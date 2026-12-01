@@ -1,8 +1,8 @@
 # Final independent submission audit
 
-**Overall verdict: NOT READY — MANDATORY REQUIREMENTS REMAIN INCOMPLETE**
+**Overall verdict: READY WITH DOCUMENTED LIMITATIONS**
 
-Local technical readiness: **READY WITH DOCUMENTED LIMITATIONS**. The mandatory GitHub submission is not complete. The intended public repository exists but is empty; public push/release authorization has not yet been granted. No source, tag, release or recruiter email was published/sent by this task.
+Local technical readiness: **READY WITH DOCUMENTED LIMITATIONS**. Remote source and release verification passed; no recruiter email was sent.
 
 ## 1. Original requirements and authority
 
@@ -12,7 +12,7 @@ The available original attachment quotes mandatory BDD100K contribution, cones/b
 
 `scripts/phase3_audit.py` independently recomputed data definitions, target canonicalization, protected membership, candidate selection, artifact hashes and benchmark aggregates. It decoded every final video frame, checked JSONL IDs/dimensions/LK vectors, verified synthetic stereo matrices, and inspected all reachable Git blob sizes. [Machine-readable evidence](../results/phase3/independent_evidence_audit.json).
 
-The critical correction is CI: the old minimal dependency installation could not collect current tests. The workflow now uses Python 3.12, official pinned CPU Torch, complete project/dev requirements, editable installation, pip check, all tests and full lint/format checks. Current official v7 checkout/setup-python refs were independently verified; permissions are read-only. Hosted Actions have not run until actual publication occurs. [Local software check](../results/phase3/software_checks.log), [corrected lint](../results/phase3/lint_checks.log), [format check](../results/phase3/format_checks.log).
+The critical correction is CI: the old minimal dependency installation could not collect current tests. The workflow now uses Python 3.12, official pinned CPU Torch, complete project/dev requirements, editable installation, pip check, all tests and full lint/format checks. Current official v7 checkout/setup-python refs were independently verified; permissions are read-only. Hosted Actions passed after publication; the recorded run is linked in the publication verification evidence. [Local software check](../results/phase3/software_checks.log), [corrected lint](../results/phase3/lint_checks.log), [format check](../results/phase3/format_checks.log).
 
 The README now separates benchmark scopes, describes the actual BDD contribution, provides five genuine illustrations and makes models/release availability explicit. No weights, test membership, thresholds, training logs or Phase1/Phase2 measurements were changed. The prior README, matrix/interview and ZIP are preserved through Git and audit snapshots. No retraining was performed.
 
@@ -72,7 +72,7 @@ No ZIP is tracked in Git. Every reachable historical blob and tracked file is be
 
 ## 14–16. Publication, release and remote verification
 
-Authentication: tsar0705. Unauthenticated API: target public repository exists but has no commits. Source push, release/tag, asset downloads, public clone/inference and hosted Actions remain pending explicit authorization. Existing emptiness is not a completed submission.
+Verified repository: https://github.com/tsar0705/NavSight-ERIC-Robotics; release: https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0. Anonymous public downloads matched SHA-256. A fresh remote clone downloaded all three models and produced two cone detections using ONNX CPU. Hosted CI passed: https://github.com/tsar0705/NavSight-ERIC-Robotics/actions/runs/46570133919. Tag v1.0.0 preserves reviewed perception source 7b7fb34; main includes later publication documentation. See ../results/phase3/publication_verification.json and ../results/phase3/remote_clone_verification.json.
 
 No public submission URL is inserted into the recruiter email before source/release verification. No credentials are written to reports. No unrelated repository is overwritten. No force push or history rewriting is planned.
 
@@ -80,7 +80,7 @@ No public submission URL is inserted into the recruiter email before source/rele
 
 Remaining technical limits: incomplete label audit, small ROADWork protected sample, unknown COCO scene independence, longer-recording overlap in broader sets, small/occluded misses, false positives, assumed camera/object geometry, nonmetric BEV, IoU identity fragility and EMA lag. This is not a safety-certified robotic-control system.
 
-Candidate action: authorize the reviewed public source push and v1.0.0 release. Authentication is already available; do not repeat identity/contact details or physical-equipment requests. After authorization, verify the actual remote clone/release/assets/CI and then populate the final email links. Until then the overall verdict remains NOT READY because GitHub submission is mandatory.
+Review and manually send the unsent email draft; optionally perform real physical validation later.
 
 The [final email draft](submission_email_final.txt) is unsent. [Interview scripts](interview_preparation.md) explain actual experiments and AI-assisted development without claiming unaided work.
 

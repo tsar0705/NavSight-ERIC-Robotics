@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "repository_url": "https://github.com/tsar0705/NavSight-ERIC-Robotics",
+  "release_url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0",
+  "tag_source_commit": "7b7fb34ddf42e8c24b60c146d6192c605e598a8a",
+  "assets": [
+    {
+      "name": "NavSight_ERIC_Robotics_Final_Submission.zip",
+      "bytes": 150800696,
+      "sha256": "38e6ac358a39f5e6bed2e091b40c46282f3037fcaf743b563e6d1ee0b3515d97",
+      "expected_sha256": "38e6ac358a39f5e6bed2e091b40c46282f3037fcaf743b563e6d1ee0b3515d97",
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/v1.0.0/NavSight_ERIC_Robotics_Final_Submission.zip?sha256=38e6ac358a39f5e6bed2e091b40c46282f3037fcaf743b563e6d1ee0b3515d97",
+      "api_digest": "sha256:38e6ac358a39f5e6bed2e091b40c46282f3037fcaf743b563e6d1ee0b3515d97"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 349,
+      "sha256": "8ec57d013c17bd6146b50a5560386113b522ce750322b130184bf054a8a838e0",
+      "expected_sha256": "8ec57d013c17bd6146b50a5560386113b522ce750322b130184bf054a8a838e0",
+      "url": "https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/download/v1.0.0/SHA256SUMS.txt?sha256=8ec57d013c17bd6146b50a5560386113b522ce750322b130184bf054a8a838e0",
+      "api_digest": "sha256:8ec57d013c17bd6146b50a5560386113b522ce750322b130184bf054a8a838e0"
+    }
+  ],
+  "note": "Final documentation ZIP supersedes preserved prepublication ZIP. Selected models unchanged. First download verification mismatch was retried with a cache-busting URL; GitHub asset digest matches final archive.",
+  "public_repository_verified": true,
+  "release_assets_verified": true,
+  "model_assets": "All three original public downloads and current GitHub asset digests match the unchanged selected model manifest"
+}

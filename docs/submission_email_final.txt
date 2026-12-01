@@ -1,4 +1,4 @@
-STATUS: DO NOT SEND — verified repository/release links still pending publication
+STATUS: Ready for candidate review; not sent
 To: info@ericrobotics.com
 Cc: Parmeet.khatat@ericrobotics.com, shubham.petkar@ericrobotics.com, abhishek.singh@ericrobotics.com, muskan.sohaney@ericrobotics.com
 Subject: Re: Machine Learning Technical Assignment – ERIC Robotics
@@ -9,8 +9,8 @@ I have completed the machine learning technical assignment. The project includes
 
 Full name: Anantharaman T S
 GitHub username: tsar0705
-Repository: {{VERIFIED_REPOSITORY_URL_PENDING_PUBLICATION}}
-Submission release: {{VERIFIED_RELEASE_URL_PENDING_PUBLICATION}}
+Repository: https://github.com/tsar0705/NavSight-ERIC-Robotics
+Submission release: https://github.com/tsar0705/NavSight-ERIC-Robotics/releases/tag/v1.0.0
 
 The README and technical report describe the measured results and remaining limitations, including pending physical distance validation.
 
