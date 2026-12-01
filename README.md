@@ -99,4 +99,4 @@ Small-object misses remain weak: historical targets under 32 source pixels impro
 
 [BDD100K](https://bdd-data.berkeley.edu/) · [ROADWork](https://www.cs.cmu.edu/~roadwork/) · [COCO](https://cocodataset.org/) · [Ultralytics](https://docs.ultralytics.com/) · [OpenCV](https://docs.opencv.org/4.x/) · [ONNX Runtime](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html).
 
-Code/model distribution follows [AGPL-3.0-or-later](LICENSE) and upstream obligations. Media/datasets retain separate licenses and research, attribution or share-alike conditions; see [notices](THIRD_PARTY_NOTICES.md). No recruiter email has been sent.
+Code/model distribution follows [AGPL-3.0-or-later](LICENSE) and upstream obligations. Media/datasets retain separate licenses and research, attribution or share-alike conditions; see [notices](THIRD_PARTY_NOTICES.md). 
